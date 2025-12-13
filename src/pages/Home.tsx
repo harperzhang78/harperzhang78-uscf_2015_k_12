@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { SECTIONS as MOCK_SECTIONS, Section } from '../data/mockData';
+import { Section } from '../data/mockData';
 import { fetchSections } from '../services/usChessService';
 import { GraduationCap, ChevronRight, Loader2 } from 'lucide-react';
 
@@ -13,13 +13,9 @@ export function Home() {
     async function loadSections() {
       try {
         const data = await fetchSections();
-        if (data.length > 0) {
-            setSections(data);
-        } else {
-            setSections(MOCK_SECTIONS);
-        }
+        setSections(data);
       } catch (e) {
-        setSections(MOCK_SECTIONS);
+        setSections([]);
       } finally {
         setLoading(false);
       }

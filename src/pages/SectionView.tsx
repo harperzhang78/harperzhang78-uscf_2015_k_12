@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search, ArrowLeft, Users, ListOrdered, Loader2, RefreshCw } from 'lucide-react';
-import { SECTIONS, Player } from '../data/mockData';
+import { Player } from '../data/mockData';
 import { fetchSectionData, fetchPairings, fetchSections } from '../services/usChessService';
 import { cn } from '../lib/utils';
 
@@ -20,13 +20,7 @@ export function SectionView() {
   useEffect(() => {
     async function getSectionName() {
         if (!sectionId) return;
-        // Try to find in static list first
-        const staticSection = SECTIONS.find(s => s.id === sectionId);
-        if (staticSection) {
-            setSectionName(staticSection.name);
-            return;
-        }
-        // Otherwise fetch list
+        
         try {
             const sections = await fetchSections();
             const found = sections.find(s => s.id === sectionId);
@@ -113,6 +107,14 @@ export function SectionView() {
         </div>
 
         <div className="flex gap-2">
+           <button 
+             onClick={() => window.location.reload()} 
+             className="flex items-center gap-2 px-3 py-2 bg-slate-100 text-slate-700 rounded-lg hover:bg-slate-200 transition-colors border border-slate-200"
+             title="Force refresh data"
+           >
+             <RefreshCw className="w-4 h-4" />
+             <span className="hidden sm:inline">Refresh</span>
+           </button>
            <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400" />
             <input

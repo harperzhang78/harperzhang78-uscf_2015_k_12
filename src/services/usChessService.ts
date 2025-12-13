@@ -1,27 +1,41 @@
 import { Player, Section, Pairing } from '../data/mockData';
 
 const BASE_URL = 'https://www.uschess.org/results/2025/k12/';
-const PROXY_URL = 'https://corsproxy.io/?';
+const PROXIES = [
+    'https://corsproxy.io/?',
+    'https://api.codetabs.com/v1/proxy?quest='
+];
 
 async function fetchHtml(url: string): Promise<string> {
-  console.log(`Fetching ${url} via proxy...`);
-  try {
-    // Add timestamp to bypass cache
-    const timestamp = new Date().getTime();
-    const separator = url.includes('?') ? '&' : '?';
-    const urlWithTs = `${url}${separator}_t=${timestamp}`;
-    
-    // corsproxy.io usage: https://corsproxy.io/?https://example.com
-    const response = await fetch(`${PROXY_URL}${encodeURIComponent(urlWithTs)}`);
-    if (!response.ok) throw new Error(`Network response was not ok: ${response.status}`);
-    const text = await response.text();
-    console.log(`Fetched ${text.length} bytes`);
-    if (text.length < 1000) console.warn("Fetched text seems very short:", text);
-    return text;
-  } catch (error) {
-    console.error("Fetch error:", error);
-    throw error;
+  // Add timestamp to bypass cache
+  const timestamp = new Date().getTime();
+  const separator = url.includes('?') ? '&' : '?';
+  const urlWithTs = `${url}${separator}_t=${timestamp}`;
+  
+  let lastError;
+
+  for (const proxy of PROXIES) {
+      console.log(`Fetching via ${proxy}...`);
+      try {
+        const response = await fetch(`${proxy}${encodeURIComponent(urlWithTs)}`);
+        if (!response.ok) throw new Error(`Status: ${response.status}`);
+        const text = await response.text();
+        
+        // Basic validation: check if it looks like HTML and is not too short
+        if (text.length < 500) {
+            console.warn(`Response from ${proxy} too short (${text.length} bytes). Trying next...`);
+            continue;
+        }
+        
+        console.log(`Fetched ${text.length} bytes from ${proxy}`);
+        return text;
+      } catch (error) {
+        console.error(`Error fetching via ${proxy}:`, error);
+        lastError = error;
+      }
   }
+  
+  throw lastError || new Error("All proxies failed");
 }
 
 // Helper to clean text
@@ -70,22 +84,8 @@ export async function fetchSections(): Promise<Section[]> {
 
   } catch (e) {
     console.error("Error fetching sections", e);
-    // Fallback if index parsing fails, though IDs might be wrong if they aren't 1-12
-    return [
-        { id: "1", name: "Grade 1", gradeLevel: "1" },
-        { id: "2", name: "Grade 2", gradeLevel: "2" },
-        { id: "3", name: "Grade 3", gradeLevel: "3" },
-        { id: "4", name: "Grade 4", gradeLevel: "4" },
-        { id: "5", name: "Grade 5", gradeLevel: "5" },
-        { id: "6", name: "Grade 6", gradeLevel: "6" },
-        { id: "7", name: "Grade 7", gradeLevel: "7" },
-        { id: "8", name: "Grade 8", gradeLevel: "8" },
-        { id: "9", name: "Grade 9", gradeLevel: "9" },
-        { id: "10", name: "Grade 10", gradeLevel: "10" },
-        { id: "11", name: "Grade 11", gradeLevel: "11" },
-        { id: "12", name: "Grade 12", gradeLevel: "12" },
-        { id: "13", name: "Kindergarten", gradeLevel: "K" }, // Guessing ID
-    ];
+    // Return empty array instead of static fallback to ensure we don't show fake data
+    return [];
   }
 }
 
@@ -160,122 +160,160 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
                 // Pts is float.
                 
                 // Match: Rank, Name, Rest
-                const match = line.match(/^\s*(\d+)\s+(.+?)\s+([A-Z0-9]{2,})\s+(\d+|K)\s+([A-Z]{2})\s+(\d+|Unr\.?)\s+(\d+\.?\d*)\s+(.*)$/);
                 
-                if (match) {
-                    const [_, rankStr, name, team, grade, state, rateStr, ptsStr, roundsStr] = match;
-                    
-                    // Parse rounds
-                    // Rounds are space separated codes like "-B-", "W34", "L12", "---"
-                    const roundCodes = roundsStr.trim().split(/\s+/);
-                    const pairings: Pairing[] = roundCodes.map((code, index) => {
-                        // Decode pairing code if possible
-                        // -B- : Bye?
-                        // A48w : Played #48 as White?
-                        // -H- : Half point bye?
-                        
-                        let color: 'W' | 'B' = 'W'; // default
-                        let opponentId = '';
-                        let result: 'W' | 'L' | 'D' | 'Pending' = 'Pending';
-                        
-                        // Heuristic decoding
-                        if (code.match(/^[A-Z]\d+[wb]$/)) {
-                             // e.g. A48w -> Opponent 48, color White (w at end)
-                             // Wait, usually it's W12 or L12 in standard US Chess crosstables.
-                             // But this format "A48w" suggests "Against 48 white".
-                             const m = code.match(/^[A-Z](\d+)([wb])$/);
-                             if (m) {
-                                 opponentId = m[1];
-                                 color = m[2] === 'w' ? 'W' : 'B';
-                                 // Result isn't in this code, it's usually in the score, but here score is total.
-                                 // Actually, standard crosstables show W12, L5, D8.
-                                 // This format seems to be "Pairing info only"?
-                                 // Or maybe result is implicit?
-                                 // "1.0" pts after round 1 with "-B-" (Bye) makes sense.
-                                 // "0.0" pts with "A48w".
-                                 // We don't know the result from "A48w" alone unless we compare scores or look elsewhere.
-                                 // For now, we just store the pairing info.
-                             }
-                        } else if (code.includes('-B-')) {
-                            result = 'W'; // Bye is a win usually
-                            opponentId = 'Bye';
-                        } else if (code.includes('-H-')) {
-                            result = 'D';
-                            opponentId = 'Half-Pt Bye';
-                        }
-                        
-                        return {
-                            round: index + 1,
-                            opponentName: opponentId ? `Opponent #${opponentId}` : 'Unknown', // We only have ID
-                            opponentRating: 0,
-                            color,
-                            result,
-                            rawResult: code,
-                            board: 0
-                        };
-                    });
+                let rankStr, name, team = "", grade = "", state = "", rateStr = "0", ptsStr = "0", roundsStr = "";
+                
+                // Common patterns for columns after Name
+                // We need to handle optional TBrk columns (floats) between Pts and Rounds
+                // And Rounds can be "W 120w" (space inside) or "W120" (no space)
+                
+                // Helper to strip TBrks from the start of roundsStr
+                const stripTBrks = (str: string) => {
+                    // Remove leading floats (TBrks)
+                    // e.g. " 0.00   0.00 W 120w ..." -> "W 120w ..."
+                    return str.replace(/^(\s*\d+\.\d+)+/, '');
+                };
 
-                    players.push({
-                        id: name,
-                        name: name.trim(),
-                        rating: rateStr.startsWith('Unr') ? 0 : parseInt(rateStr),
-                        state: state,
-                        school: team,
-                        points: parseFloat(ptsStr),
-                        rank: parseInt(rankStr),
-                        pairings: pairings
-                    });
+                // Regex 1: Grade BEFORE Team (Rank, Name, Grade, Team, State, Rate, Pts, ...)
+                // Example: 1 Ivanov... 4 WABOEA WA 1120 1.0 ...
+                const gradeFirstMatch = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|K)\s+([A-Z0-9]{2,})\s+([A-Z]{2})\s+(\d+|Unr\.?)\s+(\d+\.?\d*)\s+(.*)$/);
+
+                // Regex 2: Team BEFORE Grade (Rank, Name, Team, Grade, State, Rate, Pts, ...)
+                // Example: 1 Ivanov... WABOEA 4 WA 1120 1.0 ...
+                const teamFirstMatch = line.match(/^\s*(\d+)\s+(.+?)\s+([A-Z0-9]{2,})\s+(\d+|K)\s+([A-Z]{2})\s+(\d+|Unr\.?)\s+(\d+\.?\d*)\s+(.*)$/);
+
+                // Regex 3: No Team (Rank, Name, Grade, State, Rate, Pts, ...)
+                const noTeamMatch = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|K)\s+([A-Z]{2})\s+(\d+|Unr\.?)\s+(\d+\.?\d*)\s+(.*)$/);
+                
+                // Regex 4: Minimal (Rank, Name, Rate, Post, Pts, ...) - 2nd Grade Example
+                // 1  Gorczyca, Dalton  1390  0  1.0  W103 ...
+                const minimalMatch = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|Unr\.?)\s+(\d+)\s+(\d+\.?\d*)\s+(.*)$/);
+
+                let rawRounds = "";
+
+                if (gradeFirstMatch) {
+                    [, rankStr, name, grade, team, state, rateStr, ptsStr, rawRounds] = gradeFirstMatch;
+                    roundsStr = stripTBrks(rawRounds);
+                } else if (teamFirstMatch) {
+                    [, rankStr, name, team, grade, state, rateStr, ptsStr, rawRounds] = teamFirstMatch;
+                    roundsStr = stripTBrks(rawRounds);
+                } else if (noTeamMatch) {
+                    [, rankStr, name, grade, state, rateStr, ptsStr, rawRounds] = noTeamMatch;
+                    roundsStr = stripTBrks(rawRounds);
+                } else if (minimalMatch) {
+                    // This format is missing Grade, Team, State.
+                    // We can assume Grade from context (sectionId) if needed, or leave empty.
+                    // rateStr is captured, ptsStr is captured.
+                    // "Post" column is ignored (captured as group 4 but not used).
+                    [, rankStr, name, rateStr, , ptsStr, rawRounds] = minimalMatch;
+                    roundsStr = stripTBrks(rawRounds);
                 } else {
-                    // Fallback regex for when Team is missing or different format?
-                    // Sometimes Team is empty?
-                    // Let's try a looser match if the strict one fails.
-                    // "   7  Daftuar, Ojas                        1  CA  1328  0.0  A52w  ---   ---   ---   ---"
-                    // Team is missing here!
-                    
-                    const matchNoTeam = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|K)\s+([A-Z]{2})\s+(\d+|Unr\.?)\s+(\d+\.?\d*)\s+(.*)$/);
-                    if (matchNoTeam) {
-                        const [_, rankStr, name, grade, state, rateStr, ptsStr, roundsStr] = matchNoTeam;
-                        // Logic same as above...
-                         const roundCodes = roundsStr.trim().split(/\s+/);
-                         const pairings: Pairing[] = roundCodes.map((code, index) => {
-                             // ... (same pairing logic)
-                             let color: 'W' | 'B' = 'W';
-                             let opponentId = '';
-                             let result: 'W' | 'L' | 'D' | 'Pending' = 'Pending';
-                             if (code.match(/^[A-Z]\d+[wb]$/)) {
-                                 const m = code.match(/^[A-Z](\d+)([wb])$/);
-                                 if (m) {
-                                     opponentId = m[1];
-                                     color = m[2] === 'w' ? 'W' : 'B';
-                                 }
-                             } else if (code.includes('-B-')) {
-                                result = 'W'; opponentId = 'Bye';
-                             } else if (code.includes('-H-')) {
-                                result = 'D'; opponentId = 'Half-Pt Bye';
-                             }
-                             return { 
-                                 round: index + 1, 
-                                 opponentName: opponentId ? `Opponent #${opponentId}` : 'Unknown', 
-                                 opponentRating: 0, 
-                                 color, 
-                                 result, 
-                                 rawResult: code,
-                                 board: 0 
-                             };
-                         });
-
-                        players.push({
-                            id: name,
-                            name: name.trim(),
-                            rating: rateStr.startsWith('Unr') ? 0 : parseInt(rateStr),
-                            state: state,
-                            school: "", // No team
-                            points: parseFloat(ptsStr),
-                            rank: parseInt(rankStr),
-                            pairings: pairings
-                        });
+                    // Fallback: Try to find Rank and Points, assume everything between is Name/Info
+                    // This handles cases where columns are totally weird but Rank and Pts are identifiable.
+                    // Rank is start, Pts is a float followed by TBrks/Rounds
+                    const fallback = line.match(/^\s*(\d+)\s+(.+?)\s+.*\s+(\d+\.?\d*)\s+(.*)$/);
+                    if (fallback) {
+                        [, rankStr, name, ptsStr, rawRounds] = fallback;
+                        roundsStr = stripTBrks(rawRounds);
+                    } else {
+                        return; // Skip line
                     }
                 }
+
+                // Parse rounds
+                // Detect if we need wide split (if rounds look like "W 120w")
+                // "W 120w" has a space. "W120" does not.
+                // If we split by single space, "W 120w" becomes "W", "120w".
+                // We want to keep them together if possible, OR re-merge them.
+                
+                // Strategy: Split by 2+ spaces first.
+                // If the resulting chunks look like "W 120w", good.
+                // If they look like "W" and "120w" (separated by 1 space), we might have an issue if we split by 1 space.
+                
+                // Let's try splitting by 2+ spaces.
+                let roundCodes = roundsStr.trim().split(/\s{2,}/);
+                
+                // If that resulted in very few rounds (e.g. 1 giant string), maybe they are single-space separated?
+                // But "W 120w" implies single space *within* a round.
+                // So 2+ spaces is the safer delimiter between rounds.
+                
+                // However, if the rounds are "W120 L30" (single space between rounds), split by 2 spaces fails.
+                // But usually US Chess crosstables align columns with multiple spaces.
+                
+                // Let's refine: If a chunk looks like "W" or "L" or "D", it might be a detached result.
+                
+                const pairings: Pairing[] = roundCodes.map((code, index) => {
+                    let color: 'W' | 'B' = 'W'; // default
+                    let opponentId = '';
+                    let result: 'W' | 'L' | 'D' | 'Pending' = 'Pending';
+                    
+                    const cleanCode = code.trim();
+
+                    // Check for "Result OpponentColor" format (e.g. "W 120w", "L 5b")
+                    const spaceMatch = cleanCode.match(/^([WLD])\s+(\d+)([wb])$/);
+                    if (spaceMatch) {
+                        result = spaceMatch[1] as 'W' | 'L' | 'D';
+                        opponentId = spaceMatch[2];
+                        color = spaceMatch[3] === 'w' ? 'W' : 'B';
+                    }
+                    // Check for "X146" (Forfeit Win?)
+                    else if (cleanCode.match(/^X\s*(\d+)$/)) {
+                        result = 'W';
+                        opponentId = cleanCode.replace('X', '').trim();
+                    }
+                    // Check for "F72" (Forfeit Loss?)
+                    else if (cleanCode.match(/^F\s*(\d+)$/)) {
+                        result = 'L';
+                        opponentId = cleanCode.replace('F', '').trim();
+                    }
+                    // Standard formats "W120", "L5"
+                    else if (cleanCode.match(/^[WLD]\s*\d+$/)) {
+                         const m = cleanCode.match(/^([WLD])\s*(\d+)$/);
+                         if (m) {
+                             result = m[1] as 'W' | 'L' | 'D';
+                             opponentId = m[2];
+                             // Color unknown from this format usually, default to W or alternating?
+                             // We'll leave it as default W for now.
+                         }
+                    }
+                    // Pairing only formats "A48w"
+                    else if (cleanCode.match(/^[A-Z]\d+[wb]$/)) {
+                         const m = cleanCode.match(/^[A-Z](\d+)([wb])$/);
+                         if (m) {
+                             opponentId = m[1];
+                             color = m[2] === 'w' ? 'W' : 'B';
+                         }
+                    } else if (cleanCode.includes('-B-')) {
+                        result = 'W'; opponentId = 'Bye';
+                    } else if (cleanCode.includes('-H-')) {
+                        result = 'D';
+                        opponentId = 'Half-Pt Bye';
+                    } else if (cleanCode.includes('---')) {
+                        // Not played
+                        result = 'Pending';
+                    }
+                    
+                    return {
+                        round: index + 1,
+                        opponentName: opponentId ? `Opponent #${opponentId}` : 'Unknown',
+                        opponentRating: 0,
+                        color,
+                        result,
+                        rawResult: cleanCode,
+                        board: 0
+                    };
+                });
+
+                players.push({
+                    id: name,
+                    name: name.trim(),
+                    rating: rateStr.startsWith('Unr') ? 0 : parseInt(rateStr),
+                    state: state,
+                    school: team,
+                    points: parseFloat(ptsStr),
+                    rank: parseInt(rankStr),
+                    pairings: pairings
+                });
             });
             
             return players;
@@ -432,96 +470,69 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                 
                 // Format:
                 // Rd  Bd    Scr  White                                          Scr  Black
-                // 01  523.       Maddela, Abhiram (0.0,ININRE,919)                   Ye, Brian (0.0,CAIRBR,1887)
-                
-                // Regex to capture:
-                // Round: (\d+)
-                // Board: (\d+)\.?
-                // White Info: (.+?)
-                // Black Info: (.+?)
-                // Note: Scores might be empty or present.
-                // The columns seem fixed width or separated by multiple spaces.
-                // Let's try splitting by 2+ spaces again, but be careful about names.
-                
-                // " 01  523.       Maddela, Abhiram (0.0,ININRE,919)                   Ye, Brian (0.0,CAIRBR,1887)"
-                // Parts:
-                // 0: "" (empty start)
-                // 1: "01"
-                // 2: "523."
-                // 3: "Maddela, Abhiram (0.0,ININRE,919)"
-                // 4: "Ye, Brian (0.0,CAIRBR,1887)"
+                // 02  523.       Ye, Brian (1.0,CAIRBR,1887)                       Yenamandra, Srikar (1.0,CARKRK,1144)
                 
                 lines.forEach(line => {
                     if (!line.trim() || line.includes('Rd') || line.includes('White')) return;
 
-                    // Regex approach
-                    // Rd (2 digits)
-                    // Space
-                    // Bd (digits + dot?)
-                    // Space
-                    // Scr (optional)
-                    // White Name + Info
-                    // Space
-                    // Scr (optional)
-                    // Black Name + Info
-                    
-                    // Let's try to extract the names which contain the useful info.
-                    // Name format: "Last, First (Score,Team,Rate)"
-                    
-                    // " 01  523.       Maddela, Abhiram (0.0,ININRE,919)                   Ye, Brian (0.0,CAIRBR,1887)"
-                    
-                    // Match Round and Board first
-                    const prefixMatch = line.match(/^\s*(\d+)\s+(\d+)\.?\s+/);
-                    if (!prefixMatch) {
-                        // Check for BYE lines which might look different?
-                        // " 01        0.5  Salimova, Malika (0.0,WASTHW,144)              BYE  REQUESTED"
-                        // Round is present, Board is missing/empty?
-                        // " 01        0.5" -> Round 01, Score 0.5?
-                        return;
-                    }
-                    
-                    const round = parseInt(prefixMatch[1]);
-                    const board = parseInt(prefixMatch[2]);
-                    
-                    // Remove the prefix to parse the rest
-                    const rest = line.substring(prefixMatch[0].length);
-                    
-                    // Now we have "      Maddela, Abhiram (0.0,ININRE,919)                   Ye, Brian (0.0,CAIRBR,1887)"
-                    // Split by large gap?
-                    const parts = rest.split(/\s{3,}/).filter(p => p.trim());
-                    
-                    // If 2 parts: White and Black
-                    // If 3 parts: Score White Score Black? No, usually score is small.
-                    // "      Maddela, Abhiram (0.0,ININRE,919)"
-                    
-                    // Helper to extract name from "Last, First (Score,Team,Rate)"
-                    const parsePlayer = (text: string) => {
-                        // Find the last parenthesis group
-                        const parenMatch = text.match(/(.*)\s+\((.*)\)$/);
-                        if (parenMatch) {
-                            return {
-                                name: parenMatch[1].trim(),
-                                info: parenMatch[2] // "0.0,ININRE,919"
-                            };
-                        }
-                        // Fallback if no parens (e.g. "BYE REQUESTED")
-                        return { name: text.trim(), info: '' };
-                    };
+                    // Regex approach:
+                    // 1. Round (digits)
+                    // 2. Board (digits + optional dot)
+                    // 3. Optional Score for White (digits + dot + digits)
+                    // 4. White Name + Info (everything until the big gap)
+                    // 5. Gap (2+ spaces)
+                    // 6. Optional Score for Black
+                    // 7. Black Name + Info (rest of line)
 
-                    if (parts.length >= 2) {
-                        // Assume first is White, last is Black (ignoring middle scores if any)
-                        // Actually, looking at the example:
-                        // "Maddela, Abhiram (0.0,ININRE,919)"
-                        // "Ye, Brian (0.0,CAIRBR,1887)"
+                    // Note: The "Scr" column might be empty.
+                    // The gap between White and Black is the most reliable delimiter.
+                    
+                    // Regex:
+                    // ^\s*(\d+)       -> Round (Group 1)
+                    // \s+             -> Spaces
+                    // (\d+)\.?        -> Board (Group 2)
+                    // \s+             -> Spaces
+                    // (?:([\d\.]+)\s+)? -> Optional White Score (Group 3)
+                    // (.+?)           -> White Name (Group 4) - lazy match
+                    // \s{2,}          -> The Gap (at least 2 spaces)
+                    // (?:([\d\.]+)\s+)? -> Optional Black Score (Group 5)
+                    // (.+)            -> Black Name (Group 6) - rest of line
+                    
+                    const match = line.match(/^\s*(\d+)\s+(\d+)\.?\s+(?:([\d\.]+)\s+)?(.+?)\s{2,}(?:([\d\.]+)\s+)?(.+)$/);
+                    
+                    if (match) {
+                        const round = parseInt(match[1]);
+                        const board = parseInt(match[2]);
+                        // match[3] is White Score (ignored for now)
+                        const whiteRaw = match[4].trim();
+                        // match[5] is Black Score (ignored for now)
+                        const blackRaw = match[6].trim();
                         
-                        const whiteRaw = parts[0];
-                        const blackRaw = parts[parts.length - 1];
+                        // Helper to extract name from "Last, First (Score,Team,Rate)"
+                        const parsePlayer = (text: string) => {
+                            // Ensure text is a string and trimmed
+                            const cleanText = (text || "").trim();
+                            if (!cleanText) return { name: "Unknown", info: "" };
+
+                            // Find the last parenthesis group
+                            // We use a greedy match for the name part to capture everything up to the last (...)
+                            // Example: "Yenamandra, Srikar (1.0,CARKRK,1144)"
+                            // Match: Group 1 = "Yenamandra, Srikar", Group 2 = "1.0,CARKRK,1144"
+                            const parenMatch = cleanText.match(/^(.*)\s+\(([^)]+)\)$/);
+                            
+                            if (parenMatch) {
+                                return {
+                                    name: parenMatch[1].trim(),
+                                    info: parenMatch[2].trim()
+                                };
+                            }
+                            // Fallback if no parens (e.g. "BYE REQUESTED")
+                            return { name: cleanText, info: '' };
+                        };
                         
                         const white = parsePlayer(whiteRaw);
                         const black = parsePlayer(blackRaw);
                         
-                        // Parse ratings from info if needed, but we mainly need names to link.
-                        // info: "0.0,ININRE,919" -> Score, Team, Rate
                         const parseRating = (info: string) => {
                             const p = info.split(',');
                             return p.length >= 3 ? parseInt(p[2]) : 0;
@@ -549,6 +560,42 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                             opponentName: white.name,
                             opponentRating: whiteRating,
                             opponentInfo: `(${white.info})`,
+                            result: 'Pending'
+                        };
+                        return; // Done with this line
+                    }
+
+                    // Special case for BYE lines or "Please wait" lines
+                    // " 02        1.0  Worthington, Andrew (0.0,WARHLI,100)         Please wait at Results Table"
+                    // " 02        0.5  Bysani, Aakash (0.0,WASASS,736)              BYE  REQUESTED"
+                    // Structure: Round, Spaces, Score, Spaces, Name+Info, Spaces, Message
+                    
+                    const byeMatch = line.match(/^\s*(\d+)\s+(?:[\d\.]+\s+)?(.+?)\s{2,}(BYE\s+REQUESTED|Please wait.*)$/);
+                    if (byeMatch) {
+                         const round = parseInt(byeMatch[1]);
+                         const playerRaw = byeMatch[2].trim();
+                         const message = byeMatch[3].trim();
+                         
+                         const parsePlayer = (text: string) => {
+                            const parenMatch = text.match(/(.*)\s+\((.*)\)$/);
+                            if (parenMatch) {
+                                return {
+                                    name: parenMatch[1].trim(),
+                                    info: parenMatch[2]
+                                };
+                            }
+                            return { name: text.trim(), info: '' };
+                        };
+                        
+                        const player = parsePlayer(playerRaw);
+                        
+                        pairings[player.name] = {
+                            round,
+                            board: 0,
+                            color: 'W', 
+                            opponentName: message,
+                            opponentRating: 0,
+                            opponentInfo: '',
                             result: 'Pending'
                         };
                     }
