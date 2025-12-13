@@ -55,28 +55,75 @@ export async function fetchSections(): Promise<Section[]> {
         return href.includes('page=STANDINGS') && href.includes('xsection=');
     });
 
-    const sections: Section[] = [];
-    const seenIds = new Set<string>();
+    const sectionsMap = new Map<string, Section>();
 
     sectionLinks.forEach(link => {
         const href = link.getAttribute('href') || '';
         const match = href.match(/xsection=(\d+)/);
         if (match) {
             const id = match[1];
-            if (seenIds.has(id)) return;
-            seenIds.add(id);
-
-            const name = clean(link.textContent);
-            // Try to guess grade level from name
-            let gradeLevel = name.replace(/\D/g, '');
-            if (name.toLowerCase().includes('kindergarten') || name.toLowerCase().includes('k-')) gradeLevel = 'K';
-
-            sections.push({
-                id,
-                name,
-                gradeLevel
-            });
+            const rawName = clean(link.textContent);
+            
+            // Check if the name is generic
+            const isGeneric = ['STANDINGS', 'PAIRINGS', 'WALLCHART', 'MENU', 'HOME', 'TEAM'].includes(rawName.toUpperCase());
+            
+            const existing = sectionsMap.get(id);
+            
+            if (!existing) {
+                // First time seeing this ID, add it regardless of name quality (we'll fix later if needed)
+                sectionsMap.set(id, {
+                    id,
+                    name: rawName,
+                    gradeLevel: '' 
+                });
+            } else {
+                // We have an entry. Check if we can improve the name.
+                const currentNameIsGeneric = ['STANDINGS', 'PAIRINGS', 'WALLCHART', 'MENU', 'HOME', 'TEAM'].includes(existing.name.toUpperCase());
+                
+                if (currentNameIsGeneric && !isGeneric) {
+                    // Found a real name, replace the generic one
+                    sectionsMap.set(id, { ...existing, name: rawName });
+                } else if (!isGeneric && !currentNameIsGeneric) {
+                    // Both are real names. Prefer the one that looks more like a title (longer, or contains "Grade")
+                    if (rawName.length > existing.name.length || rawName.includes('Grade')) {
+                        sectionsMap.set(id, { ...existing, name: rawName });
+                    }
+                }
+            }
         }
+    });
+
+    // Post-process sections to fix any that are still generic
+    const sections = Array.from(sectionsMap.values()).map(section => {
+        let name = section.name;
+        const isGeneric = ['STANDINGS', 'PAIRINGS', 'WALLCHART', 'MENU', 'HOME', 'TEAM'].includes(name.toUpperCase());
+        
+        if (isGeneric) {
+            // Synthesize a name based on ID
+            // Assuming IDs 1-12 correspond to Grades 1-12
+            if (section.id === '13' || section.id === '0' || section.id === 'K') {
+                 name = "Kindergarten Championship";
+            } else {
+                 const idNum = parseInt(section.id);
+                 if (!isNaN(idNum)) {
+                     const suffix = (idNum === 1) ? 'st' : (idNum === 2) ? 'nd' : (idNum === 3) ? 'rd' : 'th';
+                     name = `${idNum}${suffix} Grade Championship`;
+                 } else {
+                     name = `Grade ${section.id} Championship`;
+                 }
+            }
+        }
+        
+        // Calculate grade level
+        let gradeLevel = name.replace(/\D/g, '');
+        if (name.toLowerCase().includes('kindergarten') || name.toLowerCase().includes('k-')) gradeLevel = 'K';
+        
+        // If grade level parsing failed but we have a numeric ID, use ID
+        if (!gradeLevel && !isNaN(parseInt(section.id))) {
+             gradeLevel = section.id;
+        }
+
+        return { ...section, name, gradeLevel };
     });
 
     // Sort sections by ID (usually numeric)

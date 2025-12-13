@@ -66,9 +66,6 @@ export function Home() {
                     <h3 className="text-xl font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">
                     {section.name}
                     </h3>
-                    <p className="text-sm text-slate-500 mt-1">
-                    View Standings & Pairings
-                    </p>
                 </div>
                 </Link>
             </motion.div>
