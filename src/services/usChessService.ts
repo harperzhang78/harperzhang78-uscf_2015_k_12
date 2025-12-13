@@ -12,29 +12,35 @@ async function fetchHtml(url: string): Promise<string> {
   const separator = url.includes('?') ? '&' : '?';
   const urlWithTs = `${url}${separator}_t=${timestamp}`;
   
+  console.log(`[usChessService] fetchHtml called for: ${urlWithTs}`);
+  
   let lastError;
 
   for (const proxy of PROXIES) {
-      console.log(`Fetching via ${proxy}...`);
+      console.log(`[usChessService] Fetching via ${proxy}...`);
       try {
         const response = await fetch(`${proxy}${encodeURIComponent(urlWithTs)}`);
-        if (!response.ok) throw new Error(`Status: ${response.status}`);
+        if (!response.ok) {
+            console.warn(`[usChessService] Proxy ${proxy} returned status ${response.status}`);
+            throw new Error(`Status: ${response.status}`);
+        }
         const text = await response.text();
         
         // Basic validation: check if it looks like HTML and is not too short
         if (text.length < 500) {
-            console.warn(`Response from ${proxy} too short (${text.length} bytes). Trying next...`);
+            console.warn(`[usChessService] Response from ${proxy} too short (${text.length} bytes). Trying next...`);
             continue;
         }
         
-        console.log(`Fetched ${text.length} bytes from ${proxy}`);
+        console.log(`[usChessService] Successfully fetched ${text.length} bytes from ${proxy}`);
         return text;
       } catch (error) {
-        console.error(`Error fetching via ${proxy}:`, error);
+        console.error(`[usChessService] Error fetching via ${proxy}:`, error);
         lastError = error;
       }
   }
   
+  console.error(`[usChessService] All proxies failed.`);
   throw lastError || new Error("All proxies failed");
 }
 
@@ -136,12 +142,47 @@ export async function fetchSections(): Promise<Section[]> {
   }
 }
 
-export async function fetchSectionData(sectionId: string): Promise<Player[]> {
+export async function fetchSectionData(sectionId: string): Promise<{ players: Player[], sectionName: string }> {
   try {
     const url = `${BASE_URL}?page=STANDINGS&xsection=${sectionId}`;
     const html = await fetchHtml(url);
     const parser = new DOMParser();
     const doc = parser.parseFromString(html, 'text/html');
+
+    // Extract Section Name
+    // Usually in a <font size=+1><b>...</b></font> or similar header
+    let sectionName = "";
+    const fonts = doc.querySelectorAll('font');
+    for (const font of Array.from(fonts)) {
+        if (font.getAttribute('size') === '+1' || font.getAttribute('size') === '4') {
+            const b = font.querySelector('b');
+            if (b) {
+                // Text might be "2025 National K-12 Grade Championship<br>12th Grade Championship<br>Standings"
+                // We want the middle part usually.
+                const text = b.innerHTML.replace(/<br\s*\/?>/gi, '\n');
+                const parts = text.split('\n').map(s => clean(s));
+                // Usually part 0 is Tournament Name, part 1 is Section Name, part 2 is "Standings"
+                if (parts.length >= 2) {
+                    // Filter out "Standings"
+                    const potentialNames = parts.filter(p => !p.toUpperCase().includes('STANDINGS') && !p.toUpperCase().includes('TOURNAMENT'));
+                    // Take the last one that looks like a section name
+                    if (potentialNames.length > 0) {
+                        sectionName = potentialNames[potentialNames.length - 1];
+                    }
+                }
+            }
+        }
+    }
+    
+    // Fallback if not found
+    if (!sectionName) {
+        // Try to find it in title?
+        const title = doc.querySelector('title');
+        if (title) {
+             // "Standings for 12th Grade Championship"
+             sectionName = title.textContent?.replace('Standings for', '').trim() || "";
+        }
+    }
 
     // Parse Standings Table
     // The data is inside <div class="crosstable"><pre>...</pre></div>
@@ -363,10 +404,10 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
                 });
             });
             
-            return players;
+            return { players, sectionName };
         }
     }
-
+    
     // Fallback to Table Parsing if crosstable div not found
     const tables = Array.from(doc.querySelectorAll('table'));
     console.log(`Found ${tables.length} tables`);
@@ -409,7 +450,7 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
              console.log("Falling back to largest table with " + bigTable.rows.length + " rows");
              bestTable = bigTable;
         } else {
-             return [];
+             return { players: [], sectionName };
         }
     }
     
@@ -429,7 +470,7 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
 
     const dataRows = rows.slice(headerIndex + 1);
 
-    dataRows.forEach(row => {
+    dataRows.forEach((row, index) => {
         const cols = row.querySelectorAll('td');
         if (cols.length < 3) return;
 
@@ -479,7 +520,7 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
         }
 
         players.push({
-            id: name,
+            id: `${name}-${index}`, // Ensure unique ID for React keys
             name: name,
             rating,
             state,
@@ -490,11 +531,13 @@ export async function fetchSectionData(sectionId: string): Promise<Player[]> {
         });
     });
 
-    return players;
+    return { players, sectionName };
 
   } catch (e) {
     console.error("Error fetching section data", e);
-    return [];
+    // Return empty array instead of static fallback to ensure we don't show fake data
+    // But we need to match the return type
+    return { players: [], sectionName: "" };
   }
 }
 
@@ -555,58 +598,44 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                         // match[5] is Black Score (ignored for now)
                         const blackRaw = match[6].trim();
                         
-                        // Helper to extract name from "Last, First (Score,Team,Rate)"
-                        const parsePlayer = (text: string) => {
-                            // Ensure text is a string and trimmed
+                        // Helper to extract clean name for KEY lookup
+                        // We still need the clean name to match the player in the standings list
+                        const getCleanName = (text: string) => {
                             const cleanText = (text || "").trim();
-                            if (!cleanText) return { name: "Unknown", info: "" };
-
-                            // Find the last parenthesis group
-                            // We use a greedy match for the name part to capture everything up to the last (...)
-                            // Example: "Yenamandra, Srikar (1.0,CARKRK,1144)"
-                            // Match: Group 1 = "Yenamandra, Srikar", Group 2 = "1.0,CARKRK,1144"
-                            const parenMatch = cleanText.match(/^(.*)\s+\(([^)]+)\)$/);
-                            
+                            // Extract name before parenthesis
+                            const parenMatch = cleanText.match(/^(.*)\s+\(/);
                             if (parenMatch) {
-                                return {
-                                    name: parenMatch[1].trim(),
-                                    info: parenMatch[2].trim()
-                                };
+                                return parenMatch[1].trim();
                             }
-                            // Fallback if no parens (e.g. "BYE REQUESTED")
-                            return { name: cleanText, info: '' };
+                            return cleanText;
                         };
                         
-                        const white = parsePlayer(whiteRaw);
-                        const black = parsePlayer(blackRaw);
-                        
-                        const parseRating = (info: string) => {
-                            const p = info.split(',');
-                            return p.length >= 3 ? parseInt(p[2]) : 0;
-                        };
-                        
-                        const whiteRating = parseRating(white.info);
-                        const blackRating = parseRating(black.info);
+                        const whiteKey = getCleanName(whiteRaw);
+                        const blackKey = getCleanName(blackRaw);
 
                         // Store pairing for White
-                        pairings[white.name] = {
+                        pairings[whiteKey] = {
                             round,
                             board,
                             color: 'W',
-                            opponentName: black.name,
-                            opponentRating: blackRating,
-                            opponentInfo: `(${black.info})`,
+                            opponentName: blackKey,
+                            opponentRating: 0,
+                            opponentInfo: '',
+                            fullWhiteName: whiteRaw,
+                            fullBlackName: blackRaw,
                             result: 'Pending' 
                         };
                         
                         // Store pairing for Black
-                        pairings[black.name] = {
+                        pairings[blackKey] = {
                             round,
                             board,
                             color: 'B',
-                            opponentName: white.name,
-                            opponentRating: whiteRating,
-                            opponentInfo: `(${white.info})`,
+                            opponentName: whiteKey,
+                            opponentRating: 0,
+                            opponentInfo: '',
+                            fullWhiteName: whiteRaw,
+                            fullBlackName: blackRaw,
                             result: 'Pending'
                         };
                         return; // Done with this line

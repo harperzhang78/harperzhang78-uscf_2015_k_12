@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search, ArrowLeft, Users, ListOrdered, Loader2, RefreshCw } from 'lucide-react';
 import { Player } from '../data/mockData';
-import { fetchSectionData, fetchPairings, fetchSections } from '../services/usChessService';
+import { fetchSectionData, fetchPairings } from '../services/usChessService';
 import { cn } from '../lib/utils';
 
 export function SectionView() {
@@ -17,66 +17,107 @@ export function SectionView() {
   const [sectionName, setSectionName] = useState<string>("");
 
   // Fetch section name if not in static list (since we are using dynamic IDs now)
+  // Removed redundant fetchSections call. We get the name from fetchSectionData now.
+
+  const [pairingsFetched, setPairingsFetched] = useState(false);
+
+  // Load Standings (always needed for player list and section name)
   useEffect(() => {
-    async function getSectionName() {
+    async function loadStandings() {
+        console.log(`[SectionView] loadStandings triggered for sectionId: ${sectionId}`);
         if (!sectionId) return;
         
+        setIsLoadingData(true);
+        setDataError(null);
+        setPairingsFetched(false); // Reset for new section
+        
         try {
-            const sections = await fetchSections();
-            const found = sections.find(s => s.id === sectionId);
-            if (found) setSectionName(found.name);
-            else setSectionName(`Section ${sectionId}`);
-        } catch {
-            setSectionName(`Section ${sectionId}`);
+            console.log(`[SectionView] Calling fetchSectionData...`);
+            const standingsResult = await fetchSectionData(sectionId);
+            console.log(`[SectionView] fetchSectionData returned`, standingsResult);
+            const standingsData = standingsResult.players;
+            
+            if (standingsResult.sectionName) {
+                setSectionName(standingsResult.sectionName);
+            } else {
+                 const idNum = parseInt(sectionId);
+                 if (!isNaN(idNum)) {
+                     const suffix = (idNum === 1) ? 'st' : (idNum === 2) ? 'nd' : (idNum === 3) ? 'rd' : 'th';
+                     setSectionName(`${idNum}${suffix} Grade Championship`);
+                 } else {
+                     setSectionName(`Grade ${sectionId}`);
+                 }
+            }
+            
+            if (standingsData.length === 0) {
+               console.warn(`[SectionView] No standings data found.`);
+               setDataError("No standings found. The tournament might not have started yet.");
+               setPlayers([]);
+            } else {
+               console.log(`[SectionView] Setting ${standingsData.length} players.`);
+               setPlayers(standingsData);
+            }
+        } catch (e) {
+            console.error(`[SectionView] Error loading standings:`, e);
+            setDataError("Failed to load tournament data.");
+        } finally {
+            console.log(`[SectionView] loadStandings finished, setting isLoadingData to false.`);
+            setIsLoadingData(false);
         }
     }
-    getSectionName();
+    
+    loadStandings();
   }, [sectionId]);
 
+  // Load Pairings (lazy)
   useEffect(() => {
-    async function loadData() {
-      if (!sectionId) return;
-      setIsLoadingData(true);
-      setDataError(null);
-      try {
-        // Run in parallel
-        const [standingsData, pairingsData] = await Promise.all([
-            fetchSectionData(sectionId),
-            fetchPairings(sectionId)
-        ]);
-
-        if (standingsData.length === 0) {
-           setDataError("No standings found. The tournament might not have started yet.");
-        } else {
-           // Merge pairings into players
-           const mergedPlayers = standingsData.map(p => {
-               const currentPairing = pairingsData[p.name];
-               let playerPairings = p.pairings || [];
-               
-               if (currentPairing) {
-                   // Check if this round is already in the history
-                   const exists = playerPairings.find(ep => ep.round === currentPairing.round);
-                   if (!exists) {
-                       playerPairings = [...playerPairings, currentPairing];
-                   } else {
-                       // Update existing pairing with more info if available (e.g. board number)
-                       playerPairings = playerPairings.map(ep => 
-                           ep.round === currentPairing.round ? { ...ep, ...currentPairing } : ep
-                       );
-                   }
-               }
-               return { ...p, pairings: playerPairings };
-           });
-           setPlayers(mergedPlayers);
-        }
-      } catch (e) {
-        setDataError("Failed to load tournament data.");
-      } finally {
-        setIsLoadingData(false);
+      async function loadPairings() {
+          if (!sectionId || activeTab !== 'pairings' || pairingsFetched) return;
+          
+          setIsLoadingData(true);
+          try {
+              const pairingsData = await fetchPairings(sectionId);
+              
+              setPlayers(currentPlayers => {
+                   return currentPlayers.map(p => {
+                       // Try exact match first
+                       let currentPairing = pairingsData[p.name];
+                       
+                       // If not found, try case-insensitive
+                       if (!currentPairing) {
+                           const key = Object.keys(pairingsData).find(k => k.toLowerCase() === p.name.toLowerCase());
+                           if (key) currentPairing = pairingsData[key];
+                       }
+    
+                       let playerPairings = p.pairings || [];
+                       
+                       if (currentPairing) {
+                           // Check if this round is already in the history
+                           const exists = playerPairings.find(ep => ep.round === currentPairing.round);
+                           if (!exists) {
+                               playerPairings = [...playerPairings, currentPairing];
+                           } else {
+                               // Update existing pairing with more info if available (e.g. board number)
+                               playerPairings = playerPairings.map(ep => 
+                                   ep.round === currentPairing.round ? { ...ep, ...currentPairing } : ep
+                               );
+                           }
+                       }
+                       return { ...p, pairings: playerPairings };
+                   });
+              });
+              
+              setPairingsFetched(true);
+          } catch (e) {
+              console.error("Failed to load pairings", e);
+              // Don't set error here to avoid blocking standings view, just log it
+          } finally {
+              setIsLoadingData(false);
+          }
       }
-    }
-    loadData();
-  }, [sectionId]);
+      
+      loadPairings();
+  }, [sectionId, activeTab, pairingsFetched]);
 
   const filteredPlayers = useMemo(() => {
     if (!searchQuery) return players;
@@ -255,21 +296,24 @@ export function SectionView() {
                     // But if we just list players, we show their pairing.
                     
                     const isWhite = pairing.color === 'W';
-                    const whiteName = isWhite ? player.name : pairing.opponentName;
-                    const blackName = isWhite ? pairing.opponentName : player.name;
                     
-                    // Get info for the main player from the player object
+                    // Use full names if available (from pairing parse), otherwise fallback
+                    const whiteName = pairing.fullWhiteName || (isWhite ? player.name : pairing.opponentName);
+                    const blackName = pairing.fullBlackName || (isWhite ? pairing.opponentName : player.name);
+                    
+                    // Get info for the main player from the player object (fallback)
                     const playerInfo = `(${player.points}, ${player.school}, ${player.rating || 'Unr.'})`;
                     
-                    // Get info for opponent from pairing object if available, otherwise look up
+                    // Get info for opponent from pairing object if available, otherwise look up (fallback)
                     let opponentInfo = pairing.opponentInfo || "";
                     if (!opponentInfo) {
                          const op = players.find(p => p.name === pairing.opponentName);
                          if (op) opponentInfo = `(${op.points}, ${op.school}, ${op.rating || 'Unr.'})`;
                     }
-
-                    const whiteInfo = isWhite ? playerInfo : opponentInfo;
-                    const blackInfo = isWhite ? opponentInfo : playerInfo;
+                    
+                    // If we have full names, we don't need extra info
+                    const whiteInfo = pairing.fullWhiteName ? "" : (isWhite ? playerInfo : opponentInfo);
+                    const blackInfo = pairing.fullBlackName ? "" : (isWhite ? opponentInfo : playerInfo);
 
                     return (
                       <tr key={player.id + '-pairing'} className="hover:bg-slate-50 transition-colors">
