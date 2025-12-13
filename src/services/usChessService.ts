@@ -598,16 +598,20 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                         // match[5] is Black Score (ignored for now)
                         const blackRaw = match[6].trim();
                         
+                        console.log(`[fetchPairings] Parsed: R${round} B${board} White="${whiteRaw}" Black="${blackRaw}"`);
+                        
                         // Helper to extract clean name for KEY lookup
                         // We still need the clean name to match the player in the standings list
                         const getCleanName = (text: string) => {
                             const cleanText = (text || "").trim();
                             // Extract name before parenthesis
                             const parenMatch = cleanText.match(/^(.*)\s+\(/);
+                            let name = cleanText;
                             if (parenMatch) {
-                                return parenMatch[1].trim();
+                                name = parenMatch[1].trim();
                             }
-                            return cleanText;
+                            // Normalize: remove extra spaces, lowercase
+                            return name.replace(/\s+/g, ' ').toLowerCase();
                         };
                         
                         const whiteKey = getCleanName(whiteRaw);
@@ -639,6 +643,8 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                             result: 'Pending'
                         };
                         return; // Done with this line
+                    } else {
+                        console.warn(`[fetchPairings] Regex failed for line: "${line}"`);
                     }
 
                     // Special case for BYE lines or "Please wait" lines

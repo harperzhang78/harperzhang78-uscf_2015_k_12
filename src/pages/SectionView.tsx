@@ -15,9 +15,16 @@ export function SectionView() {
   const [isLoadingData, setIsLoadingData] = useState(true);
   const [dataError, setDataError] = useState<string | null>(null);
   const [sectionName, setSectionName] = useState<string>("");
+  const [displayPairings, setDisplayPairings] = useState<any[]>([]); // Store raw pairings list for display
 
   // Fetch section name if not in static list (since we are using dynamic IDs now)
   // Removed redundant fetchSections call. We get the name from fetchSectionData now.
+
+  // Debug: Check mount/unmount
+  useEffect(() => {
+    console.log('[SectionView] MOUNTED');
+    return () => console.log('[SectionView] UNMOUNTED');
+  }, []);
 
   const [pairingsFetched, setPairingsFetched] = useState(false);
 
@@ -77,40 +84,39 @@ export function SectionView() {
           setIsLoadingData(true);
           try {
               const pairingsData = await fetchPairings(sectionId);
+              // Convert map to array for display
+              // We want to show ALL pairings, not just those matching players in standings
+              // But we need to filter duplicates (White vs Black is same pairing)
+              // The fetchPairings returns a map keyed by player name, so every pairing is there twice (once for W, once for B)
               
-              setPlayers(currentPlayers => {
-                   return currentPlayers.map(p => {
-                       // Try exact match first
-                       let currentPairing = pairingsData[p.name];
-                       
-                       // If not found, try case-insensitive
-                       if (!currentPairing) {
-                           const key = Object.keys(pairingsData).find(k => k.toLowerCase() === p.name.toLowerCase());
-                           if (key) currentPairing = pairingsData[key];
-                       }
-    
-                       let playerPairings = p.pairings || [];
-                       
-                       if (currentPairing) {
-                           // Check if this round is already in the history
-                           const exists = playerPairings.find(ep => ep.round === currentPairing.round);
-                           if (!exists) {
-                               playerPairings = [...playerPairings, currentPairing];
-                           } else {
-                               // Update existing pairing with more info if available (e.g. board number)
-                               playerPairings = playerPairings.map(ep => 
-                                   ep.round === currentPairing.round ? { ...ep, ...currentPairing } : ep
-                               );
-                           }
-                       }
-                       return { ...p, pairings: playerPairings };
-                   });
+              // Let's create a list of unique pairings to display
+              const uniquePairings: Pairing[] = [];
+              const seenBoards = new Set<number>();
+              
+              Object.values(pairingsData).forEach(p => {
+                  if (p.color === 'W') { // Only take White's perspective to avoid duplicates
+                      uniquePairings.push(p);
+                  } else if (p.opponentName === 'Bye' || p.opponentName === 'Half-Pt Bye' || p.opponentName.includes('Please wait')) {
+                      // Include Byes (which might be assigned to White or have no color)
+                      // If it's a bye, we should include it. 
+                      // Usually Byes are stored as White in our logic? 
+                      // Let's check if we already added this player? 
+                      // Actually, simpler: Just filter for Color 'W' OR if opponent is a Bye/Message
+                      
+                      // If p.color is 'W', we added it.
+                      // If p.color is 'B', we skip it (assuming White side exists).
+                      // But for Byes, we forced color 'W' in the parser for the player receiving the bye.
+                      // So checking p.color === 'W' is sufficient for Byes too.
+                  }
               });
               
+              // Sort by Board Number
+              uniquePairings.sort((a, b) => a.board - b.board);
+              
+              setDisplayPairings(uniquePairings);
               setPairingsFetched(true);
           } catch (e) {
               console.error("Failed to load pairings", e);
-              // Don't set error here to avoid blocking standings view, just log it
           } finally {
               setIsLoadingData(false);
           }
@@ -288,46 +294,29 @@ export function SectionView() {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
-                  {filteredPlayers.map((player) => {
-                    const pairing = player.pairings[0];
-                    if (!pairing) return null;
+                  {displayPairings.filter(p => {
+                      if (!searchQuery) return true;
+                      const q = searchQuery.toLowerCase();
+                      return (p.fullWhiteName || "").toLowerCase().includes(q) || 
+                             (p.fullBlackName || "").toLowerCase().includes(q) ||
+                             (p.opponentName || "").toLowerCase().includes(q); // For Byes
+                  }).map((pairing, idx) => {
+                    const whiteName = pairing.fullWhiteName || "Unknown";
+                    const blackName = pairing.fullBlackName || pairing.opponentName || "Unknown";
                     
-                    // Only show each pairing once? No, this is a player list view.
-                    // But if we just list players, we show their pairing.
-                    
-                    const isWhite = pairing.color === 'W';
-                    
-                    // Use full names if available (from pairing parse), otherwise fallback
-                    const whiteName = pairing.fullWhiteName || (isWhite ? player.name : pairing.opponentName);
-                    const blackName = pairing.fullBlackName || (isWhite ? pairing.opponentName : player.name);
-                    
-                    // Get info for the main player from the player object (fallback)
-                    const playerInfo = `(${player.points}, ${player.school}, ${player.rating || 'Unr.'})`;
-                    
-                    // Get info for opponent from pairing object if available, otherwise look up (fallback)
-                    let opponentInfo = pairing.opponentInfo || "";
-                    if (!opponentInfo) {
-                         const op = players.find(p => p.name === pairing.opponentName);
-                         if (op) opponentInfo = `(${op.points}, ${op.school}, ${op.rating || 'Unr.'})`;
-                    }
-                    
-                    // If we have full names, we don't need extra info
-                    const whiteInfo = pairing.fullWhiteName ? "" : (isWhite ? playerInfo : opponentInfo);
-                    const blackInfo = pairing.fullBlackName ? "" : (isWhite ? opponentInfo : playerInfo);
-
                     return (
-                      <tr key={player.id + '-pairing'} className="hover:bg-slate-50 transition-colors">
+                      <tr key={idx} className="hover:bg-slate-50 transition-colors">
                         <td className="p-4 text-center text-slate-500 font-medium">{pairing.round}</td>
-                        <td className="p-4 text-center text-slate-500">{pairing.board}</td>
+                        <td className="p-4 text-center text-slate-500">{pairing.board === 0 ? '-' : pairing.board}</td>
                         <td className="p-4">
-                          <div className={cn("font-medium", isWhite ? "text-slate-900" : "text-slate-500")}>
-                            {whiteName} <span className="text-xs text-slate-400 font-normal">{whiteInfo}</span>
+                          <div className="font-medium text-slate-900">
+                            {whiteName}
                           </div>
                         </td>
                         <td className="p-4 text-center font-mono text-slate-400">vs</td>
                         <td className="p-4">
-                          <div className={cn("font-medium", !isWhite ? "text-slate-900" : "text-slate-500")}>
-                            {blackName} <span className="text-xs text-slate-400 font-normal">{blackInfo}</span>
+                          <div className="font-medium text-slate-900">
+                            {blackName}
                           </div>
                         </td>
                       </tr>
