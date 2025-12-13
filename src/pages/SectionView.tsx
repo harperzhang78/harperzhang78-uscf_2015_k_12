@@ -254,7 +254,22 @@ export function SectionView() {
                   {filteredPlayers.map((player) => (
                     <tr key={player.id} className="hover:bg-slate-50 transition-colors">
                       <td className="p-4 text-center font-bold text-slate-700">{player.rank}</td>
-                      <td className="p-4 font-medium text-slate-900">{player.name}</td>
+                      <td className="p-4 font-medium text-slate-900">
+                          <a 
+                            href={`https://uscf.leafspark.org/lookup/${(() => {
+                                const parts = player.name.split(',').map(s => s.trim());
+                                if (parts.length < 2) return player.name;
+                                const lastName = parts[0];
+                                const firstName = parts[1].split(' ')[0]; // Take only the first part of the first name
+                                return `${firstName} ${lastName}`;
+                            })()}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-indigo-600 hover:underline decoration-indigo-600/30 underline-offset-2"
+                          >
+                            {player.name}
+                          </a>
+                      </td>
                       <td className="p-4 text-slate-600">{player.rating || 'Unr.'}</td>
                       <td className="p-4 text-slate-600">
                         <div className="flex flex-col">
