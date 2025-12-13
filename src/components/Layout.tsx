@@ -31,6 +31,10 @@ export function Layout() {
       <footer className="bg-slate-900 text-slate-400 py-8 mt-auto">
         <div className="container mx-auto px-4 text-center">
           <p className="mb-2">© 2025 K-12 Chess Championship Tracker</p>
+          <p className="text-sm text-slate-500 mb-2">Created by Incrediblepum</p>
+          <p className="text-xs text-slate-600">
+            Data sourced from the official <a href="https://new.uschess.org/k12-2025-championships" target="_blank" rel="noopener noreferrer" className="hover:text-slate-400 underline">US Chess K-12 Championship website</a>. Not affiliated with US Chess.
+          </p>
         </div>
       </footer>
     </div>

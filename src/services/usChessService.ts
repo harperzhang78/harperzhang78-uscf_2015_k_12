@@ -161,14 +161,26 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
                 // We want the middle part usually.
                 const text = b.innerHTML.replace(/<br\s*\/?>/gi, '\n');
                 const parts = text.split('\n').map(s => clean(s));
-                // Usually part 0 is Tournament Name, part 1 is Section Name, part 2 is "Standings"
-                if (parts.length >= 2) {
-                    // Filter out "Standings"
-                    const potentialNames = parts.filter(p => !p.toUpperCase().includes('STANDINGS') && !p.toUpperCase().includes('TOURNAMENT'));
-                    // Take the last one that looks like a section name
-                    if (potentialNames.length > 0) {
-                        sectionName = potentialNames[potentialNames.length - 1];
-                    }
+                
+                // Look for the part that contains "Grade" or "Kindergarten" but is NOT the main tournament title
+                // Main title usually contains "National K-12 Grade Championship"
+                
+                const gradePart = parts.find(p => 
+                    (p.includes('Grade') || p.includes('Kindergarten')) && 
+                    !p.includes('National K-12 Grade Championship')
+                );
+                
+                if (gradePart) {
+                    sectionName = gradePart;
+                    break; 
+                }
+                
+                // Fallback: Just take the second line if it exists and isn't "Standings"
+                if (!sectionName && parts.length >= 2) {
+                     const potential = parts[1];
+                     if (!potential.toUpperCase().includes('STANDINGS')) {
+                         sectionName = potential;
+                     }
                 }
             }
         }
@@ -182,6 +194,18 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
              // "Standings for 12th Grade Championship"
              sectionName = title.textContent?.replace('Standings for', '').trim() || "";
         }
+    }
+
+    // Final check: If the name is the generic tournament name, clear it so the UI can synthesize a better one
+    // We want specific grade names like "2nd Grade Championship", not the event title.
+    if (sectionName && (
+        sectionName.includes("National K-12 Grade Championship") || 
+        sectionName.includes("K-12 Grade Championships") ||
+        sectionName.trim() === "2025"
+    )) {
+        // If the extracted name is just the tournament title, it's useless. 
+        // Return empty so the frontend uses the ID-based fallback (e.g. "2nd Grade Championship")
+        sectionName = "";
     }
 
     // Parse Standings Table
@@ -277,6 +301,15 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
                 // 1  Gorczyca, Dalton  1390  0  1.0  W103 ...
                 const minimalMatch = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|Unr\.?)\s+(\d+)\s+(\d+\.?\d*)\s+(.*)$/);
 
+                // Regex 5: Missing Rating (Rank, Name, Team, Grade, State, [No Rating], Pts, ...)
+                // Example: 126 Frey... IDHATH 2 ID 0.0 ...
+                // Note: We enforce points to have a dot (\d+\.\d+) to distinguish from integer ratings
+                const missingRatingMatch = line.match(/^\s*(\d+)\s+(.+?)\s+([A-Z0-9]{2,})\s+(\d+|K)\s+([A-Z]{2})\s+(\d+\.\d+)\s+(.*)$/);
+
+                // Regex 6: Missing Team AND Rating (Rank, Name, [No Team], Grade, State, [No Rating], Pts, ...)
+                // Example: 150 Hooker... 3 WA 0.0 ...
+                const missingTeamAndRatingMatch = line.match(/^\s*(\d+)\s+(.+?)\s+(\d+|K)\s+([A-Z]{2})\s+(\d+\.\d+)\s+(.*)$/);
+
                 let rawRounds = "";
 
                 if (gradeFirstMatch) {
@@ -294,6 +327,15 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
                     // rateStr is captured, ptsStr is captured.
                     // "Post" column is ignored (captured as group 4 but not used).
                     [, rankStr, name, rateStr, , ptsStr, rawRounds] = minimalMatch;
+                    roundsStr = stripTBrks(rawRounds);
+                } else if (missingRatingMatch) {
+                    [, rankStr, name, team, grade, state, ptsStr, rawRounds] = missingRatingMatch;
+                    rateStr = "0"; // Default to 0/Unr
+                    roundsStr = stripTBrks(rawRounds);
+                } else if (missingTeamAndRatingMatch) {
+                    [, rankStr, name, grade, state, ptsStr, rawRounds] = missingTeamAndRatingMatch;
+                    rateStr = "0"; // Default
+                    team = ""; // Default
                     roundsStr = stripTBrks(rawRounds);
                 } else {
                     // Fallback: Try to find Rank and Points, assume everything between is Name/Info
@@ -319,16 +361,30 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
                 // If they look like "W" and "120w" (separated by 1 space), we might have an issue if we split by 1 space.
                 
                 // Let's try splitting by 2+ spaces.
-                let roundCodes = roundsStr.trim().split(/\s{2,}/);
+                // But sometimes rounds are only separated by 1 space if the columns are tight.
+                // e.g. "W 68w W 32b" -> "W 68w", "W 32b"
                 
-                // If that resulted in very few rounds (e.g. 1 giant string), maybe they are single-space separated?
-                // But "W 120w" implies single space *within* a round.
-                // So 2+ spaces is the safer delimiter between rounds.
+                // First, normalize spaces: replace multiple spaces with 2 spaces to act as delimiter, 
+                // BUT we need to be careful not to break "W 68w" (single space inside).
                 
-                // However, if the rounds are "W120 L30" (single space between rounds), split by 2 spaces fails.
-                // But usually US Chess crosstables align columns with multiple spaces.
+                // Regex strategy: Look for patterns that look like rounds and extract them.
+                // A round usually looks like:
+                // 1. "W 123w" (Result, Space, ID, Color)
+                // 2. "W123" (Result, ID)
+                // 3. "A123w" (Pairing only)
+                // 4. "-B-" or "-H-" or "---"
                 
-                // Let's refine: If a chunk looks like "W" or "L" or "D", it might be a detached result.
+                // Let's try to match all round patterns globally.
+                const roundPattern = /([WLD]\s+\d+[wb]?)|([WLD]\d+[wb]?)|([A-Z]\d+[wb]?)|(-[BH]-)|(---)|(X\s*\d+)|(F\s*\d+)/g;
+                
+                let roundCodes: string[] = [];
+                const matches = roundsStr.match(roundPattern);
+                if (matches) {
+                    roundCodes = matches;
+                } else {
+                    // Fallback to splitting by space if regex fails completely (unlikely)
+                    roundCodes = roundsStr.trim().split(/\s{2,}/);
+                }
                 
                 const pairings: Pairing[] = roundCodes.map((code, index) => {
                     let color: 'W' | 'B' = 'W'; // default
@@ -651,35 +707,40 @@ export async function fetchPairings(sectionId: string): Promise<Record<string, P
                     // " 02        1.0  Worthington, Andrew (0.0,WARHLI,100)         Please wait at Results Table"
                     // " 02        0.5  Bysani, Aakash (0.0,WASASS,736)              BYE  REQUESTED"
                     // Structure: Round, Spaces, Score, Spaces, Name+Info, Spaces, Message
+                    // Note: Board number is missing in these lines.
                     
-                    const byeMatch = line.match(/^\s*(\d+)\s+(?:[\d\.]+\s+)?(.+?)\s{2,}(BYE\s+REQUESTED|Please wait.*)$/);
+                    const byeMatch = line.match(/^\s*(\d+)\s+(?:[\d\.]+\s+)?(.+?)\s{2,}(.+)$/);
                     if (byeMatch) {
                          const round = parseInt(byeMatch[1]);
                          const playerRaw = byeMatch[2].trim();
                          const message = byeMatch[3].trim();
                          
-                         const parsePlayer = (text: string) => {
-                            const parenMatch = text.match(/(.*)\s+\((.*)\)$/);
+                         // Helper to extract clean name for KEY lookup
+                        const getCleanNameLocal = (text: string) => {
+                            const cleanText = (text || "").trim();
+                            const parenMatch = cleanText.match(/^(.*)\s+\(/);
+                            let name = cleanText;
                             if (parenMatch) {
-                                return {
-                                    name: parenMatch[1].trim(),
-                                    info: parenMatch[2]
-                                };
+                                name = parenMatch[1].trim();
                             }
-                            return { name: text.trim(), info: '' };
+                            return name.replace(/\s+/g, ' ').toLowerCase();
                         };
                         
-                        const player = parsePlayer(playerRaw);
+                        const playerKey = getCleanNameLocal(playerRaw);
                         
-                        pairings[player.name] = {
+                        pairings[playerKey] = {
                             round,
                             board: 0,
                             color: 'W', 
                             opponentName: message,
                             opponentRating: 0,
                             opponentInfo: '',
+                            fullWhiteName: playerRaw,
+                            fullBlackName: message,
                             result: 'Pending'
                         };
+                    } else {
+                        // console.warn(`[fetchPairings] Regex failed for line: "${line}"`);
                     }
                 });
                 

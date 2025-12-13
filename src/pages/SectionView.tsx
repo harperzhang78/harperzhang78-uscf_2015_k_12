@@ -111,7 +111,12 @@ export function SectionView() {
               });
               
               // Sort by Board Number
-              uniquePairings.sort((a, b) => a.board - b.board);
+              uniquePairings.sort((a, b) => {
+                  // Put Byes/Messages at the bottom (board 0)
+                  if (a.board === 0 && b.board !== 0) return 1;
+                  if (a.board !== 0 && b.board === 0) return -1;
+                  return a.board - b.board;
+              });
               
               setDisplayPairings(uniquePairings);
               setPairingsFetched(true);
@@ -143,7 +148,10 @@ export function SectionView() {
 
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900">{sectionName || 'Loading...'}</h1>
+          <h1 className="text-3xl font-bold text-slate-900">
+              <span className="block text-lg font-normal text-slate-500 mb-1">2025 National K-12 Grade Championship</span>
+              {sectionName || 'Loading...'}
+          </h1>
           <div className="flex items-center gap-2 text-slate-500">
              {isLoadingData ? (
                 <span className="flex items-center gap-1"><Loader2 className="w-3 h-3 animate-spin"/> Loading live data...</span>
@@ -289,7 +297,7 @@ export function SectionView() {
                     <th className="p-4 w-16 text-center">Rd</th>
                     <th className="p-4 w-16 text-center">Bd</th>
                     <th className="p-4">White</th>
-                    <th className="p-4 text-center">Result</th>
+                    <th className="p-4 text-center"></th>
                     <th className="p-4">Black</th>
                   </tr>
                 </thead>
