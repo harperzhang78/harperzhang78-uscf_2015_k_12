@@ -327,19 +327,60 @@ export function SectionView() {
                     const whiteName = pairing.fullWhiteName || "Unknown";
                     const blackName = pairing.fullBlackName || pairing.opponentName || "Unknown";
                     
+                    // Helper to extract name for link: "Last, First (Info)" -> "First Last"
+                    const formatPairingNameForLink = (rawString: string) => {
+                        if (!rawString || rawString === "Unknown" || rawString.includes("BYE") || rawString.includes("Please wait")) return null;
+                        
+                        // Extract name part before parenthesis
+                        const namePart = rawString.split('(')[0].trim();
+                        
+                        // Split "Last, First"
+                        const parts = namePart.split(',').map(s => s.trim());
+                        if (parts.length < 2) return null;
+                        
+                        const lastName = parts[0];
+                        const firstName = parts[1].split(' ')[0]; // Take only first part of first name
+                        return `${firstName} ${lastName}`;
+                    };
+
+                    const whiteLink = formatPairingNameForLink(whiteName);
+                    const blackLink = formatPairingNameForLink(blackName);
+                    
                     return (
                       <tr key={idx} className="hover:bg-slate-50 transition-colors">
                         <td className="p-4 text-center text-slate-500 font-medium">{pairing.round}</td>
                         <td className="p-4 text-center text-slate-500">{pairing.board === 0 ? '-' : pairing.board}</td>
                         <td className="p-4">
                           <div className="font-medium text-slate-900">
-                            {whiteName}
+                            {whiteLink ? (
+                                <a 
+                                    href={`https://uscf.leafspark.org/lookup/${whiteLink}`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-indigo-600 hover:underline decoration-indigo-600/30 underline-offset-2"
+                                >
+                                    {whiteName}
+                                </a>
+                            ) : (
+                                whiteName
+                            )}
                           </div>
                         </td>
                         <td className="p-4 text-center font-mono text-slate-400">vs</td>
                         <td className="p-4">
                           <div className="font-medium text-slate-900">
-                            {blackName}
+                            {blackLink ? (
+                                <a 
+                                    href={`https://uscf.leafspark.org/lookup/${blackLink}`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="hover:text-indigo-600 hover:underline decoration-indigo-600/30 underline-offset-2"
+                                >
+                                    {blackName}
+                                </a>
+                            ) : (
+                                blackName
+                            )}
                           </div>
                         </td>
                       </tr>
