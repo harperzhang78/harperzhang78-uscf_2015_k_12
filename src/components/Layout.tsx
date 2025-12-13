@@ -1,0 +1,38 @@
+import React from 'react';
+import { Link, Outlet } from 'react-router-dom';
+import { Trophy, Search, Home } from 'lucide-react';
+
+export function Layout() {
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+      <header className="bg-indigo-600 text-white shadow-lg sticky top-0 z-50">
+        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+          <Link to="/" className="flex items-center gap-2 hover:opacity-90 transition-opacity">
+            <Trophy className="w-8 h-8 text-yellow-300" />
+            <div>
+              <h1 className="text-xl font-bold leading-tight">2025 K-12 Championship</h1>
+              <p className="text-xs text-indigo-200">Pairings & Standings</p>
+            </div>
+          </Link>
+          
+          <nav className="flex gap-4">
+            <Link to="/" className="flex items-center gap-1 text-sm font-medium hover:text-indigo-100 transition-colors">
+              <Home className="w-4 h-4" />
+              <span className="hidden sm:inline">Home</span>
+            </Link>
+          </nav>
+        </div>
+      </header>
+
+      <main className="container mx-auto px-4 py-8">
+        <Outlet />
+      </main>
+
+      <footer className="bg-slate-900 text-slate-400 py-8 mt-auto">
+        <div className="container mx-auto px-4 text-center">
+          <p className="mb-2">© 2025 K-12 Chess Championship Tracker</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

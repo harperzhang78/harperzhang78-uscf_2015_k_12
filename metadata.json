@@ -1,0 +1,5 @@
+{
+  "name": "K-12 Chess Championship Tracker",
+  "description": "Search for pairings and standings in the K-12 Chess Championship. Features section selection and player search.",
+  "requestFramePermissions": []
+}
