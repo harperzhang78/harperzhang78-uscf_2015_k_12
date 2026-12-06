@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, Outlet } from 'react-router-dom';
-import { Trophy, Search, Home } from 'lucide-react';
+import { Trophy, Calendar, Home } from 'lucide-react';
 
 export function Layout() {
   return (
@@ -16,6 +16,10 @@ export function Layout() {
           </Link>
           
           <nav className="flex gap-4">
+            <Link to="/schedule" aria-label="Schedule" className="flex items-center gap-1 text-sm font-medium hover:text-indigo-100 transition-colors">
+              <Calendar aria-hidden="true" className="w-4 h-4" />
+              <span className="hidden sm:inline">Schedule</span>
+            </Link>
             <Link to="/" className="flex items-center gap-1 text-sm font-medium hover:text-indigo-100 transition-colors">
               <Home className="w-4 h-4" />
               <span className="hidden sm:inline">Home</span>
