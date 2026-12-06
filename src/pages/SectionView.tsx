@@ -149,7 +149,7 @@ export function SectionView() {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
         <div>
           <h1 className="text-3xl font-bold text-slate-900">
-              <span className="block text-lg font-normal text-slate-500 mb-1">2025 National K-12 Grade Championship</span>
+              <span className="block text-lg font-normal text-slate-500 mb-1">2026 National K-12 Grade Championship</span>
               {sectionName || 'Loading...'}
           </h1>
           <div className="flex items-center gap-2 text-slate-500">

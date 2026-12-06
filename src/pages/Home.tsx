@@ -32,7 +32,7 @@ export function Home() {
       >
         <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Select Your Section</h2>
         <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-          Choose a grade level to view pairings, standings, and player statistics for the 2025 National K-12 Grade Championship.
+          Choose a grade level to view pairings, standings, and player statistics for the 2026 National K-12 Grade Championship.
         </p>
       </motion.div>
 

@@ -1,6 +1,6 @@
 import { Player, Section, Pairing } from '../data/mockData';
 
-const BASE_URL = 'https://www.uschess.org/results/2025/k12/';
+const BASE_URL = 'https://www.uschess.org/results/2026/k12/';
 const PROXIES = [
     'https://corsproxy.io/?',
     'https://api.codetabs.com/v1/proxy?quest='
@@ -157,7 +157,7 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
         if (font.getAttribute('size') === '+1' || font.getAttribute('size') === '4') {
             const b = font.querySelector('b');
             if (b) {
-                // Text might be "2025 National K-12 Grade Championship<br>12th Grade Championship<br>Standings"
+                // Text might be "2026 National K-12 Grade Championship<br>12th Grade Championship<br>Standings"
                 // We want the middle part usually.
                 const text = b.innerHTML.replace(/<br\s*\/?>/gi, '\n');
                 const parts = text.split('\n').map(s => clean(s));
@@ -201,7 +201,7 @@ export async function fetchSectionData(sectionId: string): Promise<{ players: Pl
     if (sectionName && (
         sectionName.includes("National K-12 Grade Championship") || 
         sectionName.includes("K-12 Grade Championships") ||
-        sectionName.trim() === "2025"
+        sectionName.trim() === "2026"
     )) {
         // If the extracted name is just the tournament title, it's useless. 
         // Return empty so the frontend uses the ID-based fallback (e.g. "2nd Grade Championship")
