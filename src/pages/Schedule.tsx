@@ -82,7 +82,14 @@ export function Schedule() {
                 </div>
                 <div className="flex items-center gap-1 text-sm text-slate-600 sm:w-32 shrink-0">
                   <MapPin aria-hidden="true" className="w-4 h-4 shrink-0" />
-                  {event.location}
+                  <a
+                    href="https://new.uschess.org/k12-2026-championships/playing-venue"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-indigo-600 hover:underline"
+                  >
+                    {event.location}
+                  </a>
                 </div>
               </li>
             ))}
