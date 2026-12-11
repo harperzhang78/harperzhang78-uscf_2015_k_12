@@ -72,3 +72,29 @@ docker run --rm --ipc=host -p 3000:3000 k12
 The legacy Express API remains available for compatibility but is not used by the frontend.
 
 `npm run lint`, `npm test`, and `npm run build` check types, parser/API fixtures, snapshot generation and failure preservation, and the frontend production build. Fixture tests do not establish that the live source is accessible.
+
+## Local cron scraping
+
+Use a dedicated, clean checkout on a branch with an upstream, with dependencies,
+Chromium and noninteractive Git push authentication already installed. Save cookies
+in `scripts/cookies.txt` as above; do not put cookies in crontab commands.
+
+```cron
+# Set PATH to include your Node.js >=22.12 installation (cron does not load nvm).
+PATH=/usr/local/bin:/usr/bin:/bin
+* * * * * /absolute/path/to/k12/scripts/auto-scrape.sh
+```
+
+The Linux runner requires `flock`. It runs `npm run scrape`, writes daily logs in
+ignored `logs/`, skips overlapping runs, and waits 15 minutes after any scrape
+failure (including Cloudflare/upstream failures). Override with
+`AUTO_SCRAPE_COOLDOWN_SECONDS`, in seconds. Cookie values are redacted before
+scraper output reaches disk; logs are private by default. Remove old daily logs
+periodically as needed.
+
+Only changed `public/data/**/*.json` files are committed and pushed. A dirty
+checkout, missing upstream, or HEAD differing from the fetched upstream prevents
+scraping. No automatic pull, merge or force push occurs. If a commit or push fails,
+inspect the checkout and retry manually; a failed push leaves its commit locally.
+Use this checkout only for automation, and run scrapes through this wrapper so
+that they share its lock. The cron entry is an example, not installed automatically.

@@ -6,3 +6,4 @@ coverage/
 *.log
 .env*
 scripts/cookies.txt
+logs/
