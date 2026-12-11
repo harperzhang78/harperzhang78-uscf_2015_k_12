@@ -4,6 +4,10 @@ set +x
 set -euo pipefail
 umask 077
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
+# Load nvm so cron has node/npm in PATH
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+export PATH="$NVM_DIR/versions/node/v22.23.2/bin:$PATH"
 mkdir -p logs
 exec 9>logs/auto-scrape.lock
 flock -n 9 || exit 0
