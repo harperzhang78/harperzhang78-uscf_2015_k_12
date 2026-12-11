@@ -1,159 +1,89 @@
 {
   "players": [
     {
-      "id": "1-Ojas Daftuar",
-      "name": "Ojas Daftuar",
+      "id": "1-Lorraine He",
+      "name": "Lorraine He",
       "rank": 1,
-      "rating": 1918,
-      "points": 0,
-      "state": "CA",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "2-Saahith Reddy Adreddy",
-      "name": "Saahith Reddy Adreddy",
-      "rank": 2,
-      "rating": 1836,
-      "points": 0,
-      "state": "OH",
-      "school": "OHLCHE",
-      "pairings": []
-    },
-    {
-      "id": "3-Lavin Donadi",
-      "name": "Lavin Donadi",
-      "rank": 3,
-      "rating": 1753,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJBTMI",
-      "pairings": []
-    },
-    {
-      "id": "4-Muhammadsaloh Ahmadaliev",
-      "name": "Muhammadsaloh Ahmadaliev",
-      "rank": 4,
-      "rating": 1721,
-      "points": 0,
-      "state": "IL",
-      "school": "ILNPSI",
-      "pairings": []
-    },
-    {
-      "id": "5-Bhagavat Nair",
-      "name": "Bhagavat Nair",
-      "rank": 5,
-      "rating": 1675,
-      "points": 0,
-      "state": "CA",
-      "school": "CASDWG",
-      "pairings": []
-    },
-    {
-      "id": "6-Austin Schnitzer",
-      "name": "Austin Schnitzer",
-      "rank": 6,
-      "rating": 1613,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY59",
-      "pairings": []
-    },
-    {
-      "id": "7-Zihe Zachary Zhao",
-      "name": "Zihe Zachary Zhao",
-      "rank": 7,
-      "rating": 1575,
-      "points": 0,
-      "state": "CA",
-      "school": "CAM1SY",
-      "pairings": []
-    },
-    {
-      "id": "8-Aidan Wang",
-      "name": "Aidan Wang",
-      "rank": 8,
-      "rating": 1537,
-      "points": 0,
-      "state": "NY",
-      "school": "NYSAGN",
-      "pairings": []
-    },
-    {
-      "id": "9-Luke Asher Ta",
-      "name": "Luke Asher Ta",
-      "rank": 9,
-      "rating": 1512,
-      "points": 0,
-      "state": "NC",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "10-Agastya C Srikanth",
-      "name": "Agastya C Srikanth",
-      "rank": 10,
-      "rating": 1486,
-      "points": 0,
-      "state": "TX",
-      "school": "TXFRTL",
-      "pairings": []
-    },
-    {
-      "id": "11-Liam Pham",
-      "name": "Liam Pham",
-      "rank": 11,
-      "rating": 1475,
-      "points": 0,
-      "state": "WA",
-      "school": "WAVABF",
-      "pairings": []
-    },
-    {
-      "id": "12-Cyrus He",
-      "name": "Cyrus He",
-      "rank": 12,
-      "rating": 1441,
+      "rating": 990,
       "points": 0,
       "state": "DE",
       "school": "DEWITH",
       "pairings": []
     },
     {
-      "id": "13-Rishi Ram Au",
-      "name": "Rishi Ram Au",
-      "rank": 13,
-      "rating": 1423,
+      "id": "2-Wyatt Lawson",
+      "name": "Wyatt Lawson",
+      "rank": 2,
+      "rating": 1125,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "3-Quinn Yu",
+      "name": "Quinn Yu",
+      "rank": 3,
+      "rating": 1258,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAFS",
+      "pairings": []
+    },
+    {
+      "id": "4-Levi Grossberg",
+      "name": "Levi Grossberg",
+      "rank": 4,
+      "rating": 1295,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKPK",
+      "pairings": []
+    },
+    {
+      "id": "5-Kai Kessler",
+      "name": "Kai Kessler",
+      "rank": 5,
+      "rating": 813,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKPK",
+      "pairings": []
+    },
+    {
+      "id": "6-Tal Donaghy",
+      "name": "Tal Donaghy",
+      "rank": 6,
+      "rating": 785,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "7-Eddy Y. Wang",
+      "name": "Eddy Y. Wang",
+      "rank": 7,
+      "rating": 1159,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJGRCE",
+      "pairings": []
+    },
+    {
+      "id": "8-Harman Gupta",
+      "name": "Harman Gupta",
+      "rank": 8,
+      "rating": 976,
       "points": 0,
       "state": "NY",
       "school": "NYNYDT",
       "pairings": []
     },
     {
-      "id": "14-Rishabh Chanda",
-      "name": "Rishabh Chanda",
-      "rank": 14,
-      "rating": 1422,
-      "points": 0,
-      "state": "WA",
-      "school": "WABEBA",
-      "pairings": []
-    },
-    {
-      "id": "15-Amy Wu",
-      "name": "Amy Wu",
-      "rank": 15,
-      "rating": 1418,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFEJS",
-      "pairings": []
-    },
-    {
-      "id": "16-Maddox Kretschman",
+      "id": "9-Maddox Kretschman",
       "name": "Maddox Kretschman",
-      "rank": 16,
+      "rank": 9,
       "rating": 1416,
       "points": 0,
       "state": "NY",
@@ -161,43 +91,113 @@
       "pairings": []
     },
     {
-      "id": "17-Aiden Yan",
-      "name": "Aiden Yan",
-      "rank": 17,
-      "rating": 1407,
+      "id": "10-Joshua Krishtul",
+      "name": "Joshua Krishtul",
+      "rank": 10,
+      "rating": 1181,
       "points": 0,
-      "state": "DE",
-      "school": "DEWITH",
+      "state": "FL",
+      "school": "FLMIAC",
       "pairings": []
     },
     {
-      "id": "18-Joshua Mathews George",
-      "name": "Joshua Mathews George",
-      "rank": 18,
-      "rating": 1401,
-      "points": 0,
-      "state": "NC",
-      "school": "NCCOWR",
-      "pairings": []
-    },
-    {
-      "id": "19-Aadheeshwar Arun Shanmugam",
-      "name": "Aadheeshwar Arun Shanmugam",
-      "rank": 19,
-      "rating": 1389,
-      "points": 0,
-      "state": "NC",
-      "school": "NCCRAR",
-      "pairings": []
-    },
-    {
-      "id": "20-Fumikazu Abe",
-      "name": "Fumikazu Abe",
-      "rank": 20,
-      "rating": 1378,
+      "id": "11-Gabriel Joshua Benami",
+      "name": "Gabriel Joshua Benami",
+      "rank": 11,
+      "rating": 849,
       "points": 0,
       "state": "NY",
-      "school": "NYNYIE",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "12-Matthew Cordova",
+      "name": "Matthew Cordova",
+      "rank": 12,
+      "rating": 484,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "13-Rishaan Negi",
+      "name": "Rishaan Negi",
+      "rank": 13,
+      "rating": 1368,
+      "points": 0,
+      "state": "CT",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "14-Agastya C Srikanth",
+      "name": "Agastya C Srikanth",
+      "rank": 14,
+      "rating": 1486,
+      "points": 0,
+      "state": "TX",
+      "school": "TXFRTL",
+      "pairings": []
+    },
+    {
+      "id": "15-Joseph Aghdashi",
+      "name": "Joseph Aghdashi",
+      "rank": 15,
+      "rating": 1226,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "16-Aiden Zheng",
+      "name": "Aiden Zheng",
+      "rank": 16,
+      "rating": 1315,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJEGDE",
+      "pairings": []
+    },
+    {
+      "id": "17-Miles Schill",
+      "name": "Miles Schill",
+      "rank": 17,
+      "rating": 1266,
+      "points": 0,
+      "state": "NY",
+      "school": "NYWPGI",
+      "pairings": []
+    },
+    {
+      "id": "18-Abhay Ram Ganti",
+      "name": "Abhay Ram Ganti",
+      "rank": 18,
+      "rating": 465,
+      "points": 0,
+      "state": "TX",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "19-Adam Atwa",
+      "name": "Adam Atwa",
+      "rank": 19,
+      "rating": 792,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "20-Akhil Moravapalle",
+      "name": "Akhil Moravapalle",
+      "rank": 20,
+      "rating": 910,
+      "points": 0,
+      "state": "FL",
+      "school": "FLBRPC",
       "pairings": []
     },
     {
@@ -211,839 +211,19 @@
       "pairings": []
     },
     {
-      "id": "22-Rishaan Negi",
-      "name": "Rishaan Negi",
+      "id": "22-Austin Schnitzer",
+      "name": "Austin Schnitzer",
       "rank": 22,
-      "rating": 1368,
-      "points": 0,
-      "state": "CT",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "23-Kenneth Mukun Ding",
-      "name": "Kenneth Mukun Ding",
-      "rank": 23,
-      "rating": 1364,
+      "rating": 1613,
       "points": 0,
       "state": "NY",
-      "school": "NYNYSK",
+      "school": "NYNY59",
       "pairings": []
     },
     {
-      "id": "24-Aurora Golovicher",
-      "name": "Aurora Golovicher",
-      "rank": 24,
-      "rating": 1363,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYBG",
-      "pairings": []
-    },
-    {
-      "id": "25-Benjamin Robert Frye",
-      "name": "Benjamin Robert Frye",
-      "rank": 25,
-      "rating": 1345,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYRR",
-      "pairings": []
-    },
-    {
-      "id": "26-Aiden Zheng",
-      "name": "Aiden Zheng",
-      "rank": 26,
-      "rating": 1315,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJEGDE",
-      "pairings": []
-    },
-    {
-      "id": "27-Andrew Sirya",
-      "name": "Andrew Sirya",
-      "rank": 27,
-      "rating": 1306,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYGM",
-      "pairings": []
-    },
-    {
-      "id": "28-Levi Grossberg",
-      "name": "Levi Grossberg",
-      "rank": 28,
-      "rating": 1295,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBKPK",
-      "pairings": []
-    },
-    {
-      "id": "29-Ren Hirayama",
-      "name": "Ren Hirayama",
-      "rank": 29,
-      "rating": 1287,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYIE",
-      "pairings": []
-    },
-    {
-      "id": "30-Leon Wu",
-      "name": "Leon Wu",
-      "rank": 30,
-      "rating": 1284,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "31-Isaac Xiong",
-      "name": "Isaac Xiong",
-      "rank": 31,
-      "rating": 1269,
-      "points": 0,
-      "state": "NY",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "32-Miles Schill",
-      "name": "Miles Schill",
-      "rank": 32,
-      "rating": 1266,
-      "points": 0,
-      "state": "NY",
-      "school": "NYWPGI",
-      "pairings": []
-    },
-    {
-      "id": "33-Zishun Zhong",
-      "name": "Zishun Zhong",
-      "rank": 33,
-      "rating": 1259,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJPOPC",
-      "pairings": []
-    },
-    {
-      "id": "34-Quinn Yu",
-      "name": "Quinn Yu",
-      "rank": 34,
-      "rating": 1258,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAFS",
-      "pairings": []
-    },
-    {
-      "id": "35-Theodore Wang",
-      "name": "Theodore Wang",
-      "rank": 35,
-      "rating": 1245,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJNVSB",
-      "pairings": []
-    },
-    {
-      "id": "36-Oliver Zhang",
-      "name": "Oliver Zhang",
-      "rank": 36,
-      "rating": 1233,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYYW",
-      "pairings": []
-    },
-    {
-      "id": "37-Karthikeya Pasupuleti",
-      "name": "Karthikeya Pasupuleti",
-      "rank": 37,
-      "rating": 1228,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "38-Joseph Aghdashi",
-      "name": "Joseph Aghdashi",
-      "rank": 38,
-      "rating": 1226,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "39-Theodore Chan",
-      "name": "Theodore Chan",
-      "rank": 39,
-      "rating": 1226,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "40-Venpa Ram Kumar",
-      "name": "Venpa Ram Kumar",
-      "rank": 40,
-      "rating": 1224,
-      "points": 0,
-      "state": "CA",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "41-Eli Yuezhi Gu",
-      "name": "Eli Yuezhi Gu",
-      "rank": 41,
-      "rating": 1222,
-      "points": 0,
-      "state": "OH",
-      "school": "OHGACA",
-      "pairings": []
-    },
-    {
-      "id": "42-Luca Falk",
-      "name": "Luca Falk",
-      "rank": 42,
-      "rating": 1221,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYRR",
-      "pairings": []
-    },
-    {
-      "id": "43-Risheek Reddy Palle",
-      "name": "Risheek Reddy Palle",
-      "rank": 43,
-      "rating": 1213,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "44-Arie Roma",
-      "name": "Arie Roma",
-      "rank": 44,
-      "rating": 1212,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "45-Melody Zeng",
-      "name": "Melody Zeng",
-      "rank": 45,
-      "rating": 1207,
-      "points": 0,
-      "state": "FL",
-      "school": "NYNYET",
-      "pairings": []
-    },
-    {
-      "id": "46-Sean Stuart",
-      "name": "Sean Stuart",
-      "rank": 46,
-      "rating": 1199,
-      "points": 0,
-      "state": "PR",
-      "school": "PRSJRO",
-      "pairings": []
-    },
-    {
-      "id": "47-Leo Li",
-      "name": "Leo Li",
-      "rank": 47,
-      "rating": 1195,
-      "points": 0,
-      "state": "WA",
-      "school": "WABEBA",
-      "pairings": []
-    },
-    {
-      "id": "48-Joshua Krishtul",
-      "name": "Joshua Krishtul",
-      "rank": 48,
-      "rating": 1181,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIAC",
-      "pairings": []
-    },
-    {
-      "id": "49-Chian-Mu Zheng",
-      "name": "Chian-Mu Zheng",
-      "rank": 49,
-      "rating": 1180,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBXHD",
-      "pairings": []
-    },
-    {
-      "id": "50-William Qian",
-      "name": "William Qian",
-      "rank": 50,
-      "rating": 1161,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "51-Eddy Y. Wang",
-      "name": "Eddy Y. Wang",
-      "rank": 51,
-      "rating": 1159,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJGRCE",
-      "pairings": []
-    },
-    {
-      "id": "52-Kiara Lakhani",
-      "name": "Kiara Lakhani",
-      "rank": 52,
-      "rating": 1158,
-      "points": 0,
-      "state": "VA",
-      "school": "VAGARE",
-      "pairings": []
-    },
-    {
-      "id": "53-Maya Karthik",
-      "name": "Maya Karthik",
-      "rank": 53,
-      "rating": 1146,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFMFP",
-      "pairings": []
-    },
-    {
-      "id": "54-Shivangi Ghosh",
-      "name": "Shivangi Ghosh",
-      "rank": 54,
-      "rating": 1144,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFMON",
-      "pairings": []
-    },
-    {
-      "id": "55-Isla Miner",
-      "name": "Isla Miner",
-      "rank": 55,
-      "rating": 1140,
-      "points": 0,
-      "state": "NY",
-      "school": "NYB2TP",
-      "pairings": []
-    },
-    {
-      "id": "56-Max Li",
-      "name": "Max Li",
-      "rank": 56,
-      "rating": 1129,
-      "points": 0,
-      "state": "CA",
-      "school": "CANECA",
-      "pairings": []
-    },
-    {
-      "id": "57-Wyatt Lawson",
-      "name": "Wyatt Lawson",
-      "rank": 57,
-      "rating": 1125,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY11",
-      "pairings": []
-    },
-    {
-      "id": "58-Nicolai Dong",
-      "name": "Nicolai Dong",
-      "rank": 58,
-      "rating": 1123,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJEGDE",
-      "pairings": []
-    },
-    {
-      "id": "59-Lucas Yuan Flores",
-      "name": "Lucas Yuan Flores",
-      "rank": 59,
-      "rating": 1107,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYIE",
-      "pairings": []
-    },
-    {
-      "id": "60-Theo Shao",
-      "name": "Theo Shao",
-      "rank": 60,
-      "rating": 1098,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "61-Rihaan Joshi Choudhury",
-      "name": "Rihaan Joshi Choudhury",
-      "rank": 61,
-      "rating": 1093,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFMMJ",
-      "pairings": []
-    },
-    {
-      "id": "62-Tanner Charles Samant",
-      "name": "Tanner Charles Samant",
-      "rank": 62,
-      "rating": 1089,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "63-Jacob Hoelscher",
-      "name": "Jacob Hoelscher",
-      "rank": 63,
-      "rating": 1074,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2NM",
-      "pairings": []
-    },
-    {
-      "id": "64-Abhinav Sharma",
-      "name": "Abhinav Sharma",
-      "rank": 64,
-      "rating": 1069,
-      "points": 0,
-      "state": "AZ",
-      "school": "AZCHBS",
-      "pairings": []
-    },
-    {
-      "id": "65-Devin Swan",
-      "name": "Devin Swan",
-      "rank": 65,
-      "rating": 1069,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYTV",
-      "pairings": []
-    },
-    {
-      "id": "66-Deethya R Sankar",
-      "name": "Deethya R Sankar",
-      "rank": 66,
-      "rating": 1068,
-      "points": 0,
-      "state": "WA",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "67-Greyson Chaeho Eun",
-      "name": "Greyson Chaeho Eun",
-      "rank": 67,
-      "rating": 1062,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYSK",
-      "pairings": []
-    },
-    {
-      "id": "68-Ramona Petrus",
-      "name": "Ramona Petrus",
-      "rank": 68,
-      "rating": 1057,
-      "points": 0,
-      "state": "NY",
-      "school": "NYB2TP",
-      "pairings": []
-    },
-    {
-      "id": "69-Eli Delbridge",
-      "name": "Eli Delbridge",
-      "rank": 69,
-      "rating": 1045,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYTR",
-      "pairings": []
-    },
-    {
-      "id": "70-Rahul Theepan",
-      "name": "Rahul Theepan",
-      "rank": 70,
-      "rating": 1042,
-      "points": 0,
-      "state": "NC",
-      "school": "NCHULN",
-      "pairings": []
-    },
-    {
-      "id": "71-Takashi M Iizumi",
-      "name": "Takashi M Iizumi",
-      "rank": 71,
-      "rating": 1033,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYRV",
-      "pairings": []
-    },
-    {
-      "id": "72-James Courter",
-      "name": "James Courter",
-      "rank": 72,
-      "rating": 1028,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "73-Levi Merkel",
-      "name": "Levi Merkel",
-      "rank": 73,
-      "rating": 1026,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAMM",
-      "pairings": []
-    },
-    {
-      "id": "74-Evelyn Li",
-      "name": "Evelyn Li",
-      "rank": 74,
-      "rating": 1022,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYSK",
-      "pairings": []
-    },
-    {
-      "id": "75-Logan Zhou",
-      "name": "Logan Zhou",
-      "rank": 75,
-      "rating": 1019,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAFS",
-      "pairings": []
-    },
-    {
-      "id": "76-Liyana Dar",
-      "name": "Liyana Dar",
-      "rank": 76,
-      "rating": 1015,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "77-Stella Wang",
-      "name": "Stella Wang",
-      "rank": 77,
-      "rating": 1009,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "78-Antharya Akarsh",
-      "name": "Antharya Akarsh",
-      "rank": 78,
-      "rating": 1002,
-      "points": 0,
-      "state": "FL",
-      "school": "FLORWC",
-      "pairings": []
-    },
-    {
-      "id": "79-Lorraine He",
-      "name": "Lorraine He",
-      "rank": 79,
-      "rating": 990,
-      "points": 0,
-      "state": "DE",
-      "school": "DEWITH",
-      "pairings": []
-    },
-    {
-      "id": "80-Jacob Audett",
-      "name": "Jacob Audett",
-      "rank": 80,
-      "rating": 983,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBKPK",
-      "pairings": []
-    },
-    {
-      "id": "81-Harman Gupta",
-      "name": "Harman Gupta",
-      "rank": 81,
-      "rating": 976,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYDT",
-      "pairings": []
-    },
-    {
-      "id": "82-Tren Temim-Conley",
-      "name": "Tren Temim-Conley",
-      "rank": 82,
-      "rating": 972,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "83-Jishan Samuel Lin",
-      "name": "Jishan Samuel Lin",
-      "rank": 83,
-      "rating": 970,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "84-Mac Frantzis",
-      "name": "Mac Frantzis",
-      "rank": 84,
-      "rating": 959,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBK20",
-      "pairings": []
-    },
-    {
-      "id": "85-Mason Wang",
-      "name": "Mason Wang",
-      "rank": 85,
-      "rating": 949,
-      "points": 0,
-      "state": "IN",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "86-Arjun Arun",
-      "name": "Arjun Arun",
-      "rank": 86,
-      "rating": 939,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFMJC",
-      "pairings": []
-    },
-    {
-      "id": "87-Troy Weng",
-      "name": "Troy Weng",
-      "rank": 87,
-      "rating": 931,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBKBI",
-      "pairings": []
-    },
-    {
-      "id": "88-Jason Ham",
-      "name": "Jason Ham",
-      "rank": 88,
-      "rating": 922,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2NM",
-      "pairings": []
-    },
-    {
-      "id": "89-Aahan Patel",
-      "name": "Aahan Patel",
-      "rank": 89,
-      "rating": 922,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAFS",
-      "pairings": []
-    },
-    {
-      "id": "90-Henry Adelman",
-      "name": "Henry Adelman",
-      "rank": 90,
-      "rating": 918,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "91-Akhil Moravapalle",
-      "name": "Akhil Moravapalle",
-      "rank": 91,
-      "rating": 910,
-      "points": 0,
-      "state": "FL",
-      "school": "FLBRPC",
-      "pairings": []
-    },
-    {
-      "id": "92-Sean Zhang",
-      "name": "Sean Zhang",
-      "rank": 92,
-      "rating": 910,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYHC",
-      "pairings": []
-    },
-    {
-      "id": "93-Myron Bizhko",
-      "name": "Myron Bizhko",
-      "rank": 93,
-      "rating": 907,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMAPM",
-      "pairings": []
-    },
-    {
-      "id": "94-Zachary Hernandez",
-      "name": "Zachary Hernandez",
-      "rank": 94,
-      "rating": 903,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYSK",
-      "pairings": []
-    },
-    {
-      "id": "95-Micah Mao",
-      "name": "Micah Mao",
-      "rank": 95,
-      "rating": 903,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAFS",
-      "pairings": []
-    },
-    {
-      "id": "96-Micah Samuel Salinas",
-      "name": "Micah Samuel Salinas",
-      "rank": 96,
-      "rating": 895,
-      "points": 0,
-      "state": "TX",
-      "school": "TXSBLP",
-      "pairings": []
-    },
-    {
-      "id": "97-Ethan Qiao",
-      "name": "Ethan Qiao",
-      "rank": 97,
-      "rating": 894,
-      "points": 0,
-      "state": "MD",
-      "school": "MDGERA",
-      "pairings": []
-    },
-    {
-      "id": "98-Riyaa Nandagopal",
-      "name": "Riyaa Nandagopal",
-      "rank": 98,
-      "rating": 883,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJSBCA",
-      "pairings": []
-    },
-    {
-      "id": "99-Massimo Vietri",
-      "name": "Massimo Vietri",
-      "rank": 99,
-      "rating": 882,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYMN",
-      "pairings": []
-    },
-    {
-      "id": "100-Albert Song",
-      "name": "Albert Song",
-      "rank": 100,
-      "rating": 873,
-      "points": 0,
-      "state": "CA",
-      "school": "OLRBCC",
-      "pairings": []
-    },
-    {
-      "id": "101-Parker Chen",
-      "name": "Parker Chen",
-      "rank": 101,
-      "rating": 867,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY33",
-      "pairings": []
-    },
-    {
-      "id": "102-Kanysh Sharda",
-      "name": "Kanysh Sharda",
-      "rank": 102,
-      "rating": 854,
-      "points": 0,
-      "state": "NJ",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "103-Mihir S Vasant",
-      "name": "Mihir S Vasant",
-      "rank": 103,
-      "rating": 851,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJPOPD",
-      "pairings": []
-    },
-    {
-      "id": "104-Gabriel Joshua Benami",
-      "name": "Gabriel Joshua Benami",
-      "rank": 104,
-      "rating": 849,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYRS",
-      "pairings": []
-    },
-    {
-      "id": "105-Reika Konuma",
+      "id": "23-Reika Konuma",
       "name": "Reika Konuma",
-      "rank": 105,
+      "rank": 23,
       "rating": 847,
       "points": 0,
       "state": "NY",
@@ -1051,19 +231,49 @@
       "pairings": []
     },
     {
-      "id": "106-Lincoln Laconi",
-      "name": "Lincoln Laconi",
-      "rank": 106,
-      "rating": 843,
+      "id": "24-Myron Bizhko",
+      "name": "Myron Bizhko",
+      "rank": 24,
+      "rating": 907,
       "points": 0,
       "state": "FL",
-      "school": "FLGAOH",
+      "school": "FLMAPM",
       "pairings": []
     },
     {
-      "id": "107-Viraj Badole",
+      "id": "25-Devin Swan",
+      "name": "Devin Swan",
+      "rank": 25,
+      "rating": 1069,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTV",
+      "pairings": []
+    },
+    {
+      "id": "26-Sean Stuart",
+      "name": "Sean Stuart",
+      "rank": 26,
+      "rating": 1199,
+      "points": 0,
+      "state": "PR",
+      "school": "PRSJRO",
+      "pairings": []
+    },
+    {
+      "id": "27-Liam Pham",
+      "name": "Liam Pham",
+      "rank": 27,
+      "rating": 1475,
+      "points": 0,
+      "state": "WA",
+      "school": "WAVABF",
+      "pairings": []
+    },
+    {
+      "id": "28-Viraj Badole",
       "name": "Viraj Badole",
-      "rank": 107,
+      "rank": 28,
       "rating": 842,
       "points": 0,
       "state": "TX",
@@ -1071,89 +281,19 @@
       "pairings": []
     },
     {
-      "id": "108-Leo Mindel Rubinstein",
-      "name": "Leo Mindel Rubinstein",
-      "rank": 108,
-      "rating": 842,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYDT",
-      "pairings": []
-    },
-    {
-      "id": "109-Mackenzie Jahan",
-      "name": "Mackenzie Jahan",
-      "rank": 109,
-      "rating": 837,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYDT",
-      "pairings": []
-    },
-    {
-      "id": "110-Apollo Loh",
-      "name": "Apollo Loh",
-      "rank": 110,
-      "rating": 825,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SL",
-      "pairings": []
-    },
-    {
-      "id": "111-Nathaniel Isaac Benami",
-      "name": "Nathaniel Isaac Benami",
-      "rank": 111,
-      "rating": 821,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYRS",
-      "pairings": []
-    },
-    {
-      "id": "112-Thiya Vijayankani",
-      "name": "Thiya Vijayankani",
-      "rank": 112,
-      "rating": 819,
-      "points": 0,
-      "state": "GA",
-      "school": "GADNAU",
-      "pairings": []
-    },
-    {
-      "id": "113-Everlynn Zou",
-      "name": "Everlynn Zou",
-      "rank": 113,
-      "rating": 816,
-      "points": 0,
-      "state": "AZ",
-      "school": "AZCHNV",
-      "pairings": []
-    },
-    {
-      "id": "114-Ilan Ram Kumar",
-      "name": "Ilan Ram Kumar",
-      "rank": 114,
-      "rating": 815,
-      "points": 0,
-      "state": "CA",
-      "school": "CAFMFE",
-      "pairings": []
-    },
-    {
-      "id": "115-Kai Kessler",
-      "name": "Kai Kessler",
-      "rank": 115,
-      "rating": 813,
+      "id": "29-Jacob Audett",
+      "name": "Jacob Audett",
+      "rank": 29,
+      "rating": 983,
       "points": 0,
       "state": "NY",
       "school": "NYBKPK",
       "pairings": []
     },
     {
-      "id": "116-Jamie Brooke Wang",
+      "id": "30-Jamie Brooke Wang",
       "name": "Jamie Brooke Wang",
-      "rank": 116,
+      "rank": 30,
       "rating": 801,
       "points": 0,
       "state": "NY",
@@ -1161,949 +301,129 @@
       "pairings": []
     },
     {
-      "id": "117-Bryson Lynch",
-      "name": "Bryson Lynch",
-      "rank": 117,
-      "rating": 798,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY59",
-      "pairings": []
-    },
-    {
-      "id": "118-Adam Atwa",
-      "name": "Adam Atwa",
-      "rank": 118,
-      "rating": 792,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY11",
-      "pairings": []
-    },
-    {
-      "id": "119-Bradd A Mackey",
-      "name": "Bradd A Mackey",
-      "rank": 119,
-      "rating": 789,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAQO",
-      "pairings": []
-    },
-    {
-      "id": "120-Tal Donaghy",
-      "name": "Tal Donaghy",
-      "rank": 120,
-      "rating": 785,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "121-Tomo Shapovalov",
-      "name": "Tomo Shapovalov",
-      "rank": 121,
-      "rating": 777,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "122-Navia Patel",
-      "name": "Navia Patel",
-      "rank": 122,
-      "rating": 776,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY77",
-      "pairings": []
-    },
-    {
-      "id": "123-Brayden Kocaoglu",
-      "name": "Brayden Kocaoglu",
-      "rank": 123,
-      "rating": 773,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY41",
-      "pairings": []
-    },
-    {
-      "id": "124-Santiago McMillen",
-      "name": "Santiago McMillen",
-      "rank": 124,
-      "rating": 768,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "125-Zachary Vincent Orenstein",
-      "name": "Zachary Vincent Orenstein",
-      "rank": 125,
-      "rating": 763,
-      "points": 0,
-      "state": "GA",
-      "school": "GAATLI",
-      "pairings": []
-    },
-    {
-      "id": "126-Cyrus Giuliano",
-      "name": "Cyrus Giuliano",
-      "rank": 126,
-      "rating": 749,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2SH",
-      "pairings": []
-    },
-    {
-      "id": "127-Kiaan Kadambi",
-      "name": "Kiaan Kadambi",
-      "rank": 127,
-      "rating": 749,
-      "points": 0,
-      "state": "CA",
-      "school": "CAC3WF",
-      "pairings": []
-    },
-    {
-      "id": "128-Benjamin Dukhon",
-      "name": "Benjamin Dukhon",
-      "rank": 128,
-      "rating": 748,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY59",
-      "pairings": []
-    },
-    {
-      "id": "129-Jonah Vann",
-      "name": "Jonah Vann",
-      "rank": 129,
-      "rating": 744,
-      "points": 0,
-      "state": "TN",
-      "school": "TNMIC3",
-      "pairings": []
-    },
-    {
-      "id": "130-Miyuki Phillips",
-      "name": "Miyuki Phillips",
-      "rank": 130,
-      "rating": 741,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "131-Benjamin Cohen",
-      "name": "Benjamin Cohen",
-      "rank": 131,
-      "rating": 734,
-      "points": 0,
-      "state": "FL",
-      "school": "FLBHRK",
-      "pairings": []
-    },
-    {
-      "id": "132-Teodoro Lagos",
-      "name": "Teodoro Lagos",
-      "rank": 132,
-      "rating": 727,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY41",
-      "pairings": []
-    },
-    {
-      "id": "133-Avyaan Raina",
-      "name": "Avyaan Raina",
-      "rank": 133,
-      "rating": 726,
-      "points": 0,
-      "state": "TX",
-      "school": "TXCPBS",
-      "pairings": []
-    },
-    {
-      "id": "134-Abhimanyu Meka",
-      "name": "Abhimanyu Meka",
-      "rank": 134,
-      "rating": 725,
-      "points": 0,
-      "state": "CA",
-      "school": "CAC3GG",
-      "pairings": []
-    },
-    {
-      "id": "135-Astrid Bonnier",
-      "name": "Astrid Bonnier",
-      "rank": 135,
-      "rating": 724,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYTR",
-      "pairings": []
-    },
-    {
-      "id": "136-Simone Dukhon",
-      "name": "Simone Dukhon",
-      "rank": 136,
-      "rating": 720,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY59",
-      "pairings": []
-    },
-    {
-      "id": "137-Rou-Shiuan Wu",
-      "name": "Rou-Shiuan Wu",
-      "rank": 137,
-      "rating": 715,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY40",
-      "pairings": []
-    },
-    {
-      "id": "138-Aaron Gutierrez Pardo",
-      "name": "Aaron Gutierrez Pardo",
-      "rank": 138,
-      "rating": 713,
-      "points": 0,
-      "state": "FL",
-      "school": "FLHAHG",
-      "pairings": []
-    },
-    {
-      "id": "139-Rafael Williams Boquin",
-      "name": "Rafael Williams Boquin",
-      "rank": 139,
-      "rating": 710,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY11",
-      "pairings": []
-    },
-    {
-      "id": "140-Miles Chen",
-      "name": "Miles Chen",
-      "rank": 140,
-      "rating": 696,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY41",
-      "pairings": []
-    },
-    {
-      "id": "141-Lev Lyndon Were",
-      "name": "Lev Lyndon Were",
-      "rank": 141,
-      "rating": 688,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYHC",
-      "pairings": []
-    },
-    {
-      "id": "142-Oliver Betteridge",
-      "name": "Oliver Betteridge",
-      "rank": 142,
-      "rating": 684,
-      "points": 0,
-      "state": "FL",
-      "school": "FLWPGR",
-      "pairings": []
-    },
-    {
-      "id": "143-Theodore Zhao",
-      "name": "Theodore Zhao",
-      "rank": 143,
-      "rating": 670,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCF",
-      "pairings": []
-    },
-    {
-      "id": "144-Teddy Gu",
-      "name": "Teddy Gu",
-      "rank": 144,
-      "rating": 666,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": []
-    },
-    {
-      "id": "145-Reuben Iype Mathew",
-      "name": "Reuben Iype Mathew",
-      "rank": 145,
-      "rating": 661,
-      "points": 0,
-      "state": "WA",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "146-Hudson Paul Durieux",
-      "name": "Hudson Paul Durieux",
-      "rank": 146,
-      "rating": 653,
-      "points": 0,
-      "state": "VA",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "147-Neo Hui",
-      "name": "Neo Hui",
-      "rank": 147,
-      "rating": 653,
-      "points": 0,
-      "state": "FL",
-      "school": "FLBRPC",
-      "pairings": []
-    },
-    {
-      "id": "148-Ryan Xu",
-      "name": "Ryan Xu",
-      "rank": 148,
-      "rating": 644,
-      "points": 0,
-      "state": "CA",
-      "school": "CASJRU",
-      "pairings": []
-    },
-    {
-      "id": "149-Henrik Dashyan",
-      "name": "Henrik Dashyan",
-      "rank": 149,
-      "rating": 639,
-      "points": 0,
-      "state": "FL",
-      "school": "FLJAJC",
-      "pairings": []
-    },
-    {
-      "id": "150-Benjamin Lucas Koumchatzky",
-      "name": "Benjamin Lucas Koumchatzky",
-      "rank": 150,
-      "rating": 636,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCF",
-      "pairings": []
-    },
-    {
-      "id": "151-Shengyuan Zhao",
-      "name": "Shengyuan Zhao",
-      "rank": 151,
-      "rating": 632,
-      "points": 0,
-      "state": "CA",
-      "school": "CAPASV",
-      "pairings": []
-    },
-    {
-      "id": "152-Camilo Cardona",
-      "name": "Camilo Cardona",
-      "rank": 152,
-      "rating": 631,
-      "points": 0,
-      "state": "FL",
-      "school": "FLTMWE",
-      "pairings": []
-    },
-    {
-      "id": "153-William Katopodis Wohlmuth",
-      "name": "William Katopodis Wohlmuth",
-      "rank": 153,
-      "rating": 630,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBKPK",
-      "pairings": []
-    },
-    {
-      "id": "154-Yeshas Reddy Gundla",
-      "name": "Yeshas Reddy Gundla",
-      "rank": 154,
-      "rating": 629,
-      "points": 0,
-      "state": "GA",
-      "school": "GAALMI",
-      "pairings": []
-    },
-    {
-      "id": "155-Darian Xerxes Handjani",
-      "name": "Darian Xerxes Handjani",
-      "rank": 155,
-      "rating": 623,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBXET",
-      "pairings": []
-    },
-    {
-      "id": "156-Levon Gazarian",
-      "name": "Levon Gazarian",
-      "rank": 156,
-      "rating": 615,
-      "points": 0,
-      "state": "FL",
-      "school": "FLBHRK",
-      "pairings": []
-    },
-    {
-      "id": "157-Emma Golovatch",
-      "name": "Emma Golovatch",
-      "rank": 157,
-      "rating": 599,
-      "points": 0,
-      "state": "FL",
-      "school": "FLNMMS",
-      "pairings": []
-    },
-    {
-      "id": "158-Shaurya Chauhan",
-      "name": "Shaurya Chauhan",
-      "rank": 158,
-      "rating": 596,
-      "points": 0,
-      "state": "NJ",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "159-Paloma Sofia Sola",
-      "name": "Paloma Sofia Sola",
-      "rank": 159,
-      "rating": 583,
+      "id": "31-Mackenzie Jahan",
+      "name": "Mackenzie Jahan",
+      "rank": 31,
+      "rating": 837,
       "points": 0,
       "state": "NY",
       "school": "NYNYDT",
       "pairings": []
     },
     {
-      "id": "160-Kabir Gosalia",
-      "name": "Kabir Gosalia",
-      "rank": 160,
-      "rating": 581,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJEGDE",
-      "pairings": []
-    },
-    {
-      "id": "161-Wells H Twiss",
-      "name": "Wells H Twiss",
-      "rank": 161,
-      "rating": 577,
-      "points": 0,
-      "state": "FL",
-      "school": "FLVBSE",
-      "pairings": []
-    },
-    {
-      "id": "162-Nicéphore Suter Joëssel",
-      "name": "Nicéphore Suter Joëssel",
-      "rank": 162,
-      "rating": 574,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY11",
-      "pairings": []
-    },
-    {
-      "id": "163-Vihaan Mathur",
-      "name": "Vihaan Mathur",
-      "rank": 163,
-      "rating": 572,
-      "points": 0,
-      "state": "GA",
-      "school": "GAMTSC",
-      "pairings": []
-    },
-    {
-      "id": "164-Sebastian Mehtani",
-      "name": "Sebastian Mehtani",
-      "rank": 164,
-      "rating": 567,
-      "points": 0,
-      "state": "NY",
-      "school": "NYN2NM",
-      "pairings": []
-    },
-    {
-      "id": "165-Aidan Jagannath",
-      "name": "Aidan Jagannath",
-      "rank": 165,
-      "rating": 564,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCF",
-      "pairings": []
-    },
-    {
-      "id": "166-Luke Fonger",
-      "name": "Luke Fonger",
-      "rank": 166,
-      "rating": 562,
-      "points": 0,
-      "state": "FL",
-      "school": "FLSPFA",
-      "pairings": []
-    },
-    {
-      "id": "167-Riyansh Koilada",
-      "name": "Riyansh Koilada",
-      "rank": 167,
-      "rating": 561,
-      "points": 0,
-      "state": "TX",
-      "school": "TXPBCG",
-      "pairings": []
-    },
-    {
-      "id": "168-Vedha Rajagopalan",
-      "name": "Vedha Rajagopalan",
-      "rank": 168,
-      "rating": 556,
-      "points": 0,
-      "state": "TX",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "169-Aria Kurian",
-      "name": "Aria Kurian",
-      "rank": 169,
-      "rating": 526,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "170-Angel Torres",
-      "name": "Angel Torres",
-      "rank": 170,
-      "rating": 524,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAQO",
-      "pairings": []
-    },
-    {
-      "id": "171-Sidh Kurudi",
-      "name": "Sidh Kurudi",
-      "rank": 171,
-      "rating": 516,
-      "points": 0,
-      "state": "NJ",
-      "school": "NJICSJ",
-      "pairings": []
-    },
-    {
-      "id": "172-Jeffrey Sihan Zhu",
-      "name": "Jeffrey Sihan Zhu",
-      "rank": 172,
-      "rating": 516,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY09",
-      "pairings": []
-    },
-    {
-      "id": "173-Samuel Hagouel",
-      "name": "Samuel Hagouel",
-      "rank": 173,
-      "rating": 512,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": []
-    },
-    {
-      "id": "174-Siddharth Ramanathan",
-      "name": "Siddharth Ramanathan",
-      "rank": 174,
-      "rating": 494,
+      "id": "32-Albert Song",
+      "name": "Albert Song",
+      "rank": 32,
+      "rating": 873,
       "points": 0,
       "state": "CA",
-      "school": "CAFMJL",
+      "school": "OLRBCC",
       "pairings": []
     },
     {
-      "id": "175-Itai Hayes-Schatz",
-      "name": "Itai Hayes-Schatz",
-      "rank": 175,
-      "rating": 488,
+      "id": "33-Theodore Chan",
+      "name": "Theodore Chan",
+      "rank": 33,
+      "rating": 1226,
       "points": 0,
       "state": "NY",
-      "school": "NYNYTY",
+      "school": "NYN2SL",
       "pairings": []
     },
     {
-      "id": "176-Matthew Cordova",
-      "name": "Matthew Cordova",
-      "rank": 176,
-      "rating": 484,
+      "id": "34-Kanysh Sharda",
+      "name": "Kanysh Sharda",
+      "rank": 34,
+      "rating": 854,
+      "points": 0,
+      "state": "NJ",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "35-Ramona Petrus",
+      "name": "Ramona Petrus",
+      "rank": 35,
+      "rating": 1057,
       "points": 0,
       "state": "NY",
-      "school": "NYNYAW",
+      "school": "NYB2TP",
       "pairings": []
     },
     {
-      "id": "177-Ethan Ti Nguyen",
-      "name": "Ethan Ti Nguyen",
-      "rank": 177,
-      "rating": 478,
-      "points": 0,
-      "state": "VA",
-      "school": "VAHECR",
-      "pairings": []
-    },
-    {
-      "id": "178-Kreesha Karthigeyan",
-      "name": "Kreesha Karthigeyan",
-      "rank": 178,
-      "rating": 475,
-      "points": 0,
-      "state": "NC",
-      "school": "NCHULN",
-      "pairings": []
-    },
-    {
-      "id": "179-Abhay Ram Ganti",
-      "name": "Abhay Ram Ganti",
-      "rank": 179,
-      "rating": 465,
-      "points": 0,
-      "state": "TX",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "180-Christian Mann",
-      "name": "Christian Mann",
-      "rank": 180,
-      "rating": 460,
+      "id": "36-Micah Mao",
+      "name": "Micah Mao",
+      "rank": 36,
+      "rating": 903,
       "points": 0,
       "state": "FL",
-      "school": "FLGAOH",
+      "school": "FLGAFS",
       "pairings": []
     },
     {
-      "id": "181-Theo Marks",
-      "name": "Theo Marks",
-      "rank": 181,
-      "rating": 458,
+      "id": "37-Aahan Patel",
+      "name": "Aahan Patel",
+      "rank": 37,
+      "rating": 922,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAFS",
+      "pairings": []
+    },
+    {
+      "id": "38-William Qian",
+      "name": "William Qian",
+      "rank": 38,
+      "rating": 1161,
       "points": 0,
       "state": "NY",
-      "school": "NYNYTR",
+      "school": "NYNY77",
       "pairings": []
     },
     {
-      "id": "182-Sky Waylon Weisenthal",
-      "name": "Sky Waylon Weisenthal",
-      "rank": 182,
-      "rating": 458,
+      "id": "39-Andrew Sirya",
+      "name": "Andrew Sirya",
+      "rank": 39,
+      "rating": 1306,
       "points": 0,
       "state": "NY",
-      "school": "NYN2NM",
+      "school": "NYNYGM",
       "pairings": []
     },
     {
-      "id": "183-Jay Hemphill",
-      "name": "Jay Hemphill",
-      "rank": 183,
-      "rating": 452,
+      "id": "40-Mihir S Vasant",
+      "name": "Mihir S Vasant",
+      "rank": 40,
+      "rating": 851,
       "points": 0,
-      "state": "FL",
-      "school": "",
+      "state": "NJ",
+      "school": "NJPOPD",
       "pairings": []
     },
     {
-      "id": "184-Arthur Denis Depardieu",
-      "name": "Arthur Denis Depardieu",
-      "rank": 184,
-      "rating": 433,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYTY",
-      "pairings": []
-    },
-    {
-      "id": "185-Jameson Ellis",
-      "name": "Jameson Ellis",
-      "rank": 185,
-      "rating": 419,
-      "points": 0,
-      "state": "FL",
-      "school": "FLBHRK",
-      "pairings": []
-    },
-    {
-      "id": "186-Myla Walavalkar",
-      "name": "Myla Walavalkar",
-      "rank": 186,
-      "rating": 417,
+      "id": "41-Aidan Wang",
+      "name": "Aidan Wang",
+      "rank": 41,
+      "rating": 1537,
       "points": 0,
       "state": "NY",
-      "school": "NYNY11",
+      "school": "NYSAGN",
       "pairings": []
     },
     {
-      "id": "187-William Wang",
-      "name": "William Wang",
-      "rank": 187,
-      "rating": 403,
+      "id": "42-Zachary Hernandez",
+      "name": "Zachary Hernandez",
+      "rank": 42,
+      "rating": 903,
       "points": 0,
       "state": "NY",
-      "school": "NYN2NM",
+      "school": "NYNYSK",
       "pairings": []
     },
     {
-      "id": "188-Theodore Lodes",
-      "name": "Theodore Lodes",
-      "rank": 188,
-      "rating": 394,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYAW",
-      "pairings": []
-    },
-    {
-      "id": "189-Pennson Marseille",
-      "name": "Pennson Marseille",
-      "rank": 189,
-      "rating": 382,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIOG",
-      "pairings": []
-    },
-    {
-      "id": "190-Sam Hawkins",
-      "name": "Sam Hawkins",
-      "rank": 190,
-      "rating": 362,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCF",
-      "pairings": []
-    },
-    {
-      "id": "191-Phoenix Venkatraman",
-      "name": "Phoenix Venkatraman",
-      "rank": 191,
-      "rating": 354,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": []
-    },
-    {
-      "id": "192-Adhvika Arunkumar",
-      "name": "Adhvika Arunkumar",
-      "rank": 192,
-      "rating": 344,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "193-Liam Tabernero Chicas",
-      "name": "Liam Tabernero Chicas",
-      "rank": 193,
-      "rating": 341,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNY59",
-      "pairings": []
-    },
-    {
-      "id": "194-Aarav Kandi",
-      "name": "Aarav Kandi",
-      "rank": 194,
-      "rating": 336,
-      "points": 0,
-      "state": "TX",
-      "school": "TXLBHA",
-      "pairings": []
-    },
-    {
-      "id": "195-Marina Patchen",
-      "name": "Marina Patchen",
-      "rank": 195,
-      "rating": 334,
-      "points": 0,
-      "state": "FL",
-      "school": "FLWPGR",
-      "pairings": []
-    },
-    {
-      "id": "196-Alvin Yuan",
-      "name": "Alvin Yuan",
-      "rank": 196,
-      "rating": 325,
-      "points": 0,
-      "state": "NY",
-      "school": "NYBKBI",
-      "pairings": []
-    },
-    {
-      "id": "197-Benny Olson",
-      "name": "Benny Olson",
-      "rank": 197,
-      "rating": 324,
-      "points": 0,
-      "state": "FL",
-      "school": "FLJARS",
-      "pairings": []
-    },
-    {
-      "id": "198-Victor Matos",
-      "name": "Victor Matos",
-      "rank": 198,
-      "rating": 323,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIBN",
-      "pairings": []
-    },
-    {
-      "id": "199-Ryan Eli Sahba",
-      "name": "Ryan Eli Sahba",
-      "rank": 199,
-      "rating": 296,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAQO",
-      "pairings": []
-    },
-    {
-      "id": "200-Ethan Villafane",
-      "name": "Ethan Villafane",
-      "rank": 200,
-      "rating": 295,
-      "points": 0,
-      "state": "FL",
-      "school": "FLHAHG",
-      "pairings": []
-    },
-    {
-      "id": "201-Solomon Park",
-      "name": "Solomon Park",
-      "rank": 201,
-      "rating": 289,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYAW",
-      "pairings": []
-    },
-    {
-      "id": "202-Ryan Joseph Fonnett",
-      "name": "Ryan Joseph Fonnett",
-      "rank": 202,
-      "rating": 288,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "203-Lorenzo Gonzales-Rodriguez",
-      "name": "Lorenzo Gonzales-Rodriguez",
-      "rank": 203,
-      "rating": 274,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": []
-    },
-    {
-      "id": "204-Felix Olson",
-      "name": "Felix Olson",
-      "rank": 204,
-      "rating": 271,
-      "points": 0,
-      "state": "FL",
-      "school": "FLJARS",
-      "pairings": []
-    },
-    {
-      "id": "205-Ivo Palikovic Lubin",
-      "name": "Ivo Palikovic Lubin",
-      "rank": 205,
-      "rating": 259,
-      "points": 0,
-      "state": "FL",
-      "school": "FLWPGR",
-      "pairings": []
-    },
-    {
-      "id": "206-Cate Black",
-      "name": "Cate Black",
-      "rank": 206,
-      "rating": 253,
-      "points": 0,
-      "state": "FL",
-      "school": "FLGAOH",
-      "pairings": []
-    },
-    {
-      "id": "207-Yang Hong",
-      "name": "Yang Hong",
-      "rank": 207,
-      "rating": 253,
-      "points": 0,
-      "state": "CA",
-      "school": "CASZBS",
-      "pairings": []
-    },
-    {
-      "id": "208-Jeremy Palacios",
-      "name": "Jeremy Palacios",
-      "rank": 208,
-      "rating": 252,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIBN",
-      "pairings": []
-    },
-    {
-      "id": "209-Victor Ernesto Perez Blanco",
-      "name": "Victor Ernesto Perez Blanco",
-      "rank": 209,
-      "rating": 244,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIBN",
-      "pairings": []
-    },
-    {
-      "id": "210-Cayden Khasis",
-      "name": "Cayden Khasis",
-      "rank": 210,
-      "rating": 231,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "211-Maximiliano De Andrade",
+      "id": "43-Maximiliano De Andrade",
       "name": "Maximiliano De Andrade",
-      "rank": 211,
+      "rank": 43,
       "rating": 208,
       "points": 0,
       "state": "NY",
@@ -2111,39 +431,859 @@
       "pairings": []
     },
     {
-      "id": "212-Michael Hill",
-      "name": "Michael Hill",
-      "rank": 212,
-      "rating": 194,
+      "id": "44-Lavin Donadi",
+      "name": "Lavin Donadi",
+      "rank": 44,
+      "rating": 1753,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJBTMI",
+      "pairings": []
+    },
+    {
+      "id": "45-Benjamin Robert Frye",
+      "name": "Benjamin Robert Frye",
+      "rank": 45,
+      "rating": 1345,
       "points": 0,
       "state": "NY",
-      "school": "NYNYCG",
+      "school": "NYNYRR",
       "pairings": []
     },
     {
-      "id": "213-Andres Savinon",
-      "name": "Andres Savinon",
-      "rank": 213,
-      "rating": 176,
+      "id": "46-Chian-Mu Zheng",
+      "name": "Chian-Mu Zheng",
+      "rank": 46,
+      "rating": 1180,
       "points": 0,
-      "state": "FL",
-      "school": "FLMIBN",
+      "state": "NY",
+      "school": "NYBXHD",
       "pairings": []
     },
     {
-      "id": "214-Nora Williams",
-      "name": "Nora Williams",
-      "rank": 214,
-      "rating": 176,
+      "id": "47-Ojas Daftuar",
+      "name": "Ojas Daftuar",
+      "rank": 47,
+      "rating": 1918,
+      "points": 0,
+      "state": "CA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "48-Max Li",
+      "name": "Max Li",
+      "rank": 48,
+      "rating": 1129,
+      "points": 0,
+      "state": "CA",
+      "school": "CANECA",
+      "pairings": []
+    },
+    {
+      "id": "49-Rishabh Chanda",
+      "name": "Rishabh Chanda",
+      "rank": 49,
+      "rating": 1422,
+      "points": 0,
+      "state": "WA",
+      "school": "WABEBA",
+      "pairings": []
+    },
+    {
+      "id": "50-Venpa Ram Kumar",
+      "name": "Venpa Ram Kumar",
+      "rank": 50,
+      "rating": 1224,
+      "points": 0,
+      "state": "CA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "51-Bhagavat Nair",
+      "name": "Bhagavat Nair",
+      "rank": 51,
+      "rating": 1675,
+      "points": 0,
+      "state": "CA",
+      "school": "CASDWG",
+      "pairings": []
+    },
+    {
+      "id": "52-James Courter",
+      "name": "James Courter",
+      "rank": 52,
+      "rating": 1028,
       "points": 0,
       "state": "FL",
       "school": "FLGAOH",
       "pairings": []
     },
     {
-      "id": "215-Claire Li",
+      "id": "53-Aurora Golovicher",
+      "name": "Aurora Golovicher",
+      "rank": 53,
+      "rating": 1363,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYBG",
+      "pairings": []
+    },
+    {
+      "id": "54-Ilan Ram Kumar",
+      "name": "Ilan Ram Kumar",
+      "rank": 54,
+      "rating": 815,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMFE",
+      "pairings": []
+    },
+    {
+      "id": "55-Sean Zhang",
+      "name": "Sean Zhang",
+      "rank": 55,
+      "rating": 910,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "56-Rihaan Joshi Choudhury",
+      "name": "Rihaan Joshi Choudhury",
+      "rank": 56,
+      "rating": 1093,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMMJ",
+      "pairings": []
+    },
+    {
+      "id": "57-Kiaan Kadambi",
+      "name": "Kiaan Kadambi",
+      "rank": 57,
+      "rating": 749,
+      "points": 0,
+      "state": "CA",
+      "school": "CAC3WF",
+      "pairings": []
+    },
+    {
+      "id": "58-Arie Roma",
+      "name": "Arie Roma",
+      "rank": 58,
+      "rating": 1212,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "59-Ren Hirayama",
+      "name": "Ren Hirayama",
+      "rank": 59,
+      "rating": 1287,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "60-Oliver Zhang",
+      "name": "Oliver Zhang",
+      "rank": 60,
+      "rating": 1233,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYYW",
+      "pairings": []
+    },
+    {
+      "id": "61-Karthikeya Pasupuleti",
+      "name": "Karthikeya Pasupuleti",
+      "rank": 61,
+      "rating": 1228,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "62-Zishun Zhong",
+      "name": "Zishun Zhong",
+      "rank": 62,
+      "rating": 1259,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJPOPC",
+      "pairings": []
+    },
+    {
+      "id": "63-Riyaa Nandagopal",
+      "name": "Riyaa Nandagopal",
+      "rank": 63,
+      "rating": 883,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJSBCA",
+      "pairings": []
+    },
+    {
+      "id": "64-Eli Yuezhi Gu",
+      "name": "Eli Yuezhi Gu",
+      "rank": 64,
+      "rating": 1222,
+      "points": 0,
+      "state": "OH",
+      "school": "OHGACA",
+      "pairings": []
+    },
+    {
+      "id": "65-Tanner Charles Samant",
+      "name": "Tanner Charles Samant",
+      "rank": 65,
+      "rating": 1089,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "66-Joshua Mathews George",
+      "name": "Joshua Mathews George",
+      "rank": 66,
+      "rating": 1401,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCOWR",
+      "pairings": []
+    },
+    {
+      "id": "67-Stella Wang",
+      "name": "Stella Wang",
+      "rank": 67,
+      "rating": 1009,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "68-Jason Ham",
+      "name": "Jason Ham",
+      "rank": 68,
+      "rating": 922,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "69-Parker Chen",
+      "name": "Parker Chen",
+      "rank": 69,
+      "rating": 867,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY33",
+      "pairings": []
+    },
+    {
+      "id": "70-Takashi M Iizumi",
+      "name": "Takashi M Iizumi",
+      "rank": 70,
+      "rating": 1033,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRV",
+      "pairings": []
+    },
+    {
+      "id": "71-Shivangi Ghosh",
+      "name": "Shivangi Ghosh",
+      "rank": 71,
+      "rating": 1144,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMON",
+      "pairings": []
+    },
+    {
+      "id": "72-Mason Wang",
+      "name": "Mason Wang",
+      "rank": 72,
+      "rating": 949,
+      "points": 0,
+      "state": "IN",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "73-Cyrus He",
+      "name": "Cyrus He",
+      "rank": 73,
+      "rating": 1441,
+      "points": 0,
+      "state": "DE",
+      "school": "DEWITH",
+      "pairings": []
+    },
+    {
+      "id": "74-Luke Asher Ta",
+      "name": "Luke Asher Ta",
+      "rank": 74,
+      "rating": 1512,
+      "points": 0,
+      "state": "NC",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "75-Aiden Yan",
+      "name": "Aiden Yan",
+      "rank": 75,
+      "rating": 1407,
+      "points": 0,
+      "state": "DE",
+      "school": "DEWITH",
+      "pairings": []
+    },
+    {
+      "id": "76-Levi Merkel",
+      "name": "Levi Merkel",
+      "rank": 76,
+      "rating": 1026,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAMM",
+      "pairings": []
+    },
+    {
+      "id": "77-Luca Falk",
+      "name": "Luca Falk",
+      "rank": 77,
+      "rating": 1221,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRR",
+      "pairings": []
+    },
+    {
+      "id": "78-Leon Wu",
+      "name": "Leon Wu",
+      "rank": 78,
+      "rating": 1284,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "79-Saahith Reddy Adreddy",
+      "name": "Saahith Reddy Adreddy",
+      "rank": 79,
+      "rating": 1836,
+      "points": 0,
+      "state": "OH",
+      "school": "OHLCHE",
+      "pairings": []
+    },
+    {
+      "id": "80-Apollo Loh",
+      "name": "Apollo Loh",
+      "rank": 80,
+      "rating": 825,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "81-Kenneth Mukun Ding",
+      "name": "Kenneth Mukun Ding",
+      "rank": 81,
+      "rating": 1364,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSK",
+      "pairings": []
+    },
+    {
+      "id": "82-Eli Delbridge",
+      "name": "Eli Delbridge",
+      "rank": 82,
+      "rating": 1045,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "83-Logan Zhou",
+      "name": "Logan Zhou",
+      "rank": 83,
+      "rating": 1019,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAFS",
+      "pairings": []
+    },
+    {
+      "id": "84-Melody Zeng",
+      "name": "Melody Zeng",
+      "rank": 84,
+      "rating": 1207,
+      "points": 0,
+      "state": "FL",
+      "school": "NYNYET",
+      "pairings": []
+    },
+    {
+      "id": "85-Rahul Theepan",
+      "name": "Rahul Theepan",
+      "rank": 85,
+      "rating": 1042,
+      "points": 0,
+      "state": "NC",
+      "school": "NCHULN",
+      "pairings": []
+    },
+    {
+      "id": "86-Theodore Wang",
+      "name": "Theodore Wang",
+      "rank": 86,
+      "rating": 1245,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJNVSB",
+      "pairings": []
+    },
+    {
+      "id": "87-Micah Samuel Salinas",
+      "name": "Micah Samuel Salinas",
+      "rank": 87,
+      "rating": 895,
+      "points": 0,
+      "state": "TX",
+      "school": "TXSBLP",
+      "pairings": []
+    },
+    {
+      "id": "88-Massimo Vietri",
+      "name": "Massimo Vietri",
+      "rank": 88,
+      "rating": 882,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYMN",
+      "pairings": []
+    },
+    {
+      "id": "89-Fumikazu Abe",
+      "name": "Fumikazu Abe",
+      "rank": 89,
+      "rating": 1378,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "90-Tren Temim-Conley",
+      "name": "Tren Temim-Conley",
+      "rank": 90,
+      "rating": 972,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "91-Lucas Yuan Flores",
+      "name": "Lucas Yuan Flores",
+      "rank": 91,
+      "rating": 1107,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "92-Lincoln Laconi",
+      "name": "Lincoln Laconi",
+      "rank": 92,
+      "rating": 843,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "93-Amy Wu",
+      "name": "Amy Wu",
+      "rank": 93,
+      "rating": 1418,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFEJS",
+      "pairings": []
+    },
+    {
+      "id": "94-Antharya Akarsh",
+      "name": "Antharya Akarsh",
+      "rank": 94,
+      "rating": 1002,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORWC",
+      "pairings": []
+    },
+    {
+      "id": "95-Maya Karthik",
+      "name": "Maya Karthik",
+      "rank": 95,
+      "rating": 1146,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMFP",
+      "pairings": []
+    },
+    {
+      "id": "96-Rishi Ram Au",
+      "name": "Rishi Ram Au",
+      "rank": 96,
+      "rating": 1423,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "97-Evelyn Li",
+      "name": "Evelyn Li",
+      "rank": 97,
+      "rating": 1022,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSK",
+      "pairings": []
+    },
+    {
+      "id": "98-Abhinav Sharma",
+      "name": "Abhinav Sharma",
+      "rank": 98,
+      "rating": 1069,
+      "points": 0,
+      "state": "AZ",
+      "school": "AZCHBS",
+      "pairings": []
+    },
+    {
+      "id": "99-Jacob Hoelscher",
+      "name": "Jacob Hoelscher",
+      "rank": 99,
+      "rating": 1074,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "100-Isaac Xiong",
+      "name": "Isaac Xiong",
+      "rank": 100,
+      "rating": 1269,
+      "points": 0,
+      "state": "NY",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "101-Thiya Vijayankani",
+      "name": "Thiya Vijayankani",
+      "rank": 101,
+      "rating": 819,
+      "points": 0,
+      "state": "GA",
+      "school": "GADNAU",
+      "pairings": []
+    },
+    {
+      "id": "102-Muhammadsaloh Ahmadaliev",
+      "name": "Muhammadsaloh Ahmadaliev",
+      "rank": 102,
+      "rating": 1721,
+      "points": 0,
+      "state": "IL",
+      "school": "ILNPSI",
+      "pairings": []
+    },
+    {
+      "id": "103-Kiara Lakhani",
+      "name": "Kiara Lakhani",
+      "rank": 103,
+      "rating": 1158,
+      "points": 0,
+      "state": "VA",
+      "school": "VAGARE",
+      "pairings": []
+    },
+    {
+      "id": "104-Bryson Lynch",
+      "name": "Bryson Lynch",
+      "rank": 104,
+      "rating": 798,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "105-Risheek Reddy Palle",
+      "name": "Risheek Reddy Palle",
+      "rank": 105,
+      "rating": 1213,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "106-Ethan Qiao",
+      "name": "Ethan Qiao",
+      "rank": 106,
+      "rating": 894,
+      "points": 0,
+      "state": "MD",
+      "school": "MDGERA",
+      "pairings": []
+    },
+    {
+      "id": "107-Bradd A Mackey",
+      "name": "Bradd A Mackey",
+      "rank": 107,
+      "rating": 789,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAQO",
+      "pairings": []
+    },
+    {
+      "id": "108-Leo Li",
+      "name": "Leo Li",
+      "rank": 108,
+      "rating": 1195,
+      "points": 0,
+      "state": "WA",
+      "school": "WABEBA",
+      "pairings": []
+    },
+    {
+      "id": "109-Everlynn Zou",
+      "name": "Everlynn Zou",
+      "rank": 109,
+      "rating": 816,
+      "points": 0,
+      "state": "AZ",
+      "school": "AZCHNV",
+      "pairings": []
+    },
+    {
+      "id": "110-Mac Frantzis",
+      "name": "Mac Frantzis",
+      "rank": 110,
+      "rating": 959,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBK20",
+      "pairings": []
+    },
+    {
+      "id": "111-Leo Mindel Rubinstein",
+      "name": "Leo Mindel Rubinstein",
+      "rank": 111,
+      "rating": 842,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "112-Jishan Samuel Lin",
+      "name": "Jishan Samuel Lin",
+      "rank": 112,
+      "rating": 970,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "113-Theo Shao",
+      "name": "Theo Shao",
+      "rank": 113,
+      "rating": 1098,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "114-Arjun Arun",
+      "name": "Arjun Arun",
+      "rank": 114,
+      "rating": 939,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMJC",
+      "pairings": []
+    },
+    {
+      "id": "115-Jeremy Palacios",
+      "name": "Jeremy Palacios",
+      "rank": 115,
+      "rating": 252,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIBN",
+      "pairings": []
+    },
+    {
+      "id": "116-Liyana Dar",
+      "name": "Liyana Dar",
+      "rank": 116,
+      "rating": 1015,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "117-Nathaniel Isaac Benami",
+      "name": "Nathaniel Isaac Benami",
+      "rank": 117,
+      "rating": 821,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "118-William Wang",
+      "name": "William Wang",
+      "rank": 118,
+      "rating": 403,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "119-Greyson Chaeho Eun",
+      "name": "Greyson Chaeho Eun",
+      "rank": 119,
+      "rating": 1062,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSK",
+      "pairings": []
+    },
+    {
+      "id": "120-Aadheeshwar Arun Shanmugam",
+      "name": "Aadheeshwar Arun Shanmugam",
+      "rank": 120,
+      "rating": 1389,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCRAR",
+      "pairings": []
+    },
+    {
+      "id": "121-Rafael Williams Boquin",
+      "name": "Rafael Williams Boquin",
+      "rank": 121,
+      "rating": 710,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "122-Sam Hawkins",
+      "name": "Sam Hawkins",
+      "rank": 122,
+      "rating": 362,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCF",
+      "pairings": []
+    },
+    {
+      "id": "123-William Katopodis Wohlmuth",
+      "name": "William Katopodis Wohlmuth",
+      "rank": 123,
+      "rating": 630,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKPK",
+      "pairings": []
+    },
+    {
+      "id": "124-Samarth Rao",
+      "name": "Samarth Rao",
+      "rank": 124,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORLH",
+      "pairings": []
+    },
+    {
+      "id": "125-Benny Olson",
+      "name": "Benny Olson",
+      "rank": 125,
+      "rating": 324,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJARS",
+      "pairings": []
+    },
+    {
+      "id": "126-Felix Olson",
+      "name": "Felix Olson",
+      "rank": 126,
+      "rating": 271,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJARS",
+      "pairings": []
+    },
+    {
+      "id": "127-Deethya R Sankar",
+      "name": "Deethya R Sankar",
+      "rank": 127,
+      "rating": 1068,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "128-Reuben Iype Mathew",
+      "name": "Reuben Iype Mathew",
+      "rank": 128,
+      "rating": 661,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "129-Claire Li",
       "name": "Claire Li",
-      "rank": 215,
+      "rank": 129,
       "rating": 172,
       "points": 0,
       "state": "NJ",
@@ -2151,49 +1291,29 @@
       "pairings": []
     },
     {
-      "id": "216-Eden Michaela Ben Hamo",
-      "name": "Eden Michaela Ben Hamo",
-      "rank": 216,
-      "rating": 169,
+      "id": "130-Ryan Eli Sahba",
+      "name": "Ryan Eli Sahba",
+      "rank": 130,
+      "rating": 296,
       "points": 0,
       "state": "FL",
-      "school": "FLDADP",
+      "school": "FLGAQO",
       "pairings": []
     },
     {
-      "id": "217-Amir Mahtani",
-      "name": "Amir Mahtani",
-      "rank": 217,
-      "rating": 137,
+      "id": "131-Shengyuan Zhao",
+      "name": "Shengyuan Zhao",
+      "rank": 131,
+      "rating": 632,
       "points": 0,
-      "state": "FL",
-      "school": "",
+      "state": "CA",
+      "school": "CAPASV",
       "pairings": []
     },
     {
-      "id": "218-Luke Del Sol",
-      "name": "Luke Del Sol",
-      "rank": 218,
-      "rating": 128,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIBN",
-      "pairings": []
-    },
-    {
-      "id": "219-Veronica Page-Khasanova",
-      "name": "Veronica Page-Khasanova",
-      "rank": 219,
-      "rating": 126,
-      "points": 0,
-      "state": "NY",
-      "school": "NYNYET",
-      "pairings": []
-    },
-    {
-      "id": "220-Aval Allongo",
+      "id": "132-Aval Allongo",
       "name": "Aval Allongo",
-      "rank": 220,
+      "rank": 132,
       "rating": 120,
       "points": 0,
       "state": "FL",
@@ -2201,13 +1321,893 @@
       "pairings": []
     },
     {
-      "id": "221-Parin Vemana",
+      "id": "133-Isla Miner",
+      "name": "Isla Miner",
+      "rank": 133,
+      "rating": 1140,
+      "points": 0,
+      "state": "NY",
+      "school": "NYB2TP",
+      "pairings": []
+    },
+    {
+      "id": "134-Cyrus Giuliano",
+      "name": "Cyrus Giuliano",
+      "rank": 134,
+      "rating": 749,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SH",
+      "pairings": []
+    },
+    {
+      "id": "135-Luca Nader-Facello",
+      "name": "Luca Nader-Facello",
+      "rank": 135,
+      "rating": 0,
+      "points": 0,
+      "state": "TN",
+      "school": "TNMIPD",
+      "pairings": []
+    },
+    {
+      "id": "136-Ethan Villafane",
+      "name": "Ethan Villafane",
+      "rank": 136,
+      "rating": 295,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAHG",
+      "pairings": []
+    },
+    {
+      "id": "137-Ryan Joseph Fonnett",
+      "name": "Ryan Joseph Fonnett",
+      "rank": 137,
+      "rating": 288,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "138-Aria Kurian",
+      "name": "Aria Kurian",
+      "rank": 138,
+      "rating": 526,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "139-Stephan Ovalle Lichenko",
+      "name": "Stephan Ovalle Lichenko",
+      "rank": 139,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICT",
+      "pairings": []
+    },
+    {
+      "id": "140-Jeffrey Sihan Zhu",
+      "name": "Jeffrey Sihan Zhu",
+      "rank": 140,
+      "rating": 516,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY09",
+      "pairings": []
+    },
+    {
+      "id": "141-Shaurya Chauhan",
+      "name": "Shaurya Chauhan",
+      "rank": 141,
+      "rating": 596,
+      "points": 0,
+      "state": "NJ",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "142-Liana Valencia Rivera",
+      "name": "Liana Valencia Rivera",
+      "rank": 142,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "143-Kabir Gosalia",
+      "name": "Kabir Gosalia",
+      "rank": 143,
+      "rating": 581,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJEGDE",
+      "pairings": []
+    },
+    {
+      "id": "144-Avyaan Raina",
+      "name": "Avyaan Raina",
+      "rank": 144,
+      "rating": 726,
+      "points": 0,
+      "state": "TX",
+      "school": "TXCPBS",
+      "pairings": []
+    },
+    {
+      "id": "145-Benjamin Cohen",
+      "name": "Benjamin Cohen",
+      "rank": 145,
+      "rating": 734,
+      "points": 0,
+      "state": "FL",
+      "school": "FLBHRK",
+      "pairings": []
+    },
+    {
+      "id": "146-Riyansh Koilada",
+      "name": "Riyansh Koilada",
+      "rank": 146,
+      "rating": 561,
+      "points": 0,
+      "state": "TX",
+      "school": "TXPBCG",
+      "pairings": []
+    },
+    {
+      "id": "147-Navia Patel",
+      "name": "Navia Patel",
+      "rank": 147,
+      "rating": 776,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "148-Benjamin Dukhon",
+      "name": "Benjamin Dukhon",
+      "rank": 148,
+      "rating": 748,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "149-Steve Villalba",
+      "name": "Steve Villalba",
+      "rank": 149,
+      "rating": 107,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAHG",
+      "pairings": []
+    },
+    {
+      "id": "150-Liam Tabernero Chicas",
+      "name": "Liam Tabernero Chicas",
+      "rank": 150,
+      "rating": 341,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "151-Lola Talipova",
+      "name": "Lola Talipova",
+      "rank": 151,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWIAL",
+      "pairings": []
+    },
+    {
+      "id": "152-Milan SriGanesh",
+      "name": "Milan SriGanesh",
+      "rank": 152,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLOVTU",
+      "pairings": []
+    },
+    {
+      "id": "153-Siddharth Ramanathan",
+      "name": "Siddharth Ramanathan",
+      "rank": 153,
+      "rating": 494,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMJL",
+      "pairings": []
+    },
+    {
+      "id": "154-Lev Lyndon Were",
+      "name": "Lev Lyndon Were",
+      "rank": 154,
+      "rating": 688,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "155-Nila Karthik",
+      "name": "Nila Karthik",
+      "rank": 155,
+      "rating": 0,
+      "points": 0,
+      "state": "MN",
+      "school": "MNAVCP",
+      "pairings": []
+    },
+    {
+      "id": "156-Theodore Zhao",
+      "name": "Theodore Zhao",
+      "rank": 156,
+      "rating": 670,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCF",
+      "pairings": []
+    },
+    {
+      "id": "157-Oliver Betteridge",
+      "name": "Oliver Betteridge",
+      "rank": 157,
+      "rating": 684,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWPGR",
+      "pairings": []
+    },
+    {
+      "id": "158-Itai Hayes-Schatz",
+      "name": "Itai Hayes-Schatz",
+      "rank": 158,
+      "rating": 488,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTY",
+      "pairings": []
+    },
+    {
+      "id": "159-Teddy Gu",
+      "name": "Teddy Gu",
+      "rank": 159,
+      "rating": 666,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "160-Sky Waylon Weisenthal",
+      "name": "Sky Waylon Weisenthal",
+      "rank": 160,
+      "rating": 458,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "161-Cate Black",
+      "name": "Cate Black",
+      "rank": 161,
+      "rating": 253,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "162-Levon Gazarian",
+      "name": "Levon Gazarian",
+      "rank": 162,
+      "rating": 615,
+      "points": 0,
+      "state": "FL",
+      "school": "FLBHRK",
+      "pairings": []
+    },
+    {
+      "id": "163-Zihe Zachary Zhao",
+      "name": "Zihe Zachary Zhao",
+      "rank": 163,
+      "rating": 1575,
+      "points": 0,
+      "state": "CA",
+      "school": "CAM1SY",
+      "pairings": []
+    },
+    {
+      "id": "164-Marina Patchen",
+      "name": "Marina Patchen",
+      "rank": 164,
+      "rating": 334,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWPGR",
+      "pairings": []
+    },
+    {
+      "id": "165-Victor Matos",
+      "name": "Victor Matos",
+      "rank": 165,
+      "rating": 323,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIBN",
+      "pairings": []
+    },
+    {
+      "id": "166-Ethan Ti Nguyen",
+      "name": "Ethan Ti Nguyen",
+      "rank": 166,
+      "rating": 478,
+      "points": 0,
+      "state": "VA",
+      "school": "VAHECR",
+      "pairings": []
+    },
+    {
+      "id": "167-Eden Michaela Ben Hamo",
+      "name": "Eden Michaela Ben Hamo",
+      "rank": 167,
+      "rating": 169,
+      "points": 0,
+      "state": "FL",
+      "school": "FLDADP",
+      "pairings": []
+    },
+    {
+      "id": "168-Alvin Yuan",
+      "name": "Alvin Yuan",
+      "rank": 168,
+      "rating": 325,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKBI",
+      "pairings": []
+    },
+    {
+      "id": "169-Ryan Xu",
+      "name": "Ryan Xu",
+      "rank": 169,
+      "rating": 644,
+      "points": 0,
+      "state": "CA",
+      "school": "CASJRU",
+      "pairings": []
+    },
+    {
+      "id": "170-Henrik Dashyan",
+      "name": "Henrik Dashyan",
+      "rank": 170,
+      "rating": 639,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJAJC",
+      "pairings": []
+    },
+    {
+      "id": "171-Pennson Marseille",
+      "name": "Pennson Marseille",
+      "rank": 171,
+      "rating": 382,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIOG",
+      "pairings": []
+    },
+    {
+      "id": "172-Zachary Vincent Orenstein",
+      "name": "Zachary Vincent Orenstein",
+      "rank": 172,
+      "rating": 763,
+      "points": 0,
+      "state": "GA",
+      "school": "GAATLI",
+      "pairings": []
+    },
+    {
+      "id": "173-Victor Ernesto Perez Blanco",
+      "name": "Victor Ernesto Perez Blanco",
+      "rank": 173,
+      "rating": 244,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIBN",
+      "pairings": []
+    },
+    {
+      "id": "174-Theodore Lodes",
+      "name": "Theodore Lodes",
+      "rank": 174,
+      "rating": 394,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "175-Amir Mahtani",
+      "name": "Amir Mahtani",
+      "rank": 175,
+      "rating": 137,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "176-Agustin Collazo Morales",
+      "name": "Agustin Collazo Morales",
+      "rank": 176,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICT",
+      "pairings": []
+    },
+    {
+      "id": "177-Kaden Robert King",
+      "name": "Kaden Robert King",
+      "rank": 177,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "178-Aspen Howard",
+      "name": "Aspen Howard",
+      "rank": 178,
+      "rating": 0,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRWH",
+      "pairings": []
+    },
+    {
+      "id": "179-Miyuki Phillips",
+      "name": "Miyuki Phillips",
+      "rank": 179,
+      "rating": 741,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "180-Kreesha Karthigeyan",
+      "name": "Kreesha Karthigeyan",
+      "rank": 180,
+      "rating": 475,
+      "points": 0,
+      "state": "NC",
+      "school": "NCHULN",
+      "pairings": []
+    },
+    {
+      "id": "181-Camilo Cardona",
+      "name": "Camilo Cardona",
+      "rank": 181,
+      "rating": 631,
+      "points": 0,
+      "state": "FL",
+      "school": "FLTMWE",
+      "pairings": []
+    },
+    {
+      "id": "182-Sidh Kurudi",
+      "name": "Sidh Kurudi",
+      "rank": 182,
+      "rating": 516,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJICSJ",
+      "pairings": []
+    },
+    {
+      "id": "183-Michael Hill",
+      "name": "Michael Hill",
+      "rank": 183,
+      "rating": 194,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "184-Nolan Mederos",
+      "name": "Nolan Mederos",
+      "rank": 184,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICT",
+      "pairings": []
+    },
+    {
+      "id": "185-Brennan Larkins",
+      "name": "Brennan Larkins",
+      "rank": 185,
+      "rating": 114,
+      "points": 0,
+      "state": "FL",
+      "school": "FLLNOO",
+      "pairings": []
+    },
+    {
+      "id": "186-Angel Torres",
+      "name": "Angel Torres",
+      "rank": 186,
+      "rating": 524,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAQO",
+      "pairings": []
+    },
+    {
+      "id": "187-Solomon Park",
+      "name": "Solomon Park",
+      "rank": 187,
+      "rating": 289,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "188-Myla Walavalkar",
+      "name": "Myla Walavalkar",
+      "rank": 188,
+      "rating": 417,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "189-Paloma Sofia Sola",
+      "name": "Paloma Sofia Sola",
+      "rank": 189,
+      "rating": 583,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "190-Parin Vemana",
       "name": "Parin Vemana",
-      "rank": 221,
+      "rank": 190,
       "rating": 115,
       "points": 0,
       "state": "FL",
       "school": "",
+      "pairings": []
+    },
+    {
+      "id": "191-Simone Dukhon",
+      "name": "Simone Dukhon",
+      "rank": 191,
+      "rating": 720,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "192-Rou-Shiuan Wu",
+      "name": "Rou-Shiuan Wu",
+      "rank": 192,
+      "rating": 715,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY40",
+      "pairings": []
+    },
+    {
+      "id": "193-Brayden Kocaoglu",
+      "name": "Brayden Kocaoglu",
+      "rank": 193,
+      "rating": 773,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY41",
+      "pairings": []
+    },
+    {
+      "id": "194-Sebastian Mehtani",
+      "name": "Sebastian Mehtani",
+      "rank": 194,
+      "rating": 567,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "195-Aidan Jagannath",
+      "name": "Aidan Jagannath",
+      "rank": 195,
+      "rating": 564,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCF",
+      "pairings": []
+    },
+    {
+      "id": "196-Wells H Twiss",
+      "name": "Wells H Twiss",
+      "rank": 196,
+      "rating": 577,
+      "points": 0,
+      "state": "FL",
+      "school": "FLVBSE",
+      "pairings": []
+    },
+    {
+      "id": "197-Isabella Fonnett",
+      "name": "Isabella Fonnett",
+      "rank": 197,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "198-Miles Chen",
+      "name": "Miles Chen",
+      "rank": 198,
+      "rating": 696,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY41",
+      "pairings": []
+    },
+    {
+      "id": "199-Emma Golovatch",
+      "name": "Emma Golovatch",
+      "rank": 199,
+      "rating": 599,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMS",
+      "pairings": []
+    },
+    {
+      "id": "200-Aaron Gutierrez Pardo",
+      "name": "Aaron Gutierrez Pardo",
+      "rank": 200,
+      "rating": 713,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAHG",
+      "pairings": []
+    },
+    {
+      "id": "201-Santiago McMillen",
+      "name": "Santiago McMillen",
+      "rank": 201,
+      "rating": 768,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "202-Christian Mann",
+      "name": "Christian Mann",
+      "rank": 202,
+      "rating": 460,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "203-Veronica Page-Khasanova",
+      "name": "Veronica Page-Khasanova",
+      "rank": 203,
+      "rating": 126,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYET",
+      "pairings": []
+    },
+    {
+      "id": "204-Neo Hui",
+      "name": "Neo Hui",
+      "rank": 204,
+      "rating": 653,
+      "points": 0,
+      "state": "FL",
+      "school": "FLBRPC",
+      "pairings": []
+    },
+    {
+      "id": "205-Nicéphore Suter Joëssel",
+      "name": "Nicéphore Suter Joëssel",
+      "rank": 205,
+      "rating": 574,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "206-Adhvika Arunkumar",
+      "name": "Adhvika Arunkumar",
+      "rank": 206,
+      "rating": 344,
+      "points": 0,
+      "state": "FL",
+      "school": "FLSAMO",
+      "pairings": []
+    },
+    {
+      "id": "207-Luke Fonger",
+      "name": "Luke Fonger",
+      "rank": 207,
+      "rating": 562,
+      "points": 0,
+      "state": "FL",
+      "school": "FLSPFA",
+      "pairings": []
+    },
+    {
+      "id": "208-Cayden Khasis",
+      "name": "Cayden Khasis",
+      "rank": 208,
+      "rating": 231,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "209-Andres Savinon",
+      "name": "Andres Savinon",
+      "rank": 209,
+      "rating": 176,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIBN",
+      "pairings": []
+    },
+    {
+      "id": "210-Vihaan Mathur",
+      "name": "Vihaan Mathur",
+      "rank": 210,
+      "rating": 572,
+      "points": 0,
+      "state": "GA",
+      "school": "GAMTSC",
+      "pairings": []
+    },
+    {
+      "id": "211-Teodoro Lagos",
+      "name": "Teodoro Lagos",
+      "rank": 211,
+      "rating": 727,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY41",
+      "pairings": []
+    },
+    {
+      "id": "212-Benjamin Lucas Koumchatzky",
+      "name": "Benjamin Lucas Koumchatzky",
+      "rank": 212,
+      "rating": 636,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCF",
+      "pairings": []
+    },
+    {
+      "id": "213-Abhimanyu Meka",
+      "name": "Abhimanyu Meka",
+      "rank": 213,
+      "rating": 725,
+      "points": 0,
+      "state": "CA",
+      "school": "CAC3GG",
+      "pairings": []
+    },
+    {
+      "id": "214-Lorenzo Gonzales-Rodriguez",
+      "name": "Lorenzo Gonzales-Rodriguez",
+      "rank": 214,
+      "rating": 274,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "215-Luke Del Sol",
+      "name": "Luke Del Sol",
+      "rank": 215,
+      "rating": 128,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIBN",
+      "pairings": []
+    },
+    {
+      "id": "216-Jay Hemphill",
+      "name": "Jay Hemphill",
+      "rank": 216,
+      "rating": 452,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "217-Darian Xerxes Handjani",
+      "name": "Darian Xerxes Handjani",
+      "rank": 217,
+      "rating": 623,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBXET",
+      "pairings": []
+    },
+    {
+      "id": "218-Astrid Bonnier",
+      "name": "Astrid Bonnier",
+      "rank": 218,
+      "rating": 724,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "219-Aarav Kandi",
+      "name": "Aarav Kandi",
+      "rank": 219,
+      "rating": 336,
+      "points": 0,
+      "state": "TX",
+      "school": "TXLBHA",
+      "pairings": []
+    },
+    {
+      "id": "220-May Dorough",
+      "name": "May Dorough",
+      "rank": 220,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORLH",
+      "pairings": []
+    },
+    {
+      "id": "221-Yeshas Reddy Gundla",
+      "name": "Yeshas Reddy Gundla",
+      "rank": 221,
+      "rating": 629,
+      "points": 0,
+      "state": "GA",
+      "school": "GAALMI",
       "pairings": []
     },
     {
@@ -2221,89 +2221,149 @@
       "pairings": []
     },
     {
-      "id": "223-Brennan Larkins",
-      "name": "Brennan Larkins",
+      "id": "223-Hudson Paul Durieux",
+      "name": "Hudson Paul Durieux",
       "rank": 223,
-      "rating": 114,
+      "rating": 653,
       "points": 0,
-      "state": "FL",
-      "school": "FLLNOO",
+      "state": "VA",
+      "school": "",
       "pairings": []
     },
     {
-      "id": "224-Richard Fernandez",
-      "name": "Richard Fernandez",
+      "id": "224-Nora Williams",
+      "name": "Nora Williams",
       "rank": 224,
-      "rating": 107,
+      "rating": 176,
       "points": 0,
       "state": "FL",
-      "school": "FLHAHG",
+      "school": "FLGAOH",
       "pairings": []
     },
     {
-      "id": "225-Steve Villalba",
-      "name": "Steve Villalba",
+      "id": "225-Phoenix Venkatraman",
+      "name": "Phoenix Venkatraman",
       "rank": 225,
-      "rating": 107,
+      "rating": 354,
       "points": 0,
-      "state": "FL",
-      "school": "FLHAHG",
+      "state": "NY",
+      "school": "NYNYCG",
       "pairings": []
     },
     {
-      "id": "226-Agustin Collazo Morales",
-      "name": "Agustin Collazo Morales",
+      "id": "226-Jameson Ellis",
+      "name": "Jameson Ellis",
       "rank": 226,
-      "rating": 0,
+      "rating": 419,
       "points": 0,
       "state": "FL",
-      "school": "FLMICT",
+      "school": "FLBHRK",
       "pairings": []
     },
     {
-      "id": "227-May Dorough",
-      "name": "May Dorough",
+      "id": "227-Benjamin Hoke",
+      "name": "Benjamin Hoke",
       "rank": 227,
       "rating": 0,
       "points": 0,
       "state": "FL",
-      "school": "FLORLH",
+      "school": "",
       "pairings": []
     },
     {
-      "id": "228-Isabella Fonnett",
-      "name": "Isabella Fonnett",
+      "id": "228-Jonah Vann",
+      "name": "Jonah Vann",
       "rank": 228,
-      "rating": 0,
+      "rating": 744,
       "points": 0,
-      "state": "FL",
-      "school": "",
+      "state": "TN",
+      "school": "TNMIC3",
       "pairings": []
     },
     {
-      "id": "229-Benjamin Hoke",
-      "name": "Benjamin Hoke",
+      "id": "229-Vedha Rajagopalan",
+      "name": "Vedha Rajagopalan",
       "rank": 229,
-      "rating": 0,
+      "rating": 556,
       "points": 0,
-      "state": "FL",
+      "state": "TX",
       "school": "",
       "pairings": []
     },
     {
-      "id": "230-Aspen Howard",
-      "name": "Aspen Howard",
+      "id": "230-Henry Adelman",
+      "name": "Henry Adelman",
       "rank": 230,
-      "rating": 0,
+      "rating": 918,
       "points": 0,
-      "state": "CT",
-      "school": "CTGRWH",
+      "state": "NY",
+      "school": "NYN2SL",
       "pairings": []
     },
     {
-      "id": "231-Julian Joiner",
-      "name": "Julian Joiner",
+      "id": "231-Samuel Hagouel",
+      "name": "Samuel Hagouel",
       "rank": 231,
+      "rating": 512,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "232-Tomo Shapovalov",
+      "name": "Tomo Shapovalov",
+      "rank": 232,
+      "rating": 777,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "233-Arthur Denis Depardieu",
+      "name": "Arthur Denis Depardieu",
+      "rank": 233,
+      "rating": 433,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTY",
+      "pairings": []
+    },
+    {
+      "id": "234-Nicolai Dong",
+      "name": "Nicolai Dong",
+      "rank": 234,
+      "rating": 1123,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJEGDE",
+      "pairings": []
+    },
+    {
+      "id": "235-Richard Fernandez",
+      "name": "Richard Fernandez",
+      "rank": 235,
+      "rating": 107,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAHG",
+      "pairings": []
+    },
+    {
+      "id": "236-Theo Marks",
+      "name": "Theo Marks",
+      "rank": 236,
+      "rating": 458,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "237-Julian Joiner",
+      "name": "Julian Joiner",
+      "rank": 237,
       "rating": 0,
       "points": 0,
       "state": "FL",
@@ -2311,1107 +2371,1047 @@
       "pairings": []
     },
     {
-      "id": "232-Nila Karthik",
-      "name": "Nila Karthik",
-      "rank": 232,
-      "rating": 0,
-      "points": 0,
-      "state": "MN",
-      "school": "MNAVCP",
-      "pairings": []
-    },
-    {
-      "id": "233-Kaden Robert King",
-      "name": "Kaden Robert King",
-      "rank": 233,
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "",
-      "pairings": []
-    },
-    {
-      "id": "234-Nolan Mederos",
-      "name": "Nolan Mederos",
-      "rank": 234,
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMICT",
-      "pairings": []
-    },
-    {
-      "id": "235-Luca Nader-Facello",
-      "name": "Luca Nader-Facello",
-      "rank": 235,
-      "rating": 0,
-      "points": 0,
-      "state": "TN",
-      "school": "TNMIPD",
-      "pairings": []
-    },
-    {
-      "id": "236-Stephan Ovalle Lichenko",
-      "name": "Stephan Ovalle Lichenko",
-      "rank": 236,
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMICT",
-      "pairings": []
-    },
-    {
-      "id": "237-Samarth Rao",
-      "name": "Samarth Rao",
-      "rank": 237,
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "FLORLH",
-      "pairings": []
-    },
-    {
-      "id": "238-Liana Valencia Rivera",
-      "name": "Liana Valencia Rivera",
+      "id": "238-Yang Hong",
+      "name": "Yang Hong",
       "rank": 238,
-      "rating": 0,
+      "rating": 253,
       "points": 0,
-      "state": "FL",
-      "school": "",
+      "state": "CA",
+      "school": "CASZBS",
       "pairings": []
     },
     {
-      "id": "239-Venture Sky Sparkman",
-      "name": "Venture Sky Sparkman",
+      "id": "239-Troy Weng",
+      "name": "Troy Weng",
       "rank": 239,
-      "rating": 0,
+      "rating": 931,
       "points": 0,
-      "state": "FL",
-      "school": "",
+      "state": "NY",
+      "school": "NYBKBI",
       "pairings": []
     },
     {
-      "id": "240-Milan SriGanesh",
-      "name": "Milan SriGanesh",
+      "id": "240-Ivo Palikovic Lubin",
+      "name": "Ivo Palikovic Lubin",
       "rank": 240,
-      "rating": 0,
+      "rating": 259,
       "points": 0,
       "state": "FL",
-      "school": "FLOVTU",
+      "school": "FLWPGR",
       "pairings": []
     },
     {
-      "id": "241-Lola Talipova",
-      "name": "Lola Talipova",
+      "id": "241-Venture Sky Sparkman",
+      "name": "Venture Sky Sparkman",
       "rank": 241,
       "rating": 0,
       "points": 0,
       "state": "FL",
-      "school": "FLWIAL",
+      "school": "",
       "pairings": []
     }
   ],
   "sectionName": "2nd Grade Championship",
   "pairings": {
-    "tomo shapovalov": {
-      "round": 1,
+    "ojas daftuar": {
+      "round": 2,
       "board": 647,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Tomo Shapovalov (0.0, 777)",
-      "fullBlackName": "Ojas Daftuar (0.0, 1918)",
+      "fullWhiteName": "Ojas Daftuar (1.0, 1918)",
+      "fullBlackName": "Abhinav Sharma (1.0, 1069)",
       "color": "W",
+      "opponentName": "abhinav sharma"
+    },
+    "abhinav sharma": {
+      "round": 2,
+      "board": 647,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ojas Daftuar (1.0, 1918)",
+      "fullBlackName": "Abhinav Sharma (1.0, 1069)",
+      "color": "B",
       "opponentName": "ojas daftuar"
     },
-    "ojas daftuar": {
-      "round": 1,
-      "board": 647,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Tomo Shapovalov (0.0, 777)",
-      "fullBlackName": "Ojas Daftuar (0.0, 1918)",
-      "color": "B",
-      "opponentName": "tomo shapovalov"
-    },
-    "saahith reddy adreddy": {
-      "round": 1,
+    "jacob hoelscher": {
+      "round": 2,
       "board": 648,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Saahith Reddy Adreddy (0.0, 1836)",
-      "fullBlackName": "Navia Patel (0.0, 776)",
+      "fullWhiteName": "Jacob Hoelscher (1.0, 1074)",
+      "fullBlackName": "Saahith Reddy Adreddy (1.0, 1836)",
       "color": "W",
-      "opponentName": "navia patel"
-    },
-    "navia patel": {
-      "round": 1,
-      "board": 648,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Saahith Reddy Adreddy (0.0, 1836)",
-      "fullBlackName": "Navia Patel (0.0, 776)",
-      "color": "B",
       "opponentName": "saahith reddy adreddy"
     },
-    "brayden kocaoglu": {
-      "round": 1,
-      "board": 649,
+    "saahith reddy adreddy": {
+      "round": 2,
+      "board": 648,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Brayden Kocaoglu (0.0, 773)",
-      "fullBlackName": "Lavin Donadi (0.0, 1753)",
-      "color": "W",
-      "opponentName": "lavin donadi"
+      "fullWhiteName": "Jacob Hoelscher (1.0, 1074)",
+      "fullBlackName": "Saahith Reddy Adreddy (1.0, 1836)",
+      "color": "B",
+      "opponentName": "jacob hoelscher"
     },
     "lavin donadi": {
-      "round": 1,
+      "round": 2,
       "board": 649,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Brayden Kocaoglu (0.0, 773)",
-      "fullBlackName": "Lavin Donadi (0.0, 1753)",
-      "color": "B",
-      "opponentName": "brayden kocaoglu"
-    },
-    "muhammadsaloh ahmadaliev": {
-      "round": 1,
-      "board": 650,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Muhammadsaloh Ahmadaliev (0.0, 1721)",
-      "fullBlackName": "Santiago McMillen (0.0, 768)",
+      "fullWhiteName": "Lavin Donadi (1.0, 1753)",
+      "fullBlackName": "Eli Delbridge (1.0, 1045)",
       "color": "W",
-      "opponentName": "santiago mcmillen"
+      "opponentName": "eli delbridge"
     },
-    "santiago mcmillen": {
-      "round": 1,
+    "eli delbridge": {
+      "round": 2,
+      "board": 649,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Lavin Donadi (1.0, 1753)",
+      "fullBlackName": "Eli Delbridge (1.0, 1045)",
+      "color": "B",
+      "opponentName": "lavin donadi"
+    },
+    "devin swan": {
+      "round": 2,
       "board": 650,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Muhammadsaloh Ahmadaliev (0.0, 1721)",
-      "fullBlackName": "Santiago McMillen (0.0, 768)",
-      "color": "B",
+      "fullWhiteName": "Devin Swan (1.0, 1069)",
+      "fullBlackName": "Muhammadsaloh Ahmadaliev (1.0, 1721)",
+      "color": "W",
       "opponentName": "muhammadsaloh ahmadaliev"
     },
-    "zachary vincent orenstein": {
-      "round": 1,
-      "board": 651,
+    "muhammadsaloh ahmadaliev": {
+      "round": 2,
+      "board": 650,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zachary Vincent Orenstein (0.0, 763)",
-      "fullBlackName": "Bhagavat Nair (0.0, 1675)",
-      "color": "W",
-      "opponentName": "bhagavat nair"
+      "fullWhiteName": "Devin Swan (1.0, 1069)",
+      "fullBlackName": "Muhammadsaloh Ahmadaliev (1.0, 1721)",
+      "color": "B",
+      "opponentName": "devin swan"
     },
     "bhagavat nair": {
-      "round": 1,
+      "round": 2,
       "board": 651,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zachary Vincent Orenstein (0.0, 763)",
-      "fullBlackName": "Bhagavat Nair (0.0, 1675)",
-      "color": "B",
-      "opponentName": "zachary vincent orenstein"
-    },
-    "austin schnitzer": {
-      "round": 1,
-      "board": 652,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Austin Schnitzer (0.0, 1613)",
-      "fullBlackName": "Cyrus Giuliano (0.0, 749)",
+      "fullWhiteName": "Bhagavat Nair (1.0, 1675)",
+      "fullBlackName": "Takashi M Iizumi (1.0, 1033)",
       "color": "W",
-      "opponentName": "cyrus giuliano"
+      "opponentName": "takashi m iizumi"
     },
-    "cyrus giuliano": {
-      "round": 1,
+    "takashi m iizumi": {
+      "round": 2,
+      "board": 651,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bhagavat Nair (1.0, 1675)",
+      "fullBlackName": "Takashi M Iizumi (1.0, 1033)",
+      "color": "B",
+      "opponentName": "bhagavat nair"
+    },
+    "ramona petrus": {
+      "round": 2,
       "board": 652,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Austin Schnitzer (0.0, 1613)",
-      "fullBlackName": "Cyrus Giuliano (0.0, 749)",
-      "color": "B",
+      "fullWhiteName": "Ramona Petrus (1.0, 1057)",
+      "fullBlackName": "Austin Schnitzer (1.0, 1613)",
+      "color": "W",
       "opponentName": "austin schnitzer"
     },
-    "kiaan kadambi": {
-      "round": 1,
+    "austin schnitzer": {
+      "round": 2,
+      "board": 652,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ramona Petrus (1.0, 1057)",
+      "fullBlackName": "Austin Schnitzer (1.0, 1613)",
+      "color": "B",
+      "opponentName": "ramona petrus"
+    },
+    "rahul theepan": {
+      "round": 2,
       "board": 653,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Kiaan Kadambi (0.0, 749)",
-      "fullBlackName": "Zihe Zachary Zhao (0.0, 1575)",
+      "fullWhiteName": "Rahul Theepan (1.0, 1042)",
+      "fullBlackName": "Aidan Wang (1.0, 1537)",
       "color": "W",
-      "opponentName": "zihe zachary zhao"
-    },
-    "zihe zachary zhao": {
-      "round": 1,
-      "board": 653,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kiaan Kadambi (0.0, 749)",
-      "fullBlackName": "Zihe Zachary Zhao (0.0, 1575)",
-      "color": "B",
-      "opponentName": "kiaan kadambi"
-    },
-    "aidan wang": {
-      "round": 1,
-      "board": 654,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aidan Wang (0.0, 1537)",
-      "fullBlackName": "Benjamin Dukhon (0.0, 748)",
-      "color": "W",
-      "opponentName": "benjamin dukhon"
-    },
-    "benjamin dukhon": {
-      "round": 1,
-      "board": 654,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aidan Wang (0.0, 1537)",
-      "fullBlackName": "Benjamin Dukhon (0.0, 748)",
-      "color": "B",
       "opponentName": "aidan wang"
     },
-    "jonah vann": {
-      "round": 1,
-      "board": 655,
+    "aidan wang": {
+      "round": 2,
+      "board": 653,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Jonah Vann (0.0, 744)",
-      "fullBlackName": "Luke Asher Ta (0.0, 1512)",
-      "color": "W",
-      "opponentName": "luke asher ta"
+      "fullWhiteName": "Rahul Theepan (1.0, 1042)",
+      "fullBlackName": "Aidan Wang (1.0, 1537)",
+      "color": "B",
+      "opponentName": "rahul theepan"
     },
     "luke asher ta": {
-      "round": 1,
+      "round": 2,
+      "board": 654,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Luke Asher Ta (1.0, 1512)",
+      "fullBlackName": "Levi Merkel (1.0, 1026)",
+      "color": "W",
+      "opponentName": "levi merkel"
+    },
+    "levi merkel": {
+      "round": 2,
+      "board": 654,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Luke Asher Ta (1.0, 1512)",
+      "fullBlackName": "Levi Merkel (1.0, 1026)",
+      "color": "B",
+      "opponentName": "luke asher ta"
+    },
+    "james courter": {
+      "round": 2,
       "board": 655,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Jonah Vann (0.0, 744)",
-      "fullBlackName": "Luke Asher Ta (0.0, 1512)",
-      "color": "B",
-      "opponentName": "jonah vann"
-    },
-    "agastya c srikanth": {
-      "round": 1,
-      "board": 656,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Agastya C Srikanth (0.0, 1486)",
-      "fullBlackName": "Miyuki Phillips (0.0, 741)",
+      "fullWhiteName": "James Courter (1.0, 1028)",
+      "fullBlackName": "Agastya C Srikanth (1.0, 1486)",
       "color": "W",
-      "opponentName": "miyuki phillips"
-    },
-    "miyuki phillips": {
-      "round": 1,
-      "board": 656,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Agastya C Srikanth (0.0, 1486)",
-      "fullBlackName": "Miyuki Phillips (0.0, 741)",
-      "color": "B",
       "opponentName": "agastya c srikanth"
     },
-    "benjamin cohen": {
-      "round": 1,
-      "board": 657,
+    "agastya c srikanth": {
+      "round": 2,
+      "board": 655,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Benjamin Cohen (0.0, 734)",
-      "fullBlackName": "Liam Pham (0.0, 1475)",
-      "color": "W",
-      "opponentName": "liam pham"
+      "fullWhiteName": "James Courter (1.0, 1028)",
+      "fullBlackName": "Agastya C Srikanth (1.0, 1486)",
+      "color": "B",
+      "opponentName": "james courter"
     },
     "liam pham": {
-      "round": 1,
+      "round": 2,
+      "board": 656,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam Pham (1.0, 1475)",
+      "fullBlackName": "Logan Zhou (1.0, 1019)",
+      "color": "W",
+      "opponentName": "logan zhou"
+    },
+    "logan zhou": {
+      "round": 2,
+      "board": 656,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam Pham (1.0, 1475)",
+      "fullBlackName": "Logan Zhou (1.0, 1019)",
+      "color": "B",
+      "opponentName": "liam pham"
+    },
+    "evelyn li": {
+      "round": 2,
       "board": 657,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Benjamin Cohen (0.0, 734)",
-      "fullBlackName": "Liam Pham (0.0, 1475)",
-      "color": "B",
-      "opponentName": "benjamin cohen"
-    },
-    "cyrus he": {
-      "round": 1,
-      "board": 658,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cyrus He (0.0, 1441)",
-      "fullBlackName": "Teodoro Lagos (0.0, 727)",
+      "fullWhiteName": "Evelyn Li (1.0, 1022)",
+      "fullBlackName": "Cyrus He (1.0, 1441)",
       "color": "W",
-      "opponentName": "teodoro lagos"
-    },
-    "teodoro lagos": {
-      "round": 1,
-      "board": 658,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cyrus He (0.0, 1441)",
-      "fullBlackName": "Teodoro Lagos (0.0, 727)",
-      "color": "B",
       "opponentName": "cyrus he"
     },
-    "avyaan raina": {
-      "round": 1,
-      "board": 659,
+    "cyrus he": {
+      "round": 2,
+      "board": 657,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Avyaan Raina (0.0, 726)",
-      "fullBlackName": "Rishi Ram Au (0.0, 1423)",
-      "color": "W",
-      "opponentName": "rishi ram au"
+      "fullWhiteName": "Evelyn Li (1.0, 1022)",
+      "fullBlackName": "Cyrus He (1.0, 1441)",
+      "color": "B",
+      "opponentName": "evelyn li"
     },
     "rishi ram au": {
-      "round": 1,
+      "round": 2,
+      "board": 658,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rishi Ram Au (1.0, 1423)",
+      "fullBlackName": "Stella Wang (1.0, 1009)",
+      "color": "W",
+      "opponentName": "stella wang"
+    },
+    "stella wang": {
+      "round": 2,
+      "board": 658,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rishi Ram Au (1.0, 1423)",
+      "fullBlackName": "Stella Wang (1.0, 1009)",
+      "color": "B",
+      "opponentName": "rishi ram au"
+    },
+    "liyana dar": {
+      "round": 2,
       "board": 659,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Avyaan Raina (0.0, 726)",
-      "fullBlackName": "Rishi Ram Au (0.0, 1423)",
-      "color": "B",
-      "opponentName": "avyaan raina"
-    },
-    "rishabh chanda": {
-      "round": 1,
-      "board": 660,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rishabh Chanda (0.0, 1422)",
-      "fullBlackName": "Abhimanyu Meka (0.0, 725)",
+      "fullWhiteName": "Liyana Dar (1.0, 1015)",
+      "fullBlackName": "Rishabh Chanda (1.0, 1422)",
       "color": "W",
-      "opponentName": "abhimanyu meka"
-    },
-    "abhimanyu meka": {
-      "round": 1,
-      "board": 660,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rishabh Chanda (0.0, 1422)",
-      "fullBlackName": "Abhimanyu Meka (0.0, 725)",
-      "color": "B",
       "opponentName": "rishabh chanda"
     },
-    "astrid bonnier": {
-      "round": 1,
-      "board": 661,
+    "rishabh chanda": {
+      "round": 2,
+      "board": 659,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Astrid Bonnier (0.0, 724)",
-      "fullBlackName": "Amy Wu (0.0, 1418)",
-      "color": "W",
-      "opponentName": "amy wu"
+      "fullWhiteName": "Liyana Dar (1.0, 1015)",
+      "fullBlackName": "Rishabh Chanda (1.0, 1422)",
+      "color": "B",
+      "opponentName": "liyana dar"
     },
     "amy wu": {
-      "round": 1,
+      "round": 2,
+      "board": 660,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Amy Wu (1.0, 1418)",
+      "fullBlackName": "Lorraine He (1.0, 990)",
+      "color": "W",
+      "opponentName": "lorraine he"
+    },
+    "lorraine he": {
+      "round": 2,
+      "board": 660,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Amy Wu (1.0, 1418)",
+      "fullBlackName": "Lorraine He (1.0, 990)",
+      "color": "B",
+      "opponentName": "amy wu"
+    },
+    "antharya akarsh": {
+      "round": 2,
       "board": 661,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Astrid Bonnier (0.0, 724)",
-      "fullBlackName": "Amy Wu (0.0, 1418)",
-      "color": "B",
-      "opponentName": "astrid bonnier"
-    },
-    "maddox kretschman": {
-      "round": 1,
-      "board": 662,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Maddox Kretschman (0.0, 1416)",
-      "fullBlackName": "Simone Dukhon (0.0, 720)",
+      "fullWhiteName": "Antharya Akarsh (1.0, 1002)",
+      "fullBlackName": "Maddox Kretschman (1.0, 1416)",
       "color": "W",
-      "opponentName": "simone dukhon"
-    },
-    "simone dukhon": {
-      "round": 1,
-      "board": 662,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Maddox Kretschman (0.0, 1416)",
-      "fullBlackName": "Simone Dukhon (0.0, 720)",
-      "color": "B",
       "opponentName": "maddox kretschman"
     },
-    "rou-shiuan wu": {
-      "round": 1,
-      "board": 663,
+    "maddox kretschman": {
+      "round": 2,
+      "board": 661,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rou-Shiuan Wu (0.0, 715)",
-      "fullBlackName": "Aiden Yan (0.0, 1407)",
-      "color": "W",
-      "opponentName": "aiden yan"
+      "fullWhiteName": "Antharya Akarsh (1.0, 1002)",
+      "fullBlackName": "Maddox Kretschman (1.0, 1416)",
+      "color": "B",
+      "opponentName": "antharya akarsh"
     },
     "aiden yan": {
-      "round": 1,
+      "round": 2,
+      "board": 662,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aiden Yan (1.0, 1407)",
+      "fullBlackName": "Harman Gupta (1.0, 976)",
+      "color": "W",
+      "opponentName": "harman gupta"
+    },
+    "harman gupta": {
+      "round": 2,
+      "board": 662,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aiden Yan (1.0, 1407)",
+      "fullBlackName": "Harman Gupta (1.0, 976)",
+      "color": "B",
+      "opponentName": "aiden yan"
+    },
+    "jacob audett": {
+      "round": 2,
       "board": 663,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rou-Shiuan Wu (0.0, 715)",
-      "fullBlackName": "Aiden Yan (0.0, 1407)",
-      "color": "B",
-      "opponentName": "rou-shiuan wu"
-    },
-    "joshua mathews george": {
-      "round": 1,
-      "board": 664,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joshua Mathews George (0.0, 1401)",
-      "fullBlackName": "Aaron Gutierrez Pardo (0.0, 713)",
+      "fullWhiteName": "Jacob Audett (1.0, 983)",
+      "fullBlackName": "Joshua Mathews George (1.0, 1401)",
       "color": "W",
-      "opponentName": "aaron gutierrez pardo"
-    },
-    "aaron gutierrez pardo": {
-      "round": 1,
-      "board": 664,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joshua Mathews George (0.0, 1401)",
-      "fullBlackName": "Aaron Gutierrez Pardo (0.0, 713)",
-      "color": "B",
       "opponentName": "joshua mathews george"
     },
-    "rafael williams boquin": {
-      "round": 1,
-      "board": 665,
+    "joshua mathews george": {
+      "round": 2,
+      "board": 663,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rafael Williams Boquin (0.0, 710)",
-      "fullBlackName": "Aadheeshwar Arun Shanmugam (0.0, 1389)",
-      "color": "W",
-      "opponentName": "aadheeshwar arun shanmugam"
-    },
-    "aadheeshwar arun shanmugam": {
-      "round": 1,
-      "board": 665,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rafael Williams Boquin (0.0, 710)",
-      "fullBlackName": "Aadheeshwar Arun Shanmugam (0.0, 1389)",
+      "fullWhiteName": "Jacob Audett (1.0, 983)",
+      "fullBlackName": "Joshua Mathews George (1.0, 1401)",
       "color": "B",
-      "opponentName": "rafael williams boquin"
+      "opponentName": "jacob audett"
     },
-    "fumikazu abe": {
-      "round": 1,
-      "board": 666,
+    "tren temim-conley": {
+      "round": 2,
+      "board": 664,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Fumikazu Abe (0.0, 1378)",
-      "fullBlackName": "Miles Chen (0.0, 696)",
+      "fullWhiteName": "Tren Temim-Conley (1.0, 972)",
+      "fullBlackName": "Fumikazu Abe (1.0, 1378)",
       "color": "W",
-      "opponentName": "miles chen"
-    },
-    "miles chen": {
-      "round": 1,
-      "board": 666,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Fumikazu Abe (0.0, 1378)",
-      "fullBlackName": "Miles Chen (0.0, 696)",
-      "color": "B",
       "opponentName": "fumikazu abe"
     },
-    "lev lyndon were": {
-      "round": 1,
-      "board": 667,
+    "fumikazu abe": {
+      "round": 2,
+      "board": 664,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Lev Lyndon Were (0.0, 688)",
-      "fullBlackName": "Yuvan Choudhury (0.0, 1369)",
-      "color": "W",
-      "opponentName": "yuvan choudhury"
+      "fullWhiteName": "Tren Temim-Conley (1.0, 972)",
+      "fullBlackName": "Fumikazu Abe (1.0, 1378)",
+      "color": "B",
+      "opponentName": "tren temim-conley"
     },
     "yuvan choudhury": {
-      "round": 1,
+      "round": 2,
+      "board": 665,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yuvan Choudhury (1.0, 1369)",
+      "fullBlackName": "Jishan Samuel Lin (1.0, 970)",
+      "color": "W",
+      "opponentName": "jishan samuel lin"
+    },
+    "jishan samuel lin": {
+      "round": 2,
+      "board": 665,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yuvan Choudhury (1.0, 1369)",
+      "fullBlackName": "Jishan Samuel Lin (1.0, 970)",
+      "color": "B",
+      "opponentName": "yuvan choudhury"
+    },
+    "mac frantzis": {
+      "round": 2,
+      "board": 666,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mac Frantzis (1.0, 959)",
+      "fullBlackName": "Rishaan Negi (1.0, 1368)",
+      "color": "W",
+      "opponentName": "rishaan negi"
+    },
+    "rishaan negi": {
+      "round": 2,
+      "board": 666,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mac Frantzis (1.0, 959)",
+      "fullBlackName": "Rishaan Negi (1.0, 1368)",
+      "color": "B",
+      "opponentName": "mac frantzis"
+    },
+    "kenneth mukun ding": {
+      "round": 2,
       "board": 667,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Lev Lyndon Were (0.0, 688)",
-      "fullBlackName": "Yuvan Choudhury (0.0, 1369)",
-      "color": "B",
-      "opponentName": "lev lyndon were"
-    },
-    "rishaan negi": {
-      "round": 1,
-      "board": 668,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rishaan Negi (0.0, 1368)",
-      "fullBlackName": "Oliver Betteridge (0.0, 684)",
+      "fullWhiteName": "Kenneth Mukun Ding (1.0, 1364)",
+      "fullBlackName": "Mason Wang (1.0, 949)",
       "color": "W",
-      "opponentName": "oliver betteridge"
+      "opponentName": "mason wang"
     },
-    "oliver betteridge": {
-      "round": 1,
-      "board": 668,
+    "mason wang": {
+      "round": 2,
+      "board": 667,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rishaan Negi (0.0, 1368)",
-      "fullBlackName": "Oliver Betteridge (0.0, 684)",
+      "fullWhiteName": "Kenneth Mukun Ding (1.0, 1364)",
+      "fullBlackName": "Mason Wang (1.0, 949)",
       "color": "B",
-      "opponentName": "rishaan negi"
-    },
-    "theodore zhao": {
-      "round": 1,
-      "board": 669,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Theodore Zhao (0.0, 670)",
-      "fullBlackName": "Kenneth Mukun Ding (0.0, 1364)",
-      "color": "W",
       "opponentName": "kenneth mukun ding"
     },
-    "kenneth mukun ding": {
-      "round": 1,
+    "arjun arun": {
+      "round": 2,
+      "board": 668,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Arjun Arun (1.0, 939)",
+      "fullBlackName": "Aurora Golovicher (1.0, 1363)",
+      "color": "W",
+      "opponentName": "aurora golovicher"
+    },
+    "aurora golovicher": {
+      "round": 2,
+      "board": 668,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Arjun Arun (1.0, 939)",
+      "fullBlackName": "Aurora Golovicher (1.0, 1363)",
+      "color": "B",
+      "opponentName": "arjun arun"
+    },
+    "benjamin robert frye": {
+      "round": 2,
       "board": 669,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Theodore Zhao (0.0, 670)",
-      "fullBlackName": "Kenneth Mukun Ding (0.0, 1364)",
-      "color": "B",
-      "opponentName": "theodore zhao"
-    },
-    "aurora golovicher": {
-      "round": 1,
-      "board": 670,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aurora Golovicher (0.0, 1363)",
-      "fullBlackName": "Teddy Gu (0.0, 666)",
+      "fullWhiteName": "Benjamin Robert Frye (1.0, 1345)",
+      "fullBlackName": "Aahan Patel (1.0, 922)",
       "color": "W",
-      "opponentName": "teddy gu"
+      "opponentName": "aahan patel"
     },
-    "teddy gu": {
-      "round": 1,
-      "board": 670,
+    "aahan patel": {
+      "round": 2,
+      "board": 669,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Aurora Golovicher (0.0, 1363)",
-      "fullBlackName": "Teddy Gu (0.0, 666)",
+      "fullWhiteName": "Benjamin Robert Frye (1.0, 1345)",
+      "fullBlackName": "Aahan Patel (1.0, 922)",
       "color": "B",
-      "opponentName": "aurora golovicher"
-    },
-    "reuben iype mathew": {
-      "round": 1,
-      "board": 671,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Reuben Iype Mathew (0.0, 661)",
-      "fullBlackName": "Benjamin Robert Frye (0.0, 1345)",
-      "color": "W",
       "opponentName": "benjamin robert frye"
     },
-    "benjamin robert frye": {
-      "round": 1,
+    "jason ham": {
+      "round": 2,
+      "board": 670,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jason Ham (1.0, 922)",
+      "fullBlackName": "Aiden Zheng (1.0, 1315)",
+      "color": "W",
+      "opponentName": "aiden zheng"
+    },
+    "aiden zheng": {
+      "round": 2,
+      "board": 670,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jason Ham (1.0, 922)",
+      "fullBlackName": "Aiden Zheng (1.0, 1315)",
+      "color": "B",
+      "opponentName": "jason ham"
+    },
+    "andrew sirya": {
+      "round": 2,
       "board": 671,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Reuben Iype Mathew (0.0, 661)",
-      "fullBlackName": "Benjamin Robert Frye (0.0, 1345)",
-      "color": "B",
-      "opponentName": "reuben iype mathew"
-    },
-    "aiden zheng": {
-      "round": 1,
-      "board": 672,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aiden Zheng (0.0, 1315)",
-      "fullBlackName": "Hudson Paul Durieux (0.0, 653)",
+      "fullWhiteName": "Andrew Sirya (1.0, 1306)",
+      "fullBlackName": "Sean Zhang (1.0, 910)",
       "color": "W",
-      "opponentName": "hudson paul durieux"
+      "opponentName": "sean zhang"
     },
-    "hudson paul durieux": {
-      "round": 1,
-      "board": 672,
+    "sean zhang": {
+      "round": 2,
+      "board": 671,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Aiden Zheng (0.0, 1315)",
-      "fullBlackName": "Hudson Paul Durieux (0.0, 653)",
+      "fullWhiteName": "Andrew Sirya (1.0, 1306)",
+      "fullBlackName": "Sean Zhang (1.0, 910)",
       "color": "B",
-      "opponentName": "aiden zheng"
-    },
-    "neo hui": {
-      "round": 1,
-      "board": 673,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Neo Hui (0.0, 653)",
-      "fullBlackName": "Andrew Sirya (0.0, 1306)",
-      "color": "W",
       "opponentName": "andrew sirya"
     },
-    "andrew sirya": {
-      "round": 1,
+    "akhil moravapalle": {
+      "round": 2,
+      "board": 672,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Akhil Moravapalle (1.0, 910)",
+      "fullBlackName": "Levi Grossberg (1.0, 1295)",
+      "color": "W",
+      "opponentName": "levi grossberg"
+    },
+    "levi grossberg": {
+      "round": 2,
+      "board": 672,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Akhil Moravapalle (1.0, 910)",
+      "fullBlackName": "Levi Grossberg (1.0, 1295)",
+      "color": "B",
+      "opponentName": "akhil moravapalle"
+    },
+    "ren hirayama": {
+      "round": 2,
       "board": 673,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Neo Hui (0.0, 653)",
-      "fullBlackName": "Andrew Sirya (0.0, 1306)",
-      "color": "B",
-      "opponentName": "neo hui"
-    },
-    "levi grossberg": {
-      "round": 1,
-      "board": 674,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Levi Grossberg (0.0, 1295)",
-      "fullBlackName": "Ryan Xu (0.0, 644)",
+      "fullWhiteName": "Ren Hirayama (1.0, 1287)",
+      "fullBlackName": "Myron Bizhko (1.0, 907)",
       "color": "W",
-      "opponentName": "ryan xu"
+      "opponentName": "myron bizhko"
     },
-    "ryan xu": {
-      "round": 1,
-      "board": 674,
+    "myron bizhko": {
+      "round": 2,
+      "board": 673,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Levi Grossberg (0.0, 1295)",
-      "fullBlackName": "Ryan Xu (0.0, 644)",
+      "fullWhiteName": "Ren Hirayama (1.0, 1287)",
+      "fullBlackName": "Myron Bizhko (1.0, 907)",
       "color": "B",
-      "opponentName": "levi grossberg"
-    },
-    "henrik dashyan": {
-      "round": 1,
-      "board": 675,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Henrik Dashyan (0.0, 639)",
-      "fullBlackName": "Ren Hirayama (0.0, 1287)",
-      "color": "W",
       "opponentName": "ren hirayama"
     },
-    "ren hirayama": {
-      "round": 1,
+    "micah mao": {
+      "round": 2,
+      "board": 674,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Micah Mao (1.0, 903)",
+      "fullBlackName": "Leon Wu (1.0, 1284)",
+      "color": "W",
+      "opponentName": "leon wu"
+    },
+    "leon wu": {
+      "round": 2,
+      "board": 674,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Micah Mao (1.0, 903)",
+      "fullBlackName": "Leon Wu (1.0, 1284)",
+      "color": "B",
+      "opponentName": "micah mao"
+    },
+    "isaac xiong": {
+      "round": 2,
       "board": 675,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Henrik Dashyan (0.0, 639)",
-      "fullBlackName": "Ren Hirayama (0.0, 1287)",
-      "color": "B",
-      "opponentName": "henrik dashyan"
-    },
-    "leon wu": {
-      "round": 1,
-      "board": 676,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Leon Wu (0.0, 1284)",
-      "fullBlackName": "Benjamin Lucas Koumchatzky (0.0, 636)",
+      "fullWhiteName": "Isaac Xiong (1.0, 1269)",
+      "fullBlackName": "Zachary Hernandez (1.0, 903)",
       "color": "W",
-      "opponentName": "benjamin lucas koumchatzky"
+      "opponentName": "zachary hernandez"
     },
-    "benjamin lucas koumchatzky": {
-      "round": 1,
-      "board": 676,
+    "zachary hernandez": {
+      "round": 2,
+      "board": 675,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Leon Wu (0.0, 1284)",
-      "fullBlackName": "Benjamin Lucas Koumchatzky (0.0, 636)",
+      "fullWhiteName": "Isaac Xiong (1.0, 1269)",
+      "fullBlackName": "Zachary Hernandez (1.0, 903)",
       "color": "B",
-      "opponentName": "leon wu"
-    },
-    "shengyuan zhao": {
-      "round": 1,
-      "board": 677,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Shengyuan Zhao (0.0, 632)",
-      "fullBlackName": "Isaac Xiong (0.0, 1269)",
-      "color": "W",
       "opponentName": "isaac xiong"
     },
-    "isaac xiong": {
-      "round": 1,
+    "micah samuel salinas": {
+      "round": 2,
+      "board": 676,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Micah Samuel Salinas (1.0, 895)",
+      "fullBlackName": "Miles Schill (1.0, 1266)",
+      "color": "W",
+      "opponentName": "miles schill"
+    },
+    "miles schill": {
+      "round": 2,
+      "board": 676,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Micah Samuel Salinas (1.0, 895)",
+      "fullBlackName": "Miles Schill (1.0, 1266)",
+      "color": "B",
+      "opponentName": "micah samuel salinas"
+    },
+    "zishun zhong": {
+      "round": 2,
       "board": 677,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Shengyuan Zhao (0.0, 632)",
-      "fullBlackName": "Isaac Xiong (0.0, 1269)",
-      "color": "B",
-      "opponentName": "shengyuan zhao"
-    },
-    "miles schill": {
-      "round": 1,
-      "board": 678,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Miles Schill (0.0, 1266)",
-      "fullBlackName": "Camilo Cardona (0.0, 631)",
+      "fullWhiteName": "Zishun Zhong (1.0, 1259)",
+      "fullBlackName": "Ethan Qiao (1.0, 894)",
       "color": "W",
-      "opponentName": "camilo cardona"
+      "opponentName": "ethan qiao"
     },
-    "camilo cardona": {
-      "round": 1,
-      "board": 678,
+    "ethan qiao": {
+      "round": 2,
+      "board": 677,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Miles Schill (0.0, 1266)",
-      "fullBlackName": "Camilo Cardona (0.0, 631)",
+      "fullWhiteName": "Zishun Zhong (1.0, 1259)",
+      "fullBlackName": "Ethan Qiao (1.0, 894)",
       "color": "B",
-      "opponentName": "miles schill"
-    },
-    "yeshas reddy gundla": {
-      "round": 1,
-      "board": 679,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Yeshas Reddy Gundla (0.0, 629)",
-      "fullBlackName": "Zishun Zhong (0.0, 1259)",
-      "color": "W",
       "opponentName": "zishun zhong"
     },
-    "zishun zhong": {
-      "round": 1,
+    "riyaa nandagopal": {
+      "round": 2,
+      "board": 678,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Riyaa Nandagopal (1.0, 883)",
+      "fullBlackName": "Quinn Yu (1.0, 1258)",
+      "color": "W",
+      "opponentName": "quinn yu"
+    },
+    "quinn yu": {
+      "round": 2,
+      "board": 678,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Riyaa Nandagopal (1.0, 883)",
+      "fullBlackName": "Quinn Yu (1.0, 1258)",
+      "color": "B",
+      "opponentName": "riyaa nandagopal"
+    },
+    "theodore wang": {
+      "round": 2,
       "board": 679,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Yeshas Reddy Gundla (0.0, 629)",
-      "fullBlackName": "Zishun Zhong (0.0, 1259)",
-      "color": "B",
-      "opponentName": "yeshas reddy gundla"
-    },
-    "quinn yu": {
-      "round": 1,
-      "board": 680,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Quinn Yu (0.0, 1258)",
-      "fullBlackName": "Darian Xerxes Handjani (0.0, 623)",
+      "fullWhiteName": "Theodore Wang (1.0, 1245)",
+      "fullBlackName": "Massimo Vietri (1.0, 882)",
       "color": "W",
-      "opponentName": "darian xerxes handjani"
+      "opponentName": "massimo vietri"
     },
-    "darian xerxes handjani": {
-      "round": 1,
-      "board": 680,
+    "massimo vietri": {
+      "round": 2,
+      "board": 679,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Quinn Yu (0.0, 1258)",
-      "fullBlackName": "Darian Xerxes Handjani (0.0, 623)",
+      "fullWhiteName": "Theodore Wang (1.0, 1245)",
+      "fullBlackName": "Massimo Vietri (1.0, 882)",
       "color": "B",
-      "opponentName": "quinn yu"
-    },
-    "levon gazarian": {
-      "round": 1,
-      "board": 681,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Levon Gazarian (0.0, 615)",
-      "fullBlackName": "Theodore Wang (0.0, 1245)",
-      "color": "W",
       "opponentName": "theodore wang"
     },
-    "theodore wang": {
-      "round": 1,
+    "albert song": {
+      "round": 2,
+      "board": 680,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Albert Song (1.0, 873)",
+      "fullBlackName": "Oliver Zhang (1.0, 1233)",
+      "color": "W",
+      "opponentName": "oliver zhang"
+    },
+    "oliver zhang": {
+      "round": 2,
+      "board": 680,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Albert Song (1.0, 873)",
+      "fullBlackName": "Oliver Zhang (1.0, 1233)",
+      "color": "B",
+      "opponentName": "albert song"
+    },
+    "karthikeya pasupuleti": {
+      "round": 2,
       "board": 681,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Levon Gazarian (0.0, 615)",
-      "fullBlackName": "Theodore Wang (0.0, 1245)",
-      "color": "B",
-      "opponentName": "levon gazarian"
-    },
-    "oliver zhang": {
-      "round": 1,
-      "board": 682,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Oliver Zhang (0.0, 1233)",
-      "fullBlackName": "Emma Golovatch (0.0, 599)",
+      "fullWhiteName": "Karthikeya Pasupuleti (1.0, 1228)",
+      "fullBlackName": "Parker Chen (1.0, 867)",
       "color": "W",
-      "opponentName": "emma golovatch"
+      "opponentName": "parker chen"
     },
-    "emma golovatch": {
-      "round": 1,
-      "board": 682,
+    "parker chen": {
+      "round": 2,
+      "board": 681,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Oliver Zhang (0.0, 1233)",
-      "fullBlackName": "Emma Golovatch (0.0, 599)",
+      "fullWhiteName": "Karthikeya Pasupuleti (1.0, 1228)",
+      "fullBlackName": "Parker Chen (1.0, 867)",
       "color": "B",
-      "opponentName": "oliver zhang"
-    },
-    "shaurya chauhan": {
-      "round": 1,
-      "board": 683,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Shaurya Chauhan (0.0, 596)",
-      "fullBlackName": "Karthikeya Pasupuleti (0.0, 1228)",
-      "color": "W",
       "opponentName": "karthikeya pasupuleti"
     },
-    "karthikeya pasupuleti": {
-      "round": 1,
+    "theodore chan": {
+      "round": 2,
+      "board": 682,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Theodore Chan (1.0, 1226)",
+      "fullBlackName": "Mihir S Vasant (1.0, 851)",
+      "color": "W",
+      "opponentName": "mihir s vasant"
+    },
+    "mihir s vasant": {
+      "round": 2,
+      "board": 682,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Theodore Chan (1.0, 1226)",
+      "fullBlackName": "Mihir S Vasant (1.0, 851)",
+      "color": "B",
+      "opponentName": "theodore chan"
+    },
+    "kanysh sharda": {
+      "round": 2,
       "board": 683,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Shaurya Chauhan (0.0, 596)",
-      "fullBlackName": "Karthikeya Pasupuleti (0.0, 1228)",
-      "color": "B",
-      "opponentName": "shaurya chauhan"
-    },
-    "joseph aghdashi": {
-      "round": 1,
-      "board": 684,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joseph Aghdashi (0.0, 1226)",
-      "fullBlackName": "Paloma Sofia Sola (0.0, 583)",
+      "fullWhiteName": "Kanysh Sharda (1.0, 854)",
+      "fullBlackName": "Joseph Aghdashi (1.0, 1226)",
       "color": "W",
-      "opponentName": "paloma sofia sola"
-    },
-    "paloma sofia sola": {
-      "round": 1,
-      "board": 684,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joseph Aghdashi (0.0, 1226)",
-      "fullBlackName": "Paloma Sofia Sola (0.0, 583)",
-      "color": "B",
       "opponentName": "joseph aghdashi"
     },
-    "kabir gosalia": {
-      "round": 1,
-      "board": 685,
+    "joseph aghdashi": {
+      "round": 2,
+      "board": 683,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Kabir Gosalia (0.0, 581)",
-      "fullBlackName": "Theodore Chan (0.0, 1226)",
-      "color": "W",
-      "opponentName": "theodore chan"
-    },
-    "theodore chan": {
-      "round": 1,
-      "board": 685,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kabir Gosalia (0.0, 581)",
-      "fullBlackName": "Theodore Chan (0.0, 1226)",
+      "fullWhiteName": "Kanysh Sharda (1.0, 854)",
+      "fullBlackName": "Joseph Aghdashi (1.0, 1226)",
       "color": "B",
-      "opponentName": "kabir gosalia"
+      "opponentName": "kanysh sharda"
     },
-    "venpa ram kumar": {
-      "round": 1,
-      "board": 686,
+    "gabriel joshua benami": {
+      "round": 2,
+      "board": 684,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Venpa Ram Kumar (0.0, 1224)",
-      "fullBlackName": "Wells H Twiss (0.0, 577)",
+      "fullWhiteName": "Gabriel Joshua Benami (1.0, 849)",
+      "fullBlackName": "Venpa Ram Kumar (1.0, 1224)",
       "color": "W",
-      "opponentName": "wells h twiss"
-    },
-    "wells h twiss": {
-      "round": 1,
-      "board": 686,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Venpa Ram Kumar (0.0, 1224)",
-      "fullBlackName": "Wells H Twiss (0.0, 577)",
-      "color": "B",
       "opponentName": "venpa ram kumar"
     },
-    "nicéphore suter joëssel": {
-      "round": 1,
-      "board": 687,
+    "venpa ram kumar": {
+      "round": 2,
+      "board": 684,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Nicéphore Suter Joëssel (0.0, 574)",
-      "fullBlackName": "Eli Yuezhi Gu (0.0, 1222)",
-      "color": "W",
-      "opponentName": "eli yuezhi gu"
+      "fullWhiteName": "Gabriel Joshua Benami (1.0, 849)",
+      "fullBlackName": "Venpa Ram Kumar (1.0, 1224)",
+      "color": "B",
+      "opponentName": "gabriel joshua benami"
     },
     "eli yuezhi gu": {
-      "round": 1,
+      "round": 2,
+      "board": 685,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eli Yuezhi Gu (1.0, 1222)",
+      "fullBlackName": "Reika Konuma (1.0, 847)",
+      "color": "W",
+      "opponentName": "reika konuma"
+    },
+    "reika konuma": {
+      "round": 2,
+      "board": 685,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eli Yuezhi Gu (1.0, 1222)",
+      "fullBlackName": "Reika Konuma (1.0, 847)",
+      "color": "B",
+      "opponentName": "eli yuezhi gu"
+    },
+    "lincoln laconi": {
+      "round": 2,
+      "board": 686,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Lincoln Laconi (1.0, 843)",
+      "fullBlackName": "Luca Falk (1.0, 1221)",
+      "color": "W",
+      "opponentName": "luca falk"
+    },
+    "luca falk": {
+      "round": 2,
+      "board": 686,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Lincoln Laconi (1.0, 843)",
+      "fullBlackName": "Luca Falk (1.0, 1221)",
+      "color": "B",
+      "opponentName": "lincoln laconi"
+    },
+    "risheek reddy palle": {
+      "round": 2,
       "board": 687,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Nicéphore Suter Joëssel (0.0, 574)",
-      "fullBlackName": "Eli Yuezhi Gu (0.0, 1222)",
-      "color": "B",
-      "opponentName": "nicéphore suter joëssel"
-    },
-    "luca falk": {
-      "round": 1,
-      "board": 688,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Luca Falk (0.0, 1221)",
-      "fullBlackName": "Vihaan Mathur (0.0, 572)",
+      "fullWhiteName": "Risheek Reddy Palle (1.0, 1213)",
+      "fullBlackName": "Viraj Badole (1.0, 842)",
       "color": "W",
-      "opponentName": "vihaan mathur"
+      "opponentName": "viraj badole"
     },
-    "vihaan mathur": {
-      "round": 1,
-      "board": 688,
+    "viraj badole": {
+      "round": 2,
+      "board": 687,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Luca Falk (0.0, 1221)",
-      "fullBlackName": "Vihaan Mathur (0.0, 572)",
+      "fullWhiteName": "Risheek Reddy Palle (1.0, 1213)",
+      "fullBlackName": "Viraj Badole (1.0, 842)",
       "color": "B",
-      "opponentName": "luca falk"
-    },
-    "sebastian mehtani": {
-      "round": 1,
-      "board": 689,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Sebastian Mehtani (0.0, 567)",
-      "fullBlackName": "Risheek Reddy Palle (0.0, 1213)",
-      "color": "W",
       "opponentName": "risheek reddy palle"
     },
-    "risheek reddy palle": {
-      "round": 1,
+    "leo mindel rubinstein": {
+      "round": 2,
+      "board": 688,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Leo Mindel Rubinstein (1.0, 842)",
+      "fullBlackName": "Arie Roma (1.0, 1212)",
+      "color": "W",
+      "opponentName": "arie roma"
+    },
+    "arie roma": {
+      "round": 2,
+      "board": 688,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Leo Mindel Rubinstein (1.0, 842)",
+      "fullBlackName": "Arie Roma (1.0, 1212)",
+      "color": "B",
+      "opponentName": "leo mindel rubinstein"
+    },
+    "melody zeng": {
+      "round": 2,
       "board": 689,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sebastian Mehtani (0.0, 567)",
-      "fullBlackName": "Risheek Reddy Palle (0.0, 1213)",
-      "color": "B",
-      "opponentName": "sebastian mehtani"
-    },
-    "arie roma": {
-      "round": 1,
-      "board": 690,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Arie Roma (0.0, 1212)",
-      "fullBlackName": "Aidan Jagannath (0.0, 564)",
+      "fullWhiteName": "Melody Zeng (1.0, 1207)",
+      "fullBlackName": "Mackenzie Jahan (1.0, 837)",
       "color": "W",
-      "opponentName": "aidan jagannath"
+      "opponentName": "mackenzie jahan"
     },
-    "aidan jagannath": {
-      "round": 1,
-      "board": 690,
+    "mackenzie jahan": {
+      "round": 2,
+      "board": 689,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Arie Roma (0.0, 1212)",
-      "fullBlackName": "Aidan Jagannath (0.0, 564)",
+      "fullWhiteName": "Melody Zeng (1.0, 1207)",
+      "fullBlackName": "Mackenzie Jahan (1.0, 837)",
       "color": "B",
-      "opponentName": "arie roma"
-    },
-    "luke fonger": {
-      "round": 1,
-      "board": 691,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Luke Fonger (0.0, 562)",
-      "fullBlackName": "Melody Zeng (0.0, 1207)",
-      "color": "W",
       "opponentName": "melody zeng"
     },
-    "melody zeng": {
-      "round": 1,
+    "apollo loh": {
+      "round": 2,
+      "board": 690,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Apollo Loh (1.0, 825)",
+      "fullBlackName": "Sean Stuart (1.0, 1199)",
+      "color": "W",
+      "opponentName": "sean stuart"
+    },
+    "sean stuart": {
+      "round": 2,
+      "board": 690,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Apollo Loh (1.0, 825)",
+      "fullBlackName": "Sean Stuart (1.0, 1199)",
+      "color": "B",
+      "opponentName": "apollo loh"
+    },
+    "leo li": {
+      "round": 2,
       "board": 691,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Luke Fonger (0.0, 562)",
-      "fullBlackName": "Melody Zeng (0.0, 1207)",
-      "color": "B",
-      "opponentName": "luke fonger"
-    },
-    "sean stuart": {
-      "round": 1,
-      "board": 692,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Sean Stuart (0.0, 1199)",
-      "fullBlackName": "Riyansh Koilada (0.0, 561)",
+      "fullWhiteName": "Leo Li (1.0, 1195)",
+      "fullBlackName": "Nathaniel Isaac Benami (1.0, 821)",
       "color": "W",
-      "opponentName": "riyansh koilada"
+      "opponentName": "nathaniel isaac benami"
     },
-    "riyansh koilada": {
-      "round": 1,
-      "board": 692,
+    "nathaniel isaac benami": {
+      "round": 2,
+      "board": 691,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sean Stuart (0.0, 1199)",
-      "fullBlackName": "Riyansh Koilada (0.0, 561)",
+      "fullWhiteName": "Leo Li (1.0, 1195)",
+      "fullBlackName": "Nathaniel Isaac Benami (1.0, 821)",
       "color": "B",
-      "opponentName": "sean stuart"
-    },
-    "vedha rajagopalan": {
-      "round": 1,
-      "board": 693,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Vedha Rajagopalan (0.0, 556)",
-      "fullBlackName": "Leo Li (0.0, 1195)",
-      "color": "W",
       "opponentName": "leo li"
     },
-    "leo li": {
-      "round": 1,
+    "thiya vijayankani": {
+      "round": 2,
+      "board": 692,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Thiya Vijayankani (1.0, 819)",
+      "fullBlackName": "Joshua Krishtul (1.0, 1181)",
+      "color": "W",
+      "opponentName": "joshua krishtul"
+    },
+    "joshua krishtul": {
+      "round": 2,
+      "board": 692,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Thiya Vijayankani (1.0, 819)",
+      "fullBlackName": "Joshua Krishtul (1.0, 1181)",
+      "color": "B",
+      "opponentName": "thiya vijayankani"
+    },
+    "chian-mu zheng": {
+      "round": 2,
       "board": 693,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vedha Rajagopalan (0.0, 556)",
-      "fullBlackName": "Leo Li (0.0, 1195)",
-      "color": "B",
-      "opponentName": "vedha rajagopalan"
-    },
-    "joshua krishtul": {
-      "round": 1,
-      "board": 694,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joshua Krishtul (0.0, 1181)",
-      "fullBlackName": "Aria Kurian (0.0, 526)",
+      "fullWhiteName": "Chian-Mu Zheng (1.0, 1180)",
+      "fullBlackName": "Everlynn Zou (1.0, 816)",
       "color": "W",
-      "opponentName": "aria kurian"
+      "opponentName": "everlynn zou"
     },
-    "aria kurian": {
-      "round": 1,
-      "board": 694,
+    "everlynn zou": {
+      "round": 2,
+      "board": 693,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Joshua Krishtul (0.0, 1181)",
-      "fullBlackName": "Aria Kurian (0.0, 526)",
+      "fullWhiteName": "Chian-Mu Zheng (1.0, 1180)",
+      "fullBlackName": "Everlynn Zou (1.0, 816)",
       "color": "B",
-      "opponentName": "joshua krishtul"
-    },
-    "angel torres": {
-      "round": 1,
-      "board": 695,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Angel Torres (0.0, 524)",
-      "fullBlackName": "Chian-Mu Zheng (0.0, 1180)",
-      "color": "W",
       "opponentName": "chian-mu zheng"
     },
-    "chian-mu zheng": {
-      "round": 1,
+    "ilan ram kumar": {
+      "round": 2,
+      "board": 694,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ilan Ram Kumar (1.0, 815)",
+      "fullBlackName": "William Qian (1.0, 1161)",
+      "color": "W",
+      "opponentName": "william qian"
+    },
+    "william qian": {
+      "round": 2,
+      "board": 694,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ilan Ram Kumar (1.0, 815)",
+      "fullBlackName": "William Qian (1.0, 1161)",
+      "color": "B",
+      "opponentName": "ilan ram kumar"
+    },
+    "eddy y. wang": {
+      "round": 2,
       "board": 695,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Angel Torres (0.0, 524)",
-      "fullBlackName": "Chian-Mu Zheng (0.0, 1180)",
-      "color": "B",
-      "opponentName": "angel torres"
-    },
-    "william qian": {
-      "round": 1,
-      "board": 696,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "William Qian (0.0, 1161)",
-      "fullBlackName": "Sidh Kurudi (0.0, 516)",
+      "fullWhiteName": "Eddy Y. Wang (1.0, 1159)",
+      "fullBlackName": "Kai Kessler (1.0, 813)",
       "color": "W",
-      "opponentName": "sidh kurudi"
+      "opponentName": "kai kessler"
     },
-    "sidh kurudi": {
-      "round": 1,
+    "kai kessler": {
+      "round": 2,
+      "board": 695,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eddy Y. Wang (1.0, 1159)",
+      "fullBlackName": "Kai Kessler (1.0, 813)",
+      "color": "B",
+      "opponentName": "eddy y. wang"
+    },
+    "jamie brooke wang": {
+      "round": 2,
       "board": 696,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "William Qian (0.0, 1161)",
-      "fullBlackName": "Sidh Kurudi (0.0, 516)",
+      "fullWhiteName": "Jamie Brooke Wang (1.0, 801)",
+      "fullBlackName": "Kiara Lakhani (1.0, 1158)",
+      "color": "W",
+      "opponentName": "kiara lakhani"
+    },
+    "kiara lakhani": {
+      "round": 2,
+      "board": 696,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jamie Brooke Wang (1.0, 801)",
+      "fullBlackName": "Kiara Lakhani (1.0, 1158)",
       "color": "B",
-      "opponentName": "william qian"
+      "opponentName": "jamie brooke wang"
     }
   }
 }
