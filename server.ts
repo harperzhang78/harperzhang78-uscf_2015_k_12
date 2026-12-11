@@ -1,5 +1,5 @@
 import express from 'express';
-import axios from 'axios';
+import { chromium } from 'playwright';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BASE_URL, parseSections, parseStandings, parsePairings } from './server/usChess.ts';
@@ -8,26 +8,49 @@ const root = path.dirname(fileURLToPath(import.meta.url));
 const cache = new Map<string, { expires: number; html: string }>();
 const pending = new Map<string, Promise<string>>();
 
-async function fetchHtml(url: string): Promise<string> {
+export async function fetchHtml(url: string): Promise<string> {
   const cached = cache.get(url);
   if (cached && cached.expires > Date.now()) return cached.html;
   if (pending.has(url)) return pending.get(url)!;
   const request = (async () => {
-    const { data } = await axios.get<string>(url, {
-      timeout: 15000,
-      maxRedirects: 0,
-      maxContentLength: 5 * 1024 * 1024,
-      responseType: 'text',
-      headers: { 'User-Agent': 'K12-Championship/1.0', Accept: 'text/html' },
-    });
-    if (typeof data !== 'string' || !/<(?:html|table|pre)\b/i.test(data)) {
-      throw new Error('US Chess returned an unexpected response.');
+    const browser = await chromium.launch({ headless: true, timeout: 15000 });
+    try {
+      const context = await browser.newContext({
+        userAgent: `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${browser.version()} Safari/537.36`,
+        viewport: { width: 1366, height: 768 },
+        locale: 'en-US',
+      });
+      const page = await context.newPage();
+      let status: number | undefined;
+      // A challenge may navigate again; check the final document's status.
+      page.on('response', response => {
+        if (response.request().isNavigationRequest() && response.frame() === page.mainFrame()) {
+          status = response.status();
+        }
+      });
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+      const deadline = Date.now() + 30000;
+      let html: string;
+      while (true) {
+        await page.waitForLoadState('domcontentloaded', { timeout: Math.max(1, deadline - Date.now()) });
+        html = await page.content();
+        if (!/cf-chl-|challenge-platform|<title>\s*(Just a moment|Attention Required)/i.test(html)) break;
+        if (Date.now() >= deadline) {
+          throw new Error('US Chess Cloudflare challenge did not resolve within 30 seconds.');
+        }
+        await page.waitForTimeout(Math.min(1000, deadline - Date.now()));
+      }
+      if (status === undefined || status >= 400) {
+        throw new Error(`US Chess returned HTTP ${status ?? 'unknown'}.`);
+      }
+      if (!/<(?:html|table|pre)\b/i.test(html) || Buffer.byteLength(html) > 5 * 1024 * 1024) {
+        throw new Error('US Chess returned an unexpected response.');
+      }
+      cache.set(url, { html, expires: Date.now() + 30000 });
+      return html;
+    } finally {
+      await browser.close();
     }
-    if (/cf-chl-|challenge-platform|<title>\s*(Just a moment|Attention Required)/i.test(data)) {
-      throw new Error('US Chess blocked the request with a Cloudflare challenge.');
-    }
-    cache.set(url, { html: data, expires: Date.now() + 30000 });
-    return data;
   })();
   pending.set(url, request);
   try { return await request; } finally { pending.delete(url); }
@@ -41,11 +64,8 @@ export async function createApp(loadHtml = fetchHtml) {
     return result;
   };
   const upstreamError = (res: express.Response, error: unknown) => {
-    const status = axios.isAxiosError(error) ? error.response?.status : undefined;
     console.error('US Chess request failed:', error instanceof Error ? error.message : error);
-    res.status(502).json({ error: status === 403
-      ? 'US Chess blocked the server request (HTTP 403). Please try again later.'
-      : 'Unable to retrieve US Chess data. Please try again later.' });
+    res.status(502).json({ error: 'Unable to retrieve US Chess data. Please try again later.' });
   };
   app.get('/api/sections', async (_req, res) => {
     try {

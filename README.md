@@ -6,6 +6,7 @@ Requires Node.js 22.12 or newer.
 
 ```sh
 npm ci
+npx playwright install --with-deps chromium
 npm run dev
 ```
 
@@ -21,7 +22,7 @@ Alternatively, run `npm run build` during deployment and `npm start` to serve th
 
 ```sh
 docker build -t k12 .
-docker run --rm -p 3000:3000 k12
+docker run --rm --init --ipc=host -p 3000:3000 k12
 ```
 
 ## API
@@ -29,6 +30,6 @@ docker run --rm -p 3000:3000 k12
 - `GET /api/sections` returns `{ id, name, gradeLevel }[]` discovered from https://www.uschess.org/results/2026/k12/.
 - `GET /api/section/:id` returns `{ sectionName, players, pairings }`, combining the section's standings and pairings reports. Pairings are keyed by normalized player name.
 
-The backend follows discovered report links only within the tournament source, caches successful pages for 30 seconds, and times out upstream requests after 15 seconds. Unknown sections return 404; upstream failures or Cloudflare challenges return 502. A server proxy removes browser CORS restrictions but does not bypass Cloudflare: the deployment server must be able to access US Chess. Static-only hosting does not run this API; deploy the Node server or Docker image.
+The backend follows discovered report links only within the tournament source, caches successful pages for 30 seconds, and uses headless Chromium with a 45-second navigation timeout plus up to 30 seconds for a Cloudflare challenge to clear. The browser is closed after each uncached request. Unknown sections return 404; upstream failures or Cloudflare challenges return 502. Browser execution can handle JavaScript challenges but does not guarantee Cloudflare access: the deployment server must be able to access US Chess. Static-only hosting does not run this API; deploy the Node server or Docker image.
 
 `npm run lint`, `npm test`, and `npm run build` check types, fixture-based parsing/API behavior, and the frontend production build. Fixture tests do not establish that the live source is accessible.
