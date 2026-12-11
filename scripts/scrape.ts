@@ -2,6 +2,7 @@ import { chromium, type Page, type BrowserContext } from 'playwright';
 import { mkdir, writeFile, rename, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import * as cheerio from 'cheerio';
 import { BASE_URL, parseSections, parseStandings, parsePairings } from '../server/usChess.ts';
 
 const outputDir = fileURLToPath(new URL('../public/data/', import.meta.url));
@@ -86,13 +87,55 @@ async function loadHtml(page: Page, url: string): Promise<string> {
   throw new Error(`Failed to fetch ${url}. ${cookieHint}`);
 }
 
+async function loadStandings(load: (url: string) => Promise<string>, firstUrl: string) {
+  const sectionUrl = new URL(firstUrl);
+  const canonical = (url: URL) => {
+    url.hash = '';
+    url.searchParams.sort();
+    return url.href;
+  };
+  const pending = [firstUrl];
+  const seen = new Set([canonical(new URL(firstUrl))]);
+  const players: ReturnType<typeof parseStandings> = [];
+  for (const currentUrl of pending) {
+    const html = await load(currentUrl);
+    const pagePlayers = parseStandings(html);
+    if (currentUrl !== firstUrl && !pagePlayers.length) {
+      throw new Error(`No standings parsed from pagination page ${currentUrl}; existing data was preserved.`);
+    }
+    players.push(...pagePlayers);
+    const $ = cheerio.load(html);
+    $('a[href]').each((_, element) => {
+      const link = $(element);
+      const href = link.attr('href')!.trim();
+      if (!href || href.startsWith('#') || link.closest('.disabled, [aria-disabled="true"]').length) return;
+      let url: URL;
+      try { url = new URL(href, currentUrl); } catch { return; }
+      if (url.origin !== sectionUrl.origin || url.pathname !== sectionUrl.pathname
+        || url.searchParams.get('xsection') !== sectionUrl.searchParams.get('xsection')
+        || url.searchParams.get('page')?.toUpperCase() !== 'STANDINGS') return;
+      const pagination = link.closest('.pagination, .pager, .dataTables_paginate, [aria-label*="pagination" i]').length
+        || /\b(next|prev|previous)\b/i.test(link.attr('rel') || '')
+        || /^(\d+|next|previous|prev|first|last|[«»‹›←→]+)(\s*[»›→«‹←])?$/i.test(link.text().trim())
+        || [...url.searchParams.keys()].some(key => /^(p|pg|pageno|pagenum|page_number|pageindex|offset|start)$/i.test(key));
+      if (!pagination) return;
+      const key = canonical(url);
+      if (!seen.has(key)) {
+        seen.add(key);
+        pending.push(url.href);
+      }
+    });
+  }
+  return players;
+}
+
 export async function scrapeData(load: (url: string) => Promise<string>, directory = outputDir) {
   const sections = parseSections(await load(BASE_URL));
   if (!sections.length) throw new Error('No sections found; existing data was preserved.');
   const files = new Map<string, unknown>();
   for (const section of sections) {
     console.log(`Fetching ${section.name} (${section.id})`);
-    const players = parseStandings(await load(section.standingsUrl));
+    const players = await loadStandings(load, section.standingsUrl);
     if (!players.length) {
       console.warn(`No standings parsed for section ${section.id}; skipping section.`);
       continue;

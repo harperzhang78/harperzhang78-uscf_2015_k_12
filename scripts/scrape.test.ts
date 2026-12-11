@@ -44,6 +44,41 @@ test('warns and writes standings with empty pairings before the tournament start
   assert.match(warn.mock.calls[0].arguments[0], /No pairings parsed for section 2; continuing with empty pairings/);
 });
 
+test('concatenates standings from linked pages and visits cyclic links only once', async t => {
+  const dir = await directory(t);
+  const visited: string[] = [];
+  await scrapeData(async url => {
+    if (!url.includes('STANDINGS')) return load(url);
+    const page = new URL(url).searchParams.get('pageno') || '1';
+    visited.push(page);
+    assert.ok(visited.length <= 3, 'pagination must terminate');
+    const rows = standings.replace('Jane', `Player ${page}`);
+    if (page === '1') return rows + '<div class="pagination"><a href="?page=STANDINGS&amp;xsection=2&amp;pageno=2">2</a><a href="?xsection=2&amp;pageno=2&amp;page=STANDINGS#table">Next</a><a href="?page=STANDINGS&amp;xsection=3">3</a><a href="https://example.com/?page=STANDINGS&amp;xsection=2">4</a></div>';
+    if (page === '2') return rows + '<a rel="next" href="?page=STANDINGS&amp;xsection=2&amp;pageno=3">More</a><a href="?xsection=2&amp;page=STANDINGS">Previous</a>';
+    return rows + '<a href="?page=STANDINGS&amp;xsection=2&amp;pageno=2">Previous</a>';
+  }, dir);
+  assert.deepEqual(visited, ['1', '2', '3']);
+  const data = JSON.parse(await readFile(path.join(dir, 'section-2.json'), 'utf8'));
+  assert.deepEqual(data.players.map((player: { name: string }) => player.name), ['Player 1', 'Player 2', 'Player 3']);
+});
+
+test('preserves published data when a later standings page fails or has no players', async t => {
+  const dir = await directory(t);
+  await writeFile(path.join(dir, 'section-2.json'), 'old detail');
+  for (const fail of [false, true]) {
+    await assert.rejects(scrapeData(async url => {
+      if (url.includes('pageno=2')) {
+        if (fail) throw new Error('upstream unavailable');
+        return '<html>No standings</html>';
+      }
+      if (url.includes('STANDINGS')) return standings + '<a href="?page=STANDINGS&amp;xsection=2&amp;pageno=2">Next</a>';
+      return load(url);
+    }, dir));
+    assert.equal(await readFile(path.join(dir, 'section-2.json'), 'utf8'), 'old detail');
+    assert.deepEqual(await readdir(dir), ['section-2.json']);
+  }
+});
+
 test('warns and skips empty standings while continuing to scrape other sections', async t => {
   const dir = await directory(t);
   const warn = t.mock.method(console, 'warn', () => {});
