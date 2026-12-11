@@ -6,6 +6,11 @@ import { Player, Pairing } from '../data/mockData';
 import { fetchSectionData, fetchPairings } from '../services/usChessService';
 import { cn } from '../lib/utils';
 
+function getFirstAndLastName(name: string): string {
+  const parts = name.trim().split(/\s+/);
+  return parts.length > 1 ? `${parts[0]} ${parts[parts.length - 1]}` : parts[0];
+}
+
 export function SectionView() {
   const { sectionId } = useParams<{ sectionId: string }>();
   const [searchQuery, setSearchQuery] = useState('');
@@ -134,7 +139,7 @@ export function SectionView() {
     if (!searchQuery) return players;
     const lowerQuery = searchQuery.toLowerCase();
     return players.filter(p => 
-      p.name.toLowerCase().includes(lowerQuery) || 
+      getFirstAndLastName(p.name).toLowerCase().includes(lowerQuery) ||
       p.school.toLowerCase().includes(lowerQuery)
     );
   }, [players, searchQuery]);
@@ -256,13 +261,7 @@ export function SectionView() {
                       <td className="p-4 text-center font-bold text-slate-700">{player.rank}</td>
                       <td className="p-4 font-medium text-slate-900">
                           <a 
-                            href={`https://uscf.leafspark.org/lookup/${(() => {
-                                const parts = player.name.split(',').map(s => s.trim());
-                                if (parts.length < 2) return player.name;
-                                const lastName = parts[0];
-                                const firstName = parts[1].split(' ')[0]; // Take only the first part of the first name
-                                return `${firstName} ${lastName}`;
-                            })()}`}
+                            href={`https://uscf.leafspark.org/lookup/${encodeURIComponent(getFirstAndLastName(player.name))}`}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="hover:text-indigo-600 hover:underline decoration-indigo-600/30 underline-offset-2"
