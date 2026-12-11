@@ -20,9 +20,9 @@ export function Home() {
       } else {
         setSections(data);
       }
-    } catch (e: any) {
+    } catch (e) {
       console.error('Failed to load sections:', e);
-      setError('Failed to load tournament data. Please check your connection and try again.');
+      setError('Unable to load tournament data. The US Chess website may be blocking requests. Please try again later.');
     } finally {
       setLoading(false);
     }
@@ -46,14 +46,16 @@ export function Home() {
       </motion.div>
 
       {loading ? (
-        <div className="flex justify-center py-12">
-            <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
+        <div role="status" className="flex justify-center py-12">
+            <Loader2 aria-hidden="true" className="w-8 h-8 animate-spin text-indigo-600" />
+            <span className="sr-only">Loading tournament data...</span>
         </div>
       ) : error ? (
         <div className="text-center py-12">
           <div className="bg-red-50 border border-red-200 rounded-lg p-6 max-w-md mx-auto">
-            <p className="text-red-800 mb-4">{error}</p>
+            <p role="alert" className="text-red-800 mb-4">{error}</p>
             <button 
+              type="button"
               onClick={loadSections}
               className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors"
             >

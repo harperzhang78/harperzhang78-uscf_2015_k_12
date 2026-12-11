@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Search, ArrowLeft, Users, ListOrdered, Loader2, RefreshCw } from 'lucide-react';
-import { Player } from '../data/mockData';
+import { Player, Pairing } from '../data/mockData';
 import { fetchSectionData, fetchPairings } from '../services/usChessService';
 import { cn } from '../lib/utils';
 

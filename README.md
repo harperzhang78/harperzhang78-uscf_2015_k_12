@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# K-12 Championship
 
-# Run and deploy your AI Studio app
+US Chess 2026 K-12 standings and pairings, with an Express proxy API and React/Vite frontend.
 
-This contains everything you need to run your app locally.
+Requires Node.js 22.12 or newer.
 
-View your app in AI Studio: https://aistudio-preprod.corp.google.com/apps/e7409217-4e7d-4d43-91a8-41b91827c9f5
+```sh
+npm ci
+npm run dev
+```
 
-## Run Locally
+Open http://localhost:3000. Express serves the API and Vite supplies development middleware.
 
-**Prerequisites:**  Node.js
+For production, build the frontend before starting the backend:
 
+```sh
+npm run build:start
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Alternatively, run `npm run build` during deployment and `npm start` to serve the built `dist` directory and API. `PORT` defaults to 3000.
+
+```sh
+docker build -t k12 .
+docker run --rm -p 3000:3000 k12
+```
+
+## API
+
+- `GET /api/sections` returns `{ id, name, gradeLevel }[]` discovered from https://www.uschess.org/results/2026/k12/.
+- `GET /api/section/:id` returns `{ sectionName, players, pairings }`, combining the section's standings and pairings reports. Pairings are keyed by normalized player name.
+
+The backend follows discovered report links only within the tournament source, caches successful pages for 30 seconds, and times out upstream requests after 15 seconds. Unknown sections return 404; upstream failures or Cloudflare challenges return 502. A server proxy removes browser CORS restrictions but does not bypass Cloudflare: the deployment server must be able to access US Chess. Static-only hosting does not run this API; deploy the Node server or Docker image.
+
+`npm run lint`, `npm test`, and `npm run build` check types, fixture-based parsing/API behavior, and the frontend production build. Fixture tests do not establish that the live source is accessible.
