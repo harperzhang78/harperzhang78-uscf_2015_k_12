@@ -50,12 +50,14 @@ export async function readCookies(environment = process.env.USCHESS_COOKIE, file
   }
 }
 
-async function loadHtml(page: Page, url: string): Promise<string> {
+export async function loadHtml(page: Page, url: string): Promise<string> {
   for (let attempt = 1; attempt <= 3; attempt++) {
     let status: number | undefined;
+    let navigation: import('playwright').Response | undefined;
     const onResponse = (response: import('playwright').Response) => {
       if (response.request().isNavigationRequest() && response.frame() === page.mainFrame()) {
         status = response.status();
+        navigation = response;
       }
     };
     page.on('response', onResponse);
@@ -71,6 +73,13 @@ async function loadHtml(page: Page, url: string): Promise<string> {
           if (!/<(?:html|table|pre)\b/i.test(html) || Buffer.byteLength(html) > 5 * 1024 * 1024) {
             throw new Error('Unexpected response');
           }
+          // Client-side pagination can detach all but the first 50 rows from
+          // the DOM. Keep the complete server report when it has more players.
+          // Use the latest navigation after a challenge, not its initial response.
+          const source = await navigation?.text().catch(() => undefined);
+          if (source && Buffer.byteLength(source) <= 5 * 1024 * 1024
+            && !/cf-chl-|challenge-platform|<title>\s*(Just a moment|Attention Required)/i.test(source)
+            && parseStandings(source).length > parseStandings(html).length) return source;
           return html;
         }
         if (Date.now() >= deadline) throw new Error('Cloudflare challenge did not resolve');

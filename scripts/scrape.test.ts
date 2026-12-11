@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { scrapeData, parseCookies, readCookies } from './scrape.ts';
+import { scrapeData, parseCookies, readCookies, loadHtml } from './scrape.ts';
+import type { Page, Response } from 'playwright';
 import { BASE_URL } from '../server/usChess.ts';
 
 const index = '<a href="?page=STANDINGS&xsection=2">Grade 2</a>';
@@ -16,6 +17,39 @@ async function directory(t: TestContext) {
   t.after(() => rm(dir, { recursive: true, force: true }));
   return dir;
 }
+
+test('keeps all server standings when browser pagination renders only 50 rows', async t => {
+  const dir = await directory(t);
+  const report = (count: number) => '<table><tr><th>No.</th><th>Name</th><th>Pts</th></tr>'
+    + Array.from({ length: count }, (_, i) => `<tr><td>${i + 1}</td><td>Player ${i + 1}</td><td>0</td></tr>`).join('')
+    + '</table><a href="#">Next</a>';
+  let onResponse: (response: Response) => void;
+  const frame = {};
+  let source = report(123);
+  let rendered = report(50);
+  const page = {
+    on: (_: string, listener: typeof onResponse) => { onResponse = listener; },
+    off: () => {},
+    mainFrame: () => frame,
+    goto: async () => {
+      onResponse({ request: () => ({ isNavigationRequest: () => true }),
+        frame: () => frame, status: () => 200, text: async () => source } as unknown as Response);
+    },
+    waitForLoadState: async () => {},
+    content: async () => rendered,
+  } as unknown as Page;
+  await scrapeData(async url => url.includes('STANDINGS') ? loadHtml(page, url) : load(url), dir);
+  const data = JSON.parse(await readFile(path.join(dir, 'section-2.json'), 'utf8'));
+  assert.equal(data.players.length, 123);
+  assert.equal(data.players[122].name, 'Player 123');
+
+  source = rendered = report(44);
+  assert.equal(await loadHtml(page, BASE_URL), rendered, 'short sections remain complete');
+  source = '<html><title>Just a moment</title></html>';
+  assert.equal(await loadHtml(page, BASE_URL), rendered, 'resolved challenge DOM remains usable');
+  source = report(1);
+  assert.equal(await loadHtml(page, BASE_URL), rendered, 'keep standings populated by JavaScript');
+});
 
 test('writes stable filenames and frontend-compatible data', async t => {
   const dir = await directory(t);
