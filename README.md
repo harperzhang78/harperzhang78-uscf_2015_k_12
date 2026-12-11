@@ -11,7 +11,34 @@ npm run dev
 
 Open http://localhost:3000. The frontend reads `/data/sections.json` and `/data/section-{id}.json`; it does not call the legacy Express API. No browser is needed to serve the frontend.
 
-## Data updates
+## 数据更新
+
+### 方法一（推荐）：浏览器书签复制 cookie
+
+1. 浏览器打开 https://www.uschess.org/results/2026/k12/ ，通过 Cloudflare 验证。
+2. 新建书签，把 [bookmarklet/bookmarklet.js](bookmarklet/bookmarklet.js) 中 `javascript:` 开头的整行作为书签 URL，在上述页面点击书签。
+3. 将复制的 cookie 保存到 `scripts/cookies.txt`，然后执行：
+
+```sh
+npx playwright install --with-deps chromium
+npm run scrape
+```
+
+文件支持纯 cookie 字符串（例如 `cf_clearance=xxx; other=value`），也支持浏览器导出的 Netscape/curl cookie 文件。环境变量 `USCHESS_COOKIE` 优先于文件（空字符串会禁用文件中的 cookie）。
+
+书签只能读取 JavaScript 可见的 cookie；若 `cf_clearance` 标记了 `HttpOnly`，`document.cookie` 无法包含它，请使用方法二。参见 [MDN cookie 说明](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)。
+
+### 方法二：DevTools 手动复制
+
+通过验证后打开 **DevTools > Application > Cookies > https://www.uschess.org**，复制 `cf_clearance` 的 Value，将 `cf_clearance=复制的值` 写入 `scripts/cookies.txt`（不能只写值），再运行 `npm run scrape`。
+
+Cookie 与 IP/UA 绑定，抓取要在同一台机器、相同公网出口进行；cookie 过期需重新获取。有 cookie 时脚本使用普通 Chrome 格式的 UA；为匹配浏览器，可将该浏览器的完整 `navigator.userAgent` 设置为环境变量 `USCHESS_USER_AGENT`。即使提供 cookie，Cloudflare 也可能继续拦截。
+
+`scripts/cookies.txt` 已加入 `.gitignore`，请勿提交 cookie。`public/data/*.json` 仍保留在版本控制中，抓取成功后应提交更新的数据。
+
+### GitHub Actions 自动更新
+
+未提供 cookie 时保持原有纯 Playwright 行为。
 
 `.github/workflows/scrape-data.yml` runs daily at 00:00, 06:00, 12:00 and 18:00 UTC (GitHub may delay scheduled runs), and supports manual dispatch. It installs Node.js 22, dependencies and the matching Playwright Chromium browser, then runs `npm run scrape`. Changed JSON files are committed and pushed to the run's branch using `GITHUB_TOKEN` with `contents: write` permission. Repository rules must allow these bot commits.
 

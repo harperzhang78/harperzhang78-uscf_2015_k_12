@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { scrapeData } from './scrape.ts';
+import { scrapeData, parseCookies, readCookies } from './scrape.ts';
 import { BASE_URL } from '../server/usChess.ts';
 
 const index = '<a href="?page=STANDINGS&xsection=2">Grade 2</a>';
@@ -51,4 +51,35 @@ test('preserves all old files on empty, blocked, malformed or partially failed s
     assert.equal(await readFile(path.join(dir, 'section-2.json'), 'utf8'), 'old detail');
     assert.equal((await readdir(dir)).length, 2);
   }
+});
+
+
+test('parses cookie strings without losing equals signs in values', () => {
+  assert.deepEqual(parseCookies(' cf_clearance=abc==; other=value; '), [
+    { name: 'cf_clearance', value: 'abc==', domain: '.uschess.org', path: '/' },
+    { name: 'other', value: 'value', domain: '.uschess.org', path: '/' },
+  ]);
+  assert.throws(() => parseCookies('secret-without-name'), /expected name=value/);
+});
+
+test('parses Netscape cookies including HttpOnly and filters unrelated domains', () => {
+  const source = '# Netscape HTTP Cookie File\r\n'
+    + '#HttpOnly_.uschess.org\tTRUE\t/\tTRUE\t1900000000\tcf_clearance\tabc==\r\n'
+    + 'www.uschess.org\tFALSE\t/results\tFALSE\t0\tsession\tvalue\n'
+    + '.other.org\tTRUE\t/\tTRUE\t0\tprivate\tsecret';
+  assert.deepEqual(parseCookies(source), [
+    { name: 'cf_clearance', value: 'abc==', domain: '.uschess.org', path: '/', secure: true, httpOnly: true, expires: 1900000000 },
+    { name: 'session', value: 'value', domain: 'www.uschess.org', path: '/results', secure: false, httpOnly: false },
+  ]);
+});
+
+test('loads cookies from file with environment precedence and missing-file fallback', async t => {
+  const filename = path.join(await directory(t), 'cookies.txt');
+  assert.deepEqual(await readCookies(undefined, filename), []);
+  await writeFile(filename, 'cf_clearance=file');
+  assert.equal((await readCookies(undefined, filename))[0].value, 'file');
+  assert.equal((await readCookies('cf_clearance=env', filename))[0].value, 'env');
+  assert.deepEqual(await readCookies('', filename), []);
+  await writeFile(filename, 'invalid');
+  await assert.rejects(readCookies(undefined, filename), /expected name=value/);
 });
