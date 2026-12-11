@@ -93,10 +93,13 @@ export async function scrapeData(load: (url: string) => Promise<string>, directo
   for (const section of sections) {
     console.log(`Fetching ${section.name} (${section.id})`);
     const players = parseStandings(await load(section.standingsUrl));
-    if (!players.length) throw new Error(`No standings parsed for section ${section.id}; existing data was preserved.`);
+    if (!players.length) {
+      console.warn(`No standings parsed for section ${section.id}; skipping section.`);
+      continue;
+    }
     const pairings = parsePairings(await load(section.pairingsUrl));
-    // Fail closed: an empty report may mean unpublished pairings or a changed format.
-    if (!Object.keys(pairings).length) throw new Error(`No pairings parsed for section ${section.id}; existing data was preserved.`);
+    // Pairings may be unpublished before the tournament starts.
+    if (!Object.keys(pairings).length) console.warn(`No pairings parsed for section ${section.id}; continuing with empty pairings.`);
     files.set(`section-${section.id}.json`, { players, sectionName: section.name, pairings });
   }
   files.set('sections.json', sections.map(({ id, name, gradeLevel }) => ({ id, name, gradeLevel })));

@@ -1,0 +1,506 @@
+{
+  "players": [
+    {
+      "id": "1-Ojas Daftuar",
+      "name": "Ojas Daftuar",
+      "rank": 1,
+      "rating": 1918,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "2-Saahith Reddy Adreddy",
+      "name": "Saahith Reddy Adreddy",
+      "rank": 2,
+      "rating": 1836,
+      "points": 0,
+      "state": "",
+      "school": "OHLCHE",
+      "pairings": []
+    },
+    {
+      "id": "3-Lavin Donadi",
+      "name": "Lavin Donadi",
+      "rank": 3,
+      "rating": 1753,
+      "points": 0,
+      "state": "",
+      "school": "NJBTMI",
+      "pairings": []
+    },
+    {
+      "id": "4-Muhammadsaloh Ahmadaliev",
+      "name": "Muhammadsaloh Ahmadaliev",
+      "rank": 4,
+      "rating": 1721,
+      "points": 0,
+      "state": "",
+      "school": "ILNPSI",
+      "pairings": []
+    },
+    {
+      "id": "5-Bhagavat Nair",
+      "name": "Bhagavat Nair",
+      "rank": 5,
+      "rating": 1675,
+      "points": 0,
+      "state": "",
+      "school": "CASDWG",
+      "pairings": []
+    },
+    {
+      "id": "6-Austin Schnitzer",
+      "name": "Austin Schnitzer",
+      "rank": 6,
+      "rating": 1613,
+      "points": 0,
+      "state": "",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "7-Zihe Zachary Zhao",
+      "name": "Zihe Zachary Zhao",
+      "rank": 7,
+      "rating": 1575,
+      "points": 0,
+      "state": "",
+      "school": "CAM1SY",
+      "pairings": []
+    },
+    {
+      "id": "8-Francis Zhou",
+      "name": "Francis Zhou",
+      "rank": 8,
+      "rating": 1564,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "9-Aidan Wang",
+      "name": "Aidan Wang",
+      "rank": 9,
+      "rating": 1537,
+      "points": 0,
+      "state": "",
+      "school": "NYSAGN",
+      "pairings": []
+    },
+    {
+      "id": "10-Luke Asher Ta",
+      "name": "Luke Asher Ta",
+      "rank": 10,
+      "rating": 1512,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "11-Agastya C Srikanth",
+      "name": "Agastya C Srikanth",
+      "rank": 11,
+      "rating": 1486,
+      "points": 0,
+      "state": "",
+      "school": "TXFRTL",
+      "pairings": []
+    },
+    {
+      "id": "12-Liam Pham",
+      "name": "Liam Pham",
+      "rank": 12,
+      "rating": 1475,
+      "points": 0,
+      "state": "",
+      "school": "WAVABF",
+      "pairings": []
+    },
+    {
+      "id": "13-Cyrus He",
+      "name": "Cyrus He",
+      "rank": 13,
+      "rating": 1441,
+      "points": 0,
+      "state": "",
+      "school": "DEWITH",
+      "pairings": []
+    },
+    {
+      "id": "14-Rishi Ram Au",
+      "name": "Rishi Ram Au",
+      "rank": 14,
+      "rating": 1423,
+      "points": 0,
+      "state": "",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "15-Rishabh Chanda",
+      "name": "Rishabh Chanda",
+      "rank": 15,
+      "rating": 1422,
+      "points": 0,
+      "state": "",
+      "school": "WABEBA",
+      "pairings": []
+    },
+    {
+      "id": "16-Amy Wu",
+      "name": "Amy Wu",
+      "rank": 16,
+      "rating": 1418,
+      "points": 0,
+      "state": "",
+      "school": "CAFEJS",
+      "pairings": []
+    },
+    {
+      "id": "17-Maddox Kretschman",
+      "name": "Maddox Kretschman",
+      "rank": 17,
+      "rating": 1416,
+      "points": 0,
+      "state": "",
+      "school": "NYBKMU",
+      "pairings": []
+    },
+    {
+      "id": "18-Aiden Yan",
+      "name": "Aiden Yan",
+      "rank": 18,
+      "rating": 1407,
+      "points": 0,
+      "state": "",
+      "school": "DEWITH",
+      "pairings": []
+    },
+    {
+      "id": "19-Joshua Mathews George",
+      "name": "Joshua Mathews George",
+      "rank": 19,
+      "rating": 1401,
+      "points": 0,
+      "state": "",
+      "school": "NCCOWR",
+      "pairings": []
+    },
+    {
+      "id": "20-Aadheeshwar Arun Shanmugam",
+      "name": "Aadheeshwar Arun Shanmugam",
+      "rank": 20,
+      "rating": 1389,
+      "points": 0,
+      "state": "",
+      "school": "NCCRAR",
+      "pairings": []
+    },
+    {
+      "id": "21-Fumikazu Abe",
+      "name": "Fumikazu Abe",
+      "rank": 21,
+      "rating": 1378,
+      "points": 0,
+      "state": "",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "22-Yuvan Choudhury",
+      "name": "Yuvan Choudhury",
+      "rank": 22,
+      "rating": 1369,
+      "points": 0,
+      "state": "",
+      "school": "NYNYRR",
+      "pairings": []
+    },
+    {
+      "id": "23-Rishaan Negi",
+      "name": "Rishaan Negi",
+      "rank": 23,
+      "rating": 1368,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "24-Kenneth Mukun Ding",
+      "name": "Kenneth Mukun Ding",
+      "rank": 24,
+      "rating": 1364,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSK",
+      "pairings": []
+    },
+    {
+      "id": "25-Aurora Golovicher",
+      "name": "Aurora Golovicher",
+      "rank": 25,
+      "rating": 1363,
+      "points": 0,
+      "state": "",
+      "school": "NYNYBG",
+      "pairings": []
+    },
+    {
+      "id": "26-Benjamin Robert Frye",
+      "name": "Benjamin Robert Frye",
+      "rank": 26,
+      "rating": 1345,
+      "points": 0,
+      "state": "",
+      "school": "NYNYRR",
+      "pairings": []
+    },
+    {
+      "id": "27-Aiden Zheng",
+      "name": "Aiden Zheng",
+      "rank": 27,
+      "rating": 1315,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "28-Andrew Sirya",
+      "name": "Andrew Sirya",
+      "rank": 28,
+      "rating": 1306,
+      "points": 0,
+      "state": "",
+      "school": "NYNYGM",
+      "pairings": []
+    },
+    {
+      "id": "29-Levi Grossberg",
+      "name": "Levi Grossberg",
+      "rank": 29,
+      "rating": 1295,
+      "points": 0,
+      "state": "",
+      "school": "NYBKPK",
+      "pairings": []
+    },
+    {
+      "id": "30-Ren Hirayama",
+      "name": "Ren Hirayama",
+      "rank": 30,
+      "rating": 1287,
+      "points": 0,
+      "state": "",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "31-Leon Wu",
+      "name": "Leon Wu",
+      "rank": 31,
+      "rating": 1284,
+      "points": 0,
+      "state": "",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "32-Isaac Xiong",
+      "name": "Isaac Xiong",
+      "rank": 32,
+      "rating": 1269,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "33-Miles Schill",
+      "name": "Miles Schill",
+      "rank": 33,
+      "rating": 1266,
+      "points": 0,
+      "state": "",
+      "school": "NYWPGI",
+      "pairings": []
+    },
+    {
+      "id": "34-Zishun Zhong",
+      "name": "Zishun Zhong",
+      "rank": 34,
+      "rating": 1259,
+      "points": 0,
+      "state": "",
+      "school": "NJPOPC",
+      "pairings": []
+    },
+    {
+      "id": "35-Quinn Yu",
+      "name": "Quinn Yu",
+      "rank": 35,
+      "rating": 1258,
+      "points": 0,
+      "state": "",
+      "school": "FLGAFS",
+      "pairings": []
+    },
+    {
+      "id": "36-Theodore Wang",
+      "name": "Theodore Wang",
+      "rank": 36,
+      "rating": 1245,
+      "points": 0,
+      "state": "",
+      "school": "NJNVSB",
+      "pairings": []
+    },
+    {
+      "id": "37-Oliver Zhang",
+      "name": "Oliver Zhang",
+      "rank": 37,
+      "rating": 1233,
+      "points": 0,
+      "state": "",
+      "school": "NYNYYW",
+      "pairings": []
+    },
+    {
+      "id": "38-Karthikeya Pasupuleti",
+      "name": "Karthikeya Pasupuleti",
+      "rank": 38,
+      "rating": 1228,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "39-Joseph Aghdashi",
+      "name": "Joseph Aghdashi",
+      "rank": 39,
+      "rating": 1226,
+      "points": 0,
+      "state": "",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "40-Theodore Chan",
+      "name": "Theodore Chan",
+      "rank": 40,
+      "rating": 1226,
+      "points": 0,
+      "state": "",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "41-Venpa Ram Kumar",
+      "name": "Venpa Ram Kumar",
+      "rank": 41,
+      "rating": 1224,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "42-Eli Yuezhi Gu",
+      "name": "Eli Yuezhi Gu",
+      "rank": 42,
+      "rating": 1222,
+      "points": 0,
+      "state": "",
+      "school": "OHGACA",
+      "pairings": []
+    },
+    {
+      "id": "43-Luca Falk",
+      "name": "Luca Falk",
+      "rank": 43,
+      "rating": 1221,
+      "points": 0,
+      "state": "",
+      "school": "NYNYRR",
+      "pairings": []
+    },
+    {
+      "id": "44-Risheek Reddy Palle",
+      "name": "Risheek Reddy Palle",
+      "rank": 44,
+      "rating": 1213,
+      "points": 0,
+      "state": "",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "45-Arie Roma",
+      "name": "Arie Roma",
+      "rank": 45,
+      "rating": 1212,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "46-Melody Zeng",
+      "name": "Melody Zeng",
+      "rank": 46,
+      "rating": 1207,
+      "points": 0,
+      "state": "",
+      "school": "NYNYET",
+      "pairings": []
+    },
+    {
+      "id": "47-Sean Stuart",
+      "name": "Sean Stuart",
+      "rank": 47,
+      "rating": 1199,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "48-Leo Li",
+      "name": "Leo Li",
+      "rank": 48,
+      "rating": 1195,
+      "points": 0,
+      "state": "",
+      "school": "WABEBA",
+      "pairings": []
+    },
+    {
+      "id": "49-Joshua Krishtul",
+      "name": "Joshua Krishtul",
+      "rank": 49,
+      "rating": 1181,
+      "points": 0,
+      "state": "",
+      "school": "FLMIAC",
+      "pairings": []
+    },
+    {
+      "id": "50-Chian-Mu Zheng",
+      "name": "Chian-Mu Zheng",
+      "rank": 50,
+      "rating": 1180,
+      "points": 0,
+      "state": "",
+      "school": "NYBXHD",
+      "pairings": []
+    }
+  ],
+  "sectionName": "2nd Grade Championship",
+  "pairings": {}
+}

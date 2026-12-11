@@ -1,0 +1,506 @@
+{
+  "players": [
+    {
+      "id": "1-FM Brejesh Chakrabarti",
+      "name": "FM Brejesh Chakrabarti",
+      "rank": 1,
+      "rating": 2387,
+      "points": 0,
+      "state": "",
+      "school": "FLWPSC",
+      "pairings": []
+    },
+    {
+      "id": "2-Sebastian Suarez",
+      "name": "Sebastian Suarez",
+      "rank": 2,
+      "rating": 2316,
+      "points": 0,
+      "state": "",
+      "school": "CAQPTH",
+      "pairings": []
+    },
+    {
+      "id": "3-Will Moorhouse",
+      "name": "Will Moorhouse",
+      "rank": 3,
+      "rating": 2268,
+      "points": 0,
+      "state": "",
+      "school": "DCWAGC",
+      "pairings": []
+    },
+    {
+      "id": "4-Evan Bates",
+      "name": "Evan Bates",
+      "rank": 4,
+      "rating": 2204,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "5-Nate Ziegler",
+      "name": "Nate Ziegler",
+      "rank": 5,
+      "rating": 2200,
+      "points": 0,
+      "state": "",
+      "school": "FLGAEH",
+      "pairings": []
+    },
+    {
+      "id": "6-Aaron Marian",
+      "name": "Aaron Marian",
+      "rank": 6,
+      "rating": 2160,
+      "points": 0,
+      "state": "",
+      "school": "FLBRAH",
+      "pairings": []
+    },
+    {
+      "id": "7-Bohan Wang",
+      "name": "Bohan Wang",
+      "rank": 7,
+      "rating": 2115,
+      "points": 0,
+      "state": "",
+      "school": "MAACAB",
+      "pairings": []
+    },
+    {
+      "id": "8-James Dove",
+      "name": "James Dove",
+      "rank": 8,
+      "rating": 2094,
+      "points": 0,
+      "state": "",
+      "school": "MSCICH",
+      "pairings": []
+    },
+    {
+      "id": "9-Misha Raitzin",
+      "name": "Misha Raitzin",
+      "rank": 9,
+      "rating": 2085,
+      "points": 0,
+      "state": "",
+      "school": "NYNYS1",
+      "pairings": []
+    },
+    {
+      "id": "10-Yaseen Osman",
+      "name": "Yaseen Osman",
+      "rank": 10,
+      "rating": 2076,
+      "points": 0,
+      "state": "",
+      "school": "FLDACA",
+      "pairings": []
+    },
+    {
+      "id": "11-Kai Modaresi-Beal",
+      "name": "Kai Modaresi-Beal",
+      "rank": 11,
+      "rating": 2042,
+      "points": 0,
+      "state": "",
+      "school": "NCCAPH",
+      "pairings": []
+    },
+    {
+      "id": "12-Jude Kazan",
+      "name": "Jude Kazan",
+      "rank": 12,
+      "rating": 2039,
+      "points": 0,
+      "state": "",
+      "school": "NYNYXH",
+      "pairings": []
+    },
+    {
+      "id": "13-Thomas Holder",
+      "name": "Thomas Holder",
+      "rank": 13,
+      "rating": 2025,
+      "points": 0,
+      "state": "",
+      "school": "NJS3SR",
+      "pairings": []
+    },
+    {
+      "id": "14-Oliver Boydell",
+      "name": "Oliver Boydell",
+      "rank": 14,
+      "rating": 2005,
+      "points": 0,
+      "state": "",
+      "school": "NYBXBH",
+      "pairings": []
+    },
+    {
+      "id": "15-Noah Carneiro",
+      "name": "Noah Carneiro",
+      "rank": 15,
+      "rating": 1977,
+      "points": 0,
+      "state": "",
+      "school": "FLHOSB",
+      "pairings": []
+    },
+    {
+      "id": "16-Hunter Choi Quirk",
+      "name": "Hunter Choi Quirk",
+      "rank": 16,
+      "rating": 1957,
+      "points": 0,
+      "state": "",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "17-Rhyan Grennan",
+      "name": "Rhyan Grennan",
+      "rank": 17,
+      "rating": 1939,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "18-Kyle Stephen Cameron",
+      "name": "Kyle Stephen Cameron",
+      "rank": 18,
+      "rating": 1934,
+      "points": 0,
+      "state": "",
+      "school": "NCMTSM",
+      "pairings": []
+    },
+    {
+      "id": "19-John Silva",
+      "name": "John Silva",
+      "rank": 19,
+      "rating": 1934,
+      "points": 0,
+      "state": "",
+      "school": "NYNYS1",
+      "pairings": []
+    },
+    {
+      "id": "20-Caleb Landau",
+      "name": "Caleb Landau",
+      "rank": 20,
+      "rating": 1929,
+      "points": 0,
+      "state": "",
+      "school": "PAPHGF",
+      "pairings": []
+    },
+    {
+      "id": "21-Milo James Kong",
+      "name": "Milo James Kong",
+      "rank": 21,
+      "rating": 1927,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "22-Soham Patel",
+      "name": "Soham Patel",
+      "rank": 22,
+      "rating": 1925,
+      "points": 0,
+      "state": "",
+      "school": "FLSJCH",
+      "pairings": []
+    },
+    {
+      "id": "23-Lilian Eshkol",
+      "name": "Lilian Eshkol",
+      "rank": 23,
+      "rating": 1917,
+      "points": 0,
+      "state": "",
+      "school": "GASSRI",
+      "pairings": []
+    },
+    {
+      "id": "24-Prajit Manivannan",
+      "name": "Prajit Manivannan",
+      "rank": 24,
+      "rating": 1896,
+      "points": 0,
+      "state": "",
+      "school": "FLLQNH",
+      "pairings": []
+    },
+    {
+      "id": "25-WCM Aliana Fausto",
+      "name": "WCM Aliana Fausto",
+      "rank": 25,
+      "rating": 1894,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "26-Lisa Sun",
+      "name": "Lisa Sun",
+      "rank": 26,
+      "rating": 1873,
+      "points": 0,
+      "state": "",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "27-Lyric Barai",
+      "name": "Lyric Barai",
+      "rank": 27,
+      "rating": 1864,
+      "points": 0,
+      "state": "",
+      "school": "TXAULT",
+      "pairings": []
+    },
+    {
+      "id": "28-Aaron Krayn",
+      "name": "Aaron Krayn",
+      "rank": 28,
+      "rating": 1834,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "29-David Ologunleko",
+      "name": "David Ologunleko",
+      "rank": 29,
+      "rating": 1755,
+      "points": 0,
+      "state": "",
+      "school": "NYNYS1",
+      "pairings": []
+    },
+    {
+      "id": "30-Nathanael Bredwood",
+      "name": "Nathanael Bredwood",
+      "rank": 30,
+      "rating": 1719,
+      "points": 0,
+      "state": "",
+      "school": "NYNYS1",
+      "pairings": []
+    },
+    {
+      "id": "31-Andres Alejandro Ravelo",
+      "name": "Andres Alejandro Ravelo",
+      "rank": 31,
+      "rating": 1708,
+      "points": 0,
+      "state": "",
+      "school": "FLHAIP",
+      "pairings": []
+    },
+    {
+      "id": "32-Marco J Berdugo",
+      "name": "Marco J Berdugo",
+      "rank": 32,
+      "rating": 1702,
+      "points": 0,
+      "state": "",
+      "school": "FLHGHG",
+      "pairings": []
+    },
+    {
+      "id": "33-Allan Griffin",
+      "name": "Allan Griffin",
+      "rank": 33,
+      "rating": 1679,
+      "points": 0,
+      "state": "",
+      "school": "FLJABJ",
+      "pairings": []
+    },
+    {
+      "id": "34-Lucien Jaccon",
+      "name": "Lucien Jaccon",
+      "rank": 34,
+      "rating": 1668,
+      "points": 0,
+      "state": "",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "35-Akaash Rau",
+      "name": "Akaash Rau",
+      "rank": 35,
+      "rating": 1615,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "36-Anthony Zhu",
+      "name": "Anthony Zhu",
+      "rank": 36,
+      "rating": 1608,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "37-Baxter Paul Kim",
+      "name": "Baxter Paul Kim",
+      "rank": 37,
+      "rating": 1590,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "38-Oliver Hiro Chung",
+      "name": "Oliver Hiro Chung",
+      "rank": 38,
+      "rating": 1587,
+      "points": 0,
+      "state": "",
+      "school": "NYBKBT",
+      "pairings": []
+    },
+    {
+      "id": "39-Axton Boonswang",
+      "name": "Axton Boonswang",
+      "rank": 39,
+      "rating": 1577,
+      "points": 0,
+      "state": "",
+      "school": "FLTLLE",
+      "pairings": []
+    },
+    {
+      "id": "40-Jack Benjamin",
+      "name": "Jack Benjamin",
+      "rank": 40,
+      "rating": 1575,
+      "points": 0,
+      "state": "",
+      "school": "FLMIZM",
+      "pairings": []
+    },
+    {
+      "id": "41-Steven Wong McSween",
+      "name": "Steven Wong McSween",
+      "rank": 41,
+      "rating": 1572,
+      "points": 0,
+      "state": "",
+      "school": "NYBKER",
+      "pairings": []
+    },
+    {
+      "id": "42-Aayan Kapil Hetamsaria",
+      "name": "Aayan Kapil Hetamsaria",
+      "rank": 42,
+      "rating": 1562,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "43-Emilio Stone Coslovsky",
+      "name": "Emilio Stone Coslovsky",
+      "rank": 43,
+      "rating": 1561,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "44-Namish Mayank",
+      "name": "Namish Mayank",
+      "rank": 44,
+      "rating": 1548,
+      "points": 0,
+      "state": "",
+      "school": "NCCAAK",
+      "pairings": []
+    },
+    {
+      "id": "45-Nicholas Beh",
+      "name": "Nicholas Beh",
+      "rank": 45,
+      "rating": 1543,
+      "points": 0,
+      "state": "",
+      "school": "FLCGCG",
+      "pairings": []
+    },
+    {
+      "id": "46-Aditeya Vijaywargi",
+      "name": "Aditeya Vijaywargi",
+      "rank": 46,
+      "rating": 1534,
+      "points": 0,
+      "state": "",
+      "school": "FLTMMH",
+      "pairings": []
+    },
+    {
+      "id": "47-Xavier Rodriguez",
+      "name": "Xavier Rodriguez",
+      "rank": 47,
+      "rating": 1505,
+      "points": 0,
+      "state": "",
+      "school": "ALHEHH",
+      "pairings": []
+    },
+    {
+      "id": "48-Isaac Podhoretz",
+      "name": "Isaac Podhoretz",
+      "rank": 48,
+      "rating": 1462,
+      "points": 0,
+      "state": "",
+      "school": "NYNYAJ",
+      "pairings": []
+    },
+    {
+      "id": "49-Luis Emmanuel Gutierrez",
+      "name": "Luis Emmanuel Gutierrez",
+      "rank": 49,
+      "rating": 1459,
+      "points": 0,
+      "state": "",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "50-Antoine M Granados",
+      "name": "Antoine M Granados",
+      "rank": 50,
+      "rating": 1456,
+      "points": 0,
+      "state": "",
+      "school": "FLORWR",
+      "pairings": []
+    }
+  ],
+  "sectionName": "11th Grade Championship",
+  "pairings": {}
+}

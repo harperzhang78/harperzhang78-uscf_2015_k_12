@@ -1,0 +1,446 @@
+{
+  "players": [
+    {
+      "id": "1-Harjwet Brewistor - Wallace H",
+      "name": "Harjwet Brewistor - Wallace H",
+      "rank": 1,
+      "rating": 2590,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "2-Goodrich Elliot - Guo Ethan",
+      "name": "Goodrich Elliot - Guo Ethan",
+      "rank": 2,
+      "rating": 2430,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "3-Chakrabrti Brajesh - Sattaru",
+      "name": "Chakrabrti Brajesh - Sattaru",
+      "rank": 3,
+      "rating": 2387,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "4-Moorhouse Will - Wilson Ronen",
+      "name": "Moorhouse Will - Wilson Ronen",
+      "rank": 4,
+      "rating": 2294,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "5-Jasinkski Alexander - Vuyyuru",
+      "name": "Jasinkski Alexander - Vuyyuru",
+      "rank": 5,
+      "rating": 2322,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "6-Marian Aaron - Nair Advait",
+      "name": "Marian Aaron - Nair Advait",
+      "rank": 6,
+      "rating": 2171,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "7-Harit Neil - Liang Warren",
+      "name": "Harit Neil - Liang Warren",
+      "rank": 7,
+      "rating": 2003,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "8-Goodrich A - Goodrich S",
+      "name": "Goodrich A - Goodrich S",
+      "rank": 8,
+      "rating": 1826,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "9-Egelhof T - Waters K",
+      "name": "Egelhof T - Waters K",
+      "rank": 9,
+      "rating": 2056,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "10-Kirshbaum A - Li L",
+      "name": "Kirshbaum A - Li L",
+      "rank": 10,
+      "rating": 1916,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "11-Jani A - Yue T",
+      "name": "Jani A - Yue T",
+      "rank": 11,
+      "rating": 2289,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "12-Mazur T - Tang J",
+      "name": "Mazur T - Tang J",
+      "rank": 12,
+      "rating": 1789,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "13-Daftuar O - Liu T",
+      "name": "Daftuar O - Liu T",
+      "rank": 13,
+      "rating": 1826,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "14-Boydell O - Cheung K",
+      "name": "Boydell O - Cheung K",
+      "rank": 14,
+      "rating": 2198,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "15-Tadros N - Toth J",
+      "name": "Tadros N - Toth J",
+      "rank": 15,
+      "rating": 1961,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "16-Jackson C - Jackson M",
+      "name": "Jackson C - Jackson M",
+      "rank": 16,
+      "rating": 1996,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "17-Bamer O - Keck A",
+      "name": "Bamer O - Keck A",
+      "rank": 17,
+      "rating": 1274,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "18-Ho R - Liu K",
+      "name": "Ho R - Liu K",
+      "rank": 18,
+      "rating": 1575,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "19-Shafer L - Vayyuru S",
+      "name": "Shafer L - Vayyuru S",
+      "rank": 19,
+      "rating": 2381,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "20-Li A - Li J",
+      "name": "Li A - Li J",
+      "rank": 20,
+      "rating": 2102,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "21-Muhammad K - Vassiliev J",
+      "name": "Muhammad K - Vassiliev J",
+      "rank": 21,
+      "rating": 1780,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "22-Jani S - Vassiliev A",
+      "name": "Jani S - Vassiliev A",
+      "rank": 22,
+      "rating": 1329,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "23-Hu M - Parizianu P",
+      "name": "Hu M - Parizianu P",
+      "rank": 23,
+      "rating": 1700,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "24-Iuga Martyanov L - Sreenivasa",
+      "name": "Iuga Martyanov L - Sreenivasa",
+      "rank": 24,
+      "rating": 1819,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "25-Griffin A - Horowitz M",
+      "name": "Griffin A - Horowitz M",
+      "rank": 25,
+      "rating": 1691,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "26-Deutsch A - Pang J",
+      "name": "Deutsch A - Pang J",
+      "rank": 26,
+      "rating": 1584,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "27-Bleakley G - Bleakley M",
+      "name": "Bleakley G - Bleakley M",
+      "rank": 27,
+      "rating": 1718,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "28-Gopu A - Jeedigunta S",
+      "name": "Gopu A - Jeedigunta S",
+      "rank": 28,
+      "rating": 1813,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "29-Paleja J - Paleja Z",
+      "name": "Paleja J - Paleja Z",
+      "rank": 29,
+      "rating": 1800,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "30-Haalder S - Mehta R",
+      "name": "Haalder S - Mehta R",
+      "rank": 30,
+      "rating": 1721,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "31-Sharma S - Yeh G",
+      "name": "Sharma S - Yeh G",
+      "rank": 31,
+      "rating": 1434,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "32-Vinayagaram N - Vinapesh J",
+      "name": "Vinayagaram N - Vinapesh J",
+      "rank": 32,
+      "rating": 1900,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "33-Karanam P - Ram A",
+      "name": "Karanam P - Ram A",
+      "rank": 33,
+      "rating": 1599,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "34-Srinivasan S - Srinivasa S",
+      "name": "Srinivasan S - Srinivasa S",
+      "rank": 34,
+      "rating": 1399,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "35-Manirandaraam A - Manirandara",
+      "name": "Manirandaraam A - Manirandara",
+      "rank": 35,
+      "rating": 1453,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "36-Marqueda L - Shyam S",
+      "name": "Marqueda L - Shyam S",
+      "rank": 36,
+      "rating": 954,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "37-Smalley D - White-Ross S",
+      "name": "Smalley D - White-Ross S",
+      "rank": 37,
+      "rating": 1577,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "38-Ricci B - Ricci S",
+      "name": "Ricci B - Ricci S",
+      "rank": 38,
+      "rating": 905,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "39-Kadambi K - Laubenthal A",
+      "name": "Kadambi K - Laubenthal A",
+      "rank": 39,
+      "rating": 749,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "40-Tsai A - Tsai A",
+      "name": "Tsai A - Tsai A",
+      "rank": 40,
+      "rating": 1516,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "41-Watkins L - Watkins N",
+      "name": "Watkins L - Watkins N",
+      "rank": 41,
+      "rating": 1391,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "42-Birych Y - Govoni M",
+      "name": "Birych Y - Govoni M",
+      "rank": 42,
+      "rating": 1064,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "43-Graham D - Hernandez J",
+      "name": "Graham D - Hernandez J",
+      "rank": 43,
+      "rating": 733,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "44-Cardenas C - Tsybovsky A",
+      "name": "Cardenas C - Tsybovsky A",
+      "rank": 44,
+      "rating": 1702,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    }
+  ],
+  "sectionName": "Bughouse",
+  "pairings": {}
+}

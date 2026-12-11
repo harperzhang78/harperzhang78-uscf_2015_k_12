@@ -1,0 +1,506 @@
+{
+  "players": [
+    {
+      "id": "1-Rocky Wang",
+      "name": "Rocky Wang",
+      "rank": 1,
+      "rating": 2237,
+      "points": 0,
+      "state": "",
+      "school": "MIBHCR",
+      "pairings": []
+    },
+    {
+      "id": "2-CM Yang Yu",
+      "name": "CM Yang Yu",
+      "rank": 2,
+      "rating": 2208,
+      "points": 0,
+      "state": "",
+      "school": "NCRACR",
+      "pairings": []
+    },
+    {
+      "id": "3-WFM Celine Chen",
+      "name": "WFM Celine Chen",
+      "rank": 3,
+      "rating": 2138,
+      "points": 0,
+      "state": "",
+      "school": "NCCRMP",
+      "pairings": []
+    },
+    {
+      "id": "4-Aakash Jani",
+      "name": "Aakash Jani",
+      "rank": 4,
+      "rating": 2131,
+      "points": 0,
+      "state": "",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "5-CM Advik Manchanda",
+      "name": "CM Advik Manchanda",
+      "rank": 5,
+      "rating": 2102,
+      "points": 0,
+      "state": "",
+      "school": "TXCPBS",
+      "pairings": []
+    },
+    {
+      "id": "6-Jack Boyer-Olson",
+      "name": "Jack Boyer-Olson",
+      "rank": 6,
+      "rating": 2099,
+      "points": 0,
+      "state": "",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "7-Idan Eshkol",
+      "name": "Idan Eshkol",
+      "rank": 7,
+      "rating": 2088,
+      "points": 0,
+      "state": "",
+      "school": "GAATHI",
+      "pairings": []
+    },
+    {
+      "id": "8-Jayden Li",
+      "name": "Jayden Li",
+      "rank": 8,
+      "rating": 2077,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "9-Adrian Sommerstein",
+      "name": "Adrian Sommerstein",
+      "rank": 9,
+      "rating": 2067,
+      "points": 0,
+      "state": "",
+      "school": "NYBKEM",
+      "pairings": []
+    },
+    {
+      "id": "10-WCM Wan Qin Li",
+      "name": "WCM Wan Qin Li",
+      "rank": 10,
+      "rating": 2020,
+      "points": 0,
+      "state": "",
+      "school": "NYNYSN",
+      "pairings": []
+    },
+    {
+      "id": "11-Evan Y Jin",
+      "name": "Evan Y Jin",
+      "rank": 11,
+      "rating": 2017,
+      "points": 0,
+      "state": "",
+      "school": "MOSLCU",
+      "pairings": []
+    },
+    {
+      "id": "12-Kevin Xu",
+      "name": "Kevin Xu",
+      "rank": 12,
+      "rating": 2009,
+      "points": 0,
+      "state": "",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "13-Isaac Noah Lui",
+      "name": "Isaac Noah Lui",
+      "rank": 13,
+      "rating": 1985,
+      "points": 0,
+      "state": "",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "14-Antariksh Baksi",
+      "name": "Antariksh Baksi",
+      "rank": 14,
+      "rating": 1966,
+      "points": 0,
+      "state": "",
+      "school": "TXSLSM",
+      "pairings": []
+    },
+    {
+      "id": "15-Joshua Chelladorai",
+      "name": "Joshua Chelladorai",
+      "rank": 15,
+      "rating": 1952,
+      "points": 0,
+      "state": "",
+      "school": "GACUVC",
+      "pairings": []
+    },
+    {
+      "id": "16-Aadith Vijayakumar",
+      "name": "Aadith Vijayakumar",
+      "rank": 16,
+      "rating": 1945,
+      "points": 0,
+      "state": "",
+      "school": "NCCACH",
+      "pairings": []
+    },
+    {
+      "id": "17-Nevan Sengupta",
+      "name": "Nevan Sengupta",
+      "rank": 17,
+      "rating": 1921,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "18-Andrew Yu",
+      "name": "Andrew Yu",
+      "rank": 18,
+      "rating": 1917,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "19-Abhinav Das",
+      "name": "Abhinav Das",
+      "rank": 19,
+      "rating": 1893,
+      "points": 0,
+      "state": "",
+      "school": "TXFRWK",
+      "pairings": []
+    },
+    {
+      "id": "20-Albert Li",
+      "name": "Albert Li",
+      "rank": 20,
+      "rating": 1892,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "21-Yugan Muthiah",
+      "name": "Yugan Muthiah",
+      "rank": 21,
+      "rating": 1882,
+      "points": 0,
+      "state": "",
+      "school": "TXCAPE",
+      "pairings": []
+    },
+    {
+      "id": "22-Ethan J Kim",
+      "name": "Ethan J Kim",
+      "rank": 22,
+      "rating": 1868,
+      "points": 0,
+      "state": "",
+      "school": "NYNYRF",
+      "pairings": []
+    },
+    {
+      "id": "23-Aadhya Jay Rajagopalan",
+      "name": "Aadhya Jay Rajagopalan",
+      "rank": 23,
+      "rating": 1862,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "24-Yudhin Bogi",
+      "name": "Yudhin Bogi",
+      "rank": 24,
+      "rating": 1854,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "25-Kai Waters",
+      "name": "Kai Waters",
+      "rank": 25,
+      "rating": 1846,
+      "points": 0,
+      "state": "",
+      "school": "NYBKMT",
+      "pairings": []
+    },
+    {
+      "id": "26-Alexandra Liu",
+      "name": "Alexandra Liu",
+      "rank": 26,
+      "rating": 1842,
+      "points": 0,
+      "state": "",
+      "school": "NYNYTY",
+      "pairings": []
+    },
+    {
+      "id": "27-Arhan Bandaru",
+      "name": "Arhan Bandaru",
+      "rank": 27,
+      "rating": 1841,
+      "points": 0,
+      "state": "",
+      "school": "FLSAMO",
+      "pairings": []
+    },
+    {
+      "id": "28-Paul Huang",
+      "name": "Paul Huang",
+      "rank": 28,
+      "rating": 1835,
+      "points": 0,
+      "state": "",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "29-Adhvik Boddupally",
+      "name": "Adhvik Boddupally",
+      "rank": 29,
+      "rating": 1831,
+      "points": 0,
+      "state": "",
+      "school": "NCCOHR",
+      "pairings": []
+    },
+    {
+      "id": "30-Dena Wang",
+      "name": "Dena Wang",
+      "rank": 30,
+      "rating": 1823,
+      "points": 0,
+      "state": "",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "31-Oliver Lang He",
+      "name": "Oliver Lang He",
+      "rank": 31,
+      "rating": 1821,
+      "points": 0,
+      "state": "",
+      "school": "WAISBL",
+      "pairings": []
+    },
+    {
+      "id": "32-Riaan Babbar",
+      "name": "Riaan Babbar",
+      "rank": 32,
+      "rating": 1801,
+      "points": 0,
+      "state": "",
+      "school": "WASAPL",
+      "pairings": []
+    },
+    {
+      "id": "33-Reed Shlisky",
+      "name": "Reed Shlisky",
+      "rank": 33,
+      "rating": 1785,
+      "points": 0,
+      "state": "",
+      "school": "NYNYEM",
+      "pairings": []
+    },
+    {
+      "id": "34-Brendan Tsang",
+      "name": "Brendan Tsang",
+      "rank": 34,
+      "rating": 1778,
+      "points": 0,
+      "state": "",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "35-Aayansh Amit Bhakta",
+      "name": "Aayansh Amit Bhakta",
+      "rank": 35,
+      "rating": 1773,
+      "points": 0,
+      "state": "",
+      "school": "SCTCGM",
+      "pairings": []
+    },
+    {
+      "id": "36-Tanisha Saha",
+      "name": "Tanisha Saha",
+      "rank": 36,
+      "rating": 1769,
+      "points": 0,
+      "state": "",
+      "school": "FLODWM",
+      "pairings": []
+    },
+    {
+      "id": "37-Jacob Brandon Vassiliev",
+      "name": "Jacob Brandon Vassiliev",
+      "rank": 37,
+      "rating": 1769,
+      "points": 0,
+      "state": "",
+      "school": "FLODWM",
+      "pairings": []
+    },
+    {
+      "id": "38-Ayden Lim",
+      "name": "Ayden Lim",
+      "rank": 38,
+      "rating": 1768,
+      "points": 0,
+      "state": "",
+      "school": "NYSASM",
+      "pairings": []
+    },
+    {
+      "id": "39-Owen Mak",
+      "name": "Owen Mak",
+      "rank": 39,
+      "rating": 1765,
+      "points": 0,
+      "state": "",
+      "school": "NYNYHC",
+      "pairings": []
+    },
+    {
+      "id": "40-Noah Kaye",
+      "name": "Noah Kaye",
+      "rank": 40,
+      "rating": 1762,
+      "points": 0,
+      "state": "",
+      "school": "NYBKEM",
+      "pairings": []
+    },
+    {
+      "id": "41-Weg Shukla",
+      "name": "Weg Shukla",
+      "rank": 41,
+      "rating": 1749,
+      "points": 0,
+      "state": "",
+      "school": "ORBEWM",
+      "pairings": []
+    },
+    {
+      "id": "42-Aarav Chinara",
+      "name": "Aarav Chinara",
+      "rank": 42,
+      "rating": 1744,
+      "points": 0,
+      "state": "",
+      "school": "PAMEWC",
+      "pairings": []
+    },
+    {
+      "id": "43-Seamus Francis Brady",
+      "name": "Seamus Francis Brady",
+      "rank": 43,
+      "rating": 1741,
+      "points": 0,
+      "state": "",
+      "school": "NYBKEM",
+      "pairings": []
+    },
+    {
+      "id": "44-Nakshwin Mehta",
+      "name": "Nakshwin Mehta",
+      "rank": 44,
+      "rating": 1721,
+      "points": 0,
+      "state": "",
+      "school": "TXCAPE",
+      "pairings": []
+    },
+    {
+      "id": "45-Oliver Chan",
+      "name": "Oliver Chan",
+      "rank": 45,
+      "rating": 1703,
+      "points": 0,
+      "state": "",
+      "school": "NYBXET",
+      "pairings": []
+    },
+    {
+      "id": "46-Addison Baumstark",
+      "name": "Addison Baumstark",
+      "rank": 46,
+      "rating": 1697,
+      "points": 0,
+      "state": "",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "47-Avery Goodrich",
+      "name": "Avery Goodrich",
+      "rank": 47,
+      "rating": 1693,
+      "points": 0,
+      "state": "",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "48-Shlok Kaushik",
+      "name": "Shlok Kaushik",
+      "rank": 48,
+      "rating": 1680,
+      "points": 0,
+      "state": "",
+      "school": "NCCOHR",
+      "pairings": []
+    },
+    {
+      "id": "49-Zhong Rui Zachary Zheng",
+      "name": "Zhong Rui Zachary Zheng",
+      "rank": 49,
+      "rating": 1674,
+      "points": 0,
+      "state": "",
+      "school": "CACYCM",
+      "pairings": []
+    },
+    {
+      "id": "50-Aadi Doshi",
+      "name": "Aadi Doshi",
+      "rank": 50,
+      "rating": 1672,
+      "points": 0,
+      "state": "",
+      "school": "NYNYDT",
+      "pairings": []
+    }
+  ],
+  "sectionName": "6th Grade Championship",
+  "pairings": {}
+}

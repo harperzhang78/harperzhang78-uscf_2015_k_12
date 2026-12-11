@@ -31,14 +31,44 @@ test('writes stable filenames and frontend-compatible data', async t => {
   assert.equal(await readFile(path.join(dir, 'section-2.json'), 'utf8'), before);
 });
 
-test('preserves all old files on empty, blocked, malformed or partially failed scrapes', async t => {
+test('warns and writes standings with empty pairings before the tournament starts', async t => {
+  const dir = await directory(t);
+  const warn = t.mock.method(console, 'warn', () => {});
+  await scrapeData(async url => url.includes('PAIRINGS') ? '<div class="crosstable"></div>' : load(url), dir);
+  assert.deepEqual((await readdir(dir)).sort(), ['section-2.json', 'sections.json']);
+  const data = JSON.parse(await readFile(path.join(dir, 'section-2.json'), 'utf8'));
+  assert.equal(data.players[0].name, 'Jane');
+  assert.equal(data.sectionName, 'Grade 2');
+  assert.deepEqual(data.pairings, {});
+  assert.equal(warn.mock.callCount(), 1);
+  assert.match(warn.mock.calls[0].arguments[0], /No pairings parsed for section 2; continuing with empty pairings/);
+});
+
+test('warns and skips empty standings while continuing to scrape other sections', async t => {
+  const dir = await directory(t);
+  const warn = t.mock.method(console, 'warn', () => {});
+  await scrapeData(async url => {
+    if (url === BASE_URL) return '<a href="?page=STANDINGS&xsection=ffc">Friends &amp; Family</a>' + index;
+    if (url.includes('xsection=ffc')) {
+      assert.ok(url.includes('STANDINGS'), 'should not fetch pairings for an empty section');
+      return '<html>No standings yet</html>';
+    }
+    return load(url);
+  }, dir);
+  assert.deepEqual((await readdir(dir)).sort(), ['section-2.json', 'sections.json']);
+  const data = JSON.parse(await readFile(path.join(dir, 'section-2.json'), 'utf8'));
+  assert.equal(data.players[0].name, 'Jane');
+  assert.equal(warn.mock.callCount(), 1);
+  assert.match(warn.mock.calls[0].arguments[0], /No standings parsed for section ffc; skipping section/);
+});
+
+test('preserves all old files on sections list failure or partially failed scrapes', async t => {
   const dir = await directory(t);
   await writeFile(path.join(dir, 'sections.json'), 'old index');
   await writeFile(path.join(dir, 'section-2.json'), 'old detail');
   const loaders = [
     async () => '<title>Just a moment</title>',
-    async (url: string) => url === BASE_URL ? index : '<html>Unexpected report</html>',
-    async (url: string) => url.includes('PAIRINGS') ? '<pre>No pairings</pre>' : load(url),
+    async () => '<html>Unexpected report</html>',
     async (url: string) => {
       if (url === BASE_URL) return index + '<a href="?page=STANDINGS&xsection=3">Grade 3</a>';
       if (url.includes('xsection=3')) throw new Error('upstream unavailable');
