@@ -189,10 +189,41 @@ export function parseStandings(html: string): Player[] {
       const name = field(/^(name|player)$/i);
       const rank = parseInt(field(/^(no\.?|rank|pos\.?|#)$/i));
       if (!name || !Number.isFinite(rank)) return;
-      players.push({ id: `${rank}-${name}`, name, rank,
+      const pairings: Pairing[] = [];
+      headers.forEach((header, index) => {
+        const round = header.match(/^rd\s*(\d+)$/i);
+        const code = cells[index] || '';
+        if (!round || !code) return;
+        let opponentId = '';
+        let color: Pairing['color'] = 'W';
+        let result: Pairing['result'] = 'Pending';
+        const match = code.match(/^([A-Z])\s*(\d+)([wb])?$/i);
+        if (match) {
+          opponentId = match[2];
+          color = match[3]?.toLowerCase() === 'b' ? 'B' : 'W';
+          const outcome = match[1].toUpperCase();
+          if (outcome === 'W' || outcome === 'L' || outcome === 'D') result = outcome;
+          else if (outcome === 'X') result = 'W';
+          else if (outcome === 'F') result = 'L';
+        } else if (code === '-B-') {
+          result = 'W'; opponentId = 'Bye';
+        } else if (code === '-H-') {
+          result = 'D'; opponentId = 'Half-Pt Bye';
+        }
+        pairings.push({
+          round: parseInt(round[1]),
+          opponentName: opponentId ? `Opponent #${opponentId}` : 'Unknown',
+          opponentRating: 0, color, result, rawResult: code, board: 0,
+        });
+      });
+      const player: Player & { grade: string } = {
+        id: field(/^(id|us\s*chess\s*id|uscf\s*id)$/i) || `${rank}-${name}`, name, rank,
+        grade: field(/^(grade|gr\.?)$/i),
         rating: parseInt(field(/^(rate|rating|rtng)$/i)) || 0,
-        points: parseFloat(field(/^(pts|points|score)$/i)) || 0,
-        state: field(/^(st|state)$/i), school: field(/^(team|school)$/i), pairings: [] });
+        points: parseFloat(field(/^total$/i) || field(/^(pts|points|score)$/i)) || 0,
+        state: field(/^(st|state)$/i), school: field(/^(team|school)$/i), pairings,
+      };
+      players.push(player);
     });
   });
   return players;
