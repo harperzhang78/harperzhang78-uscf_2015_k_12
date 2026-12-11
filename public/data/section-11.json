@@ -499,6 +499,436 @@
       "state": "FL",
       "school": "FLORWR",
       "pairings": []
+    },
+    {
+      "id": "51-Sarantis, Dimitri Lombardo",
+      "name": "Sarantis, Dimitri Lombardo",
+      "rank": 51,
+      "rating": 1436,
+      "points": 0,
+      "state": "NH",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "52-Andrews, Omari",
+      "name": "Andrews, Omari",
+      "rank": 52,
+      "rating": 1429,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAAS",
+      "pairings": []
+    },
+    {
+      "id": "53-Lin, Junxi",
+      "name": "Lin, Junxi",
+      "rank": 53,
+      "rating": 1404,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "54-Del Busto, Adam",
+      "name": "Del Busto, Adam",
+      "rank": 54,
+      "rating": 1383,
+      "points": 0,
+      "state": "FL",
+      "school": "FLDODS",
+      "pairings": []
+    },
+    {
+      "id": "55-Bello, Evan",
+      "name": "Bello, Evan",
+      "rank": 55,
+      "rating": 1275,
+      "points": 0,
+      "state": "FL",
+      "school": "FLDODS",
+      "pairings": []
+    },
+    {
+      "id": "56-Bahl, Pranika",
+      "name": "Bahl, Pranika",
+      "rank": 56,
+      "rating": 1260,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCAPH",
+      "pairings": []
+    },
+    {
+      "id": "57-Jiang, Catherine",
+      "name": "Jiang, Catherine",
+      "rank": 57,
+      "rating": 1253,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIZM",
+      "pairings": []
+    },
+    {
+      "id": "58-Liro, Rowan",
+      "name": "Liro, Rowan",
+      "rank": 58,
+      "rating": 1240,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICR",
+      "pairings": []
+    },
+    {
+      "id": "59-Hidalgo, Juan Antonio",
+      "name": "Hidalgo, Juan Antonio",
+      "rank": 59,
+      "rating": 1233,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHGHG",
+      "pairings": []
+    },
+    {
+      "id": "60-Brown, Samuel",
+      "name": "Brown, Samuel",
+      "rank": 60,
+      "rating": 1210,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "61-Morales, Kahla",
+      "name": "Morales, Kahla",
+      "rank": 61,
+      "rating": 1190,
+      "points": 0,
+      "state": "FL",
+      "school": "FLDODS",
+      "pairings": []
+    },
+    {
+      "id": "62-Carrasco, Derek",
+      "name": "Carrasco, Derek",
+      "rank": 62,
+      "rating": 1180,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAML",
+      "pairings": []
+    },
+    {
+      "id": "63-Khanna, Tajes",
+      "name": "Khanna, Tajes",
+      "rank": 63,
+      "rating": 1139,
+      "points": 0,
+      "state": "NH",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "64-Ielizarov, Alexander",
+      "name": "Ielizarov, Alexander",
+      "rank": 64,
+      "rating": 1058,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
+    },
+    {
+      "id": "65-Cohen, Matias",
+      "name": "Cohen, Matias",
+      "rank": 65,
+      "rating": 1013,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
+    },
+    {
+      "id": "66-Alvarez, Xavier",
+      "name": "Alvarez, Xavier",
+      "rank": 66,
+      "rating": 1007,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "67-Puritz, Raphael",
+      "name": "Puritz, Raphael",
+      "rank": 67,
+      "rating": 997,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIZM",
+      "pairings": []
+    },
+    {
+      "id": "68-Tiansay, Colton",
+      "name": "Tiansay, Colton",
+      "rank": 68,
+      "rating": 956,
+      "points": 0,
+      "state": "FL",
+      "school": "FLLNOO",
+      "pairings": []
+    },
+    {
+      "id": "69-Bratslavsky, Iosyf",
+      "name": "Bratslavsky, Iosyf",
+      "rank": 69,
+      "rating": 954,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": []
+    },
+    {
+      "id": "70-Tellez, Guillermo",
+      "name": "Tellez, Guillermo",
+      "rank": 70,
+      "rating": 896,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "71-Smith, Kiefer",
+      "name": "Smith, Kiefer",
+      "rank": 71,
+      "rating": 894,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORFV",
+      "pairings": []
+    },
+    {
+      "id": "72-Contreras, Victor",
+      "name": "Contreras, Victor",
+      "rank": 72,
+      "rating": 874,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMC",
+      "pairings": []
+    },
+    {
+      "id": "73-Armenteros, Enmanuel",
+      "name": "Armenteros, Enmanuel",
+      "rank": 73,
+      "rating": 852,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAIP",
+      "pairings": []
+    },
+    {
+      "id": "74-Romero-Romero, Joshua",
+      "name": "Romero-Romero, Joshua",
+      "rank": 74,
+      "rating": 787,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": []
+    },
+    {
+      "id": "75-Orendorff, Stephen",
+      "name": "Orendorff, Stephen",
+      "rank": 75,
+      "rating": 780,
+      "points": 0,
+      "state": "OR",
+      "school": "ORMZSJ",
+      "pairings": []
+    },
+    {
+      "id": "76-Revuluri, Karthik",
+      "name": "Revuluri, Karthik",
+      "rank": 76,
+      "rating": 772,
+      "points": 0,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": []
+    },
+    {
+      "id": "77-Hernandez, JoseLuis",
+      "name": "Hernandez, JoseLuis",
+      "rank": 77,
+      "rating": 733,
+      "points": 0,
+      "state": "FL",
+      "school": "FLCTCH",
+      "pairings": []
+    },
+    {
+      "id": "78-Efraim, Yahli",
+      "name": "Efraim, Yahli",
+      "rank": 78,
+      "rating": 711,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "79-Ascension, Derek",
+      "name": "Ascension, Derek",
+      "rank": 79,
+      "rating": 688,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHAML",
+      "pairings": []
+    },
+    {
+      "id": "80-Abad, Alexander",
+      "name": "Abad, Alexander",
+      "rank": 80,
+      "rating": 629,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMC",
+      "pairings": []
+    },
+    {
+      "id": "81-Arias Pinto, Anthony",
+      "name": "Arias Pinto, Anthony",
+      "rank": 81,
+      "rating": 579,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHGHG",
+      "pairings": []
+    },
+    {
+      "id": "82-Sabater, Sebastian",
+      "name": "Sabater, Sebastian",
+      "rank": 82,
+      "rating": 565,
+      "points": 0,
+      "state": "FL",
+      "school": "FLHGHG",
+      "pairings": []
+    },
+    {
+      "id": "83-Montiel, Maria",
+      "name": "Montiel, Maria",
+      "rank": 83,
+      "rating": 247,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMC",
+      "pairings": []
+    },
+    {
+      "id": "84-Moreno, Karoll",
+      "name": "Moreno, Karoll",
+      "rank": 84,
+      "rating": 111,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "85-Laird, Sunny",
+      "name": "Laird, Sunny",
+      "rank": 85,
+      "rating": 109,
+      "points": 0,
+      "state": "FL",
+      "school": "FLCTCH",
+      "pairings": []
+    },
+    {
+      "id": "86-Batlemento, Marc",
+      "name": "Batlemento, Marc",
+      "rank": 86,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORLN",
+      "pairings": []
+    },
+    {
+      "id": "87-Castellano, Angel",
+      "name": "Castellano, Angel",
+      "rank": 87,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "88-Castro-Tzunux, Juan",
+      "name": "Castro-Tzunux, Juan",
+      "rank": 88,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "89-Flores, Dana",
+      "name": "Flores, Dana",
+      "rank": 89,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "90-Pallala, Hema",
+      "name": "Pallala, Hema",
+      "rank": 90,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORLN",
+      "pairings": []
+    },
+    {
+      "id": "91-Salgado, Allison",
+      "name": "Salgado, Allison",
+      "rank": 91,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "92-Vernet, Areyanna",
+      "name": "Vernet, Areyanna",
+      "rank": 92,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMINM",
+      "pairings": []
+    },
+    {
+      "id": "93-Zabala, Sophia",
+      "name": "Zabala, Sophia",
+      "rank": 93,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
     }
   ],
   "sectionName": "11th Grade Championship",

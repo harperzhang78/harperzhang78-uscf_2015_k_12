@@ -499,6 +499,326 @@
       "state": "NY",
       "school": "NYNYSH",
       "pairings": []
+    },
+    {
+      "id": "51-Sophia Christina Pelayo",
+      "name": "Sophia Christina Pelayo",
+      "rank": 51,
+      "rating": 979,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
+    },
+    {
+      "id": "52-Paras Cherukuri",
+      "name": "Paras Cherukuri",
+      "rank": 52,
+      "rating": 1375,
+      "points": 0,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": []
+    },
+    {
+      "id": "53-Kushal Rajiv",
+      "name": "Kushal Rajiv",
+      "rank": 53,
+      "rating": 1454,
+      "points": 0,
+      "state": "CA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "54-Cristhian Osorio",
+      "name": "Cristhian Osorio",
+      "rank": 54,
+      "rating": 1376,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "55-Bryan Ayala",
+      "name": "Bryan Ayala",
+      "rank": 55,
+      "rating": 852,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "56-David Shen",
+      "name": "David Shen",
+      "rank": 56,
+      "rating": 1820,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "57-Zohirshoh Shodmonqulov",
+      "name": "Zohirshoh Shodmonqulov",
+      "rank": 57,
+      "rating": 1105,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": []
+    },
+    {
+      "id": "58-Khanh Doan Vo Pham",
+      "name": "Khanh Doan Vo Pham",
+      "rank": 58,
+      "rating": 218,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "59-Agrim Kumar",
+      "name": "Agrim Kumar",
+      "rank": 59,
+      "rating": 1969,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJASC",
+      "pairings": []
+    },
+    {
+      "id": "60-Xavier Bruni",
+      "name": "Xavier Bruni",
+      "rank": 60,
+      "rating": 2106,
+      "points": 0,
+      "state": "AL",
+      "school": "ALMABJ",
+      "pairings": []
+    },
+    {
+      "id": "61-Jolie Huang",
+      "name": "Jolie Huang",
+      "rank": 61,
+      "rating": 2019,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAFS",
+      "pairings": []
+    },
+    {
+      "id": "62-Sudeep Vadderaju",
+      "name": "Sudeep Vadderaju",
+      "rank": 62,
+      "rating": 2161,
+      "points": 0,
+      "state": "MO",
+      "school": "MOCEMS",
+      "pairings": []
+    },
+    {
+      "id": "63-Advait Nair",
+      "name": "Advait Nair",
+      "rank": 63,
+      "rating": 2133,
+      "points": 0,
+      "state": "FL",
+      "school": "FLPVAD",
+      "pairings": []
+    },
+    {
+      "id": "64-FM Logan C Shafer",
+      "name": "FM Logan C Shafer",
+      "rank": 64,
+      "rating": 2381,
+      "points": 0,
+      "state": "TX",
+      "school": "TXWAHM",
+      "pairings": []
+    },
+    {
+      "id": "65-Aiden Charles Bryan",
+      "name": "Aiden Charles Bryan",
+      "rank": 65,
+      "rating": 439,
+      "points": 0,
+      "state": "FL",
+      "school": "FLCTCH",
+      "pairings": []
+    },
+    {
+      "id": "66-Aiden Teitelman",
+      "name": "Aiden Teitelman",
+      "rank": 66,
+      "rating": 2014,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "67-Miguel Flores",
+      "name": "Miguel Flores",
+      "rank": 67,
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": []
+    },
+    {
+      "id": "68-FM Ronen Wilson",
+      "name": "FM Ronen Wilson",
+      "rank": 68,
+      "rating": 2294,
+      "points": 0,
+      "state": "VA",
+      "school": "VAASBW",
+      "pairings": []
+    },
+    {
+      "id": "69-Neil Harit",
+      "name": "Neil Harit",
+      "rank": 69,
+      "rating": 1973,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCAAK",
+      "pairings": []
+    },
+    {
+      "id": "70-Kory Chen",
+      "name": "Kory Chen",
+      "rank": 70,
+      "rating": 1845,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "71-Anikait Gollakoti",
+      "name": "Anikait Gollakoti",
+      "rank": 71,
+      "rating": 1296,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORLN",
+      "pairings": []
+    },
+    {
+      "id": "72-Aziz Abdijalilov",
+      "name": "Aziz Abdijalilov",
+      "rank": 72,
+      "rating": 1763,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKBT",
+      "pairings": []
+    },
+    {
+      "id": "73-WIM Chloe Gaw",
+      "name": "WIM Chloe Gaw",
+      "rank": 73,
+      "rating": 2185,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCL",
+      "pairings": []
+    },
+    {
+      "id": "74-Jayden Chan",
+      "name": "Jayden Chan",
+      "rank": 74,
+      "rating": 1910,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBXBH",
+      "pairings": []
+    },
+    {
+      "id": "75-Noah Gillston",
+      "name": "Noah Gillston",
+      "rank": 75,
+      "rating": 1876,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYFS",
+      "pairings": []
+    },
+    {
+      "id": "76-Noah Alves",
+      "name": "Noah Alves",
+      "rank": 76,
+      "rating": 879,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
+    },
+    {
+      "id": "77-Kaiden Taing",
+      "name": "Kaiden Taing",
+      "rank": 77,
+      "rating": 1450,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWIWP",
+      "pairings": []
+    },
+    {
+      "id": "78-Oliver Hua",
+      "name": "Oliver Hua",
+      "rank": 78,
+      "rating": 1610,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": []
+    },
+    {
+      "id": "79-William Wang",
+      "name": "William Wang",
+      "rank": 79,
+      "rating": 1934,
+      "points": 0,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": []
+    },
+    {
+      "id": "80-Matheo Francisco Amado",
+      "name": "Matheo Francisco Amado",
+      "rank": 80,
+      "rating": 1042,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
+    },
+    {
+      "id": "81-Hannah Guachiac Tambriz",
+      "name": "Hannah Guachiac Tambriz",
+      "rank": 81,
+      "rating": 968,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": []
+    },
+    {
+      "id": "82-Matvey Alexander Herrera-Amaran",
+      "name": "Matvey Alexander Herrera-Amaran",
+      "rank": 82,
+      "rating": 999,
+      "points": 0,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": []
     }
   ],
   "sectionName": "Section 12",

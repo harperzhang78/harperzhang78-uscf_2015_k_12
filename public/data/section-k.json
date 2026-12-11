@@ -499,6 +499,316 @@
       "state": "NY",
       "school": "NYN2SL",
       "pairings": []
+    },
+    {
+      "id": "51-Vedansh Vellanki",
+      "name": "Vedansh Vellanki",
+      "rank": 51,
+      "rating": 592,
+      "points": 0,
+      "state": "MA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "52-Jensen Smith",
+      "name": "Jensen Smith",
+      "rank": 52,
+      "rating": 501,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "53-Tiyam Ayden Lahiji",
+      "name": "Tiyam Ayden Lahiji",
+      "rank": 53,
+      "rating": 138,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "54-Carabelle Duke",
+      "name": "Carabelle Duke",
+      "rank": 54,
+      "rating": 0,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "55-Landon Zenn",
+      "name": "Landon Zenn",
+      "rank": 55,
+      "rating": 540,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICN",
+      "pairings": []
+    },
+    {
+      "id": "56-Armaan Gulati",
+      "name": "Armaan Gulati",
+      "rank": 56,
+      "rating": 1133,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJRECH",
+      "pairings": []
+    },
+    {
+      "id": "57-Nico Yee",
+      "name": "Nico Yee",
+      "rank": 57,
+      "rating": 731,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": []
+    },
+    {
+      "id": "58-Ethan Momin",
+      "name": "Ethan Momin",
+      "rank": 58,
+      "rating": 106,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "59-Max Chen",
+      "name": "Max Chen",
+      "rank": 59,
+      "rating": 0,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY41",
+      "pairings": []
+    },
+    {
+      "id": "60-Akash Vemulapally",
+      "name": "Akash Vemulapally",
+      "rank": 60,
+      "rating": 125,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRGR",
+      "pairings": []
+    },
+    {
+      "id": "61-Govindh Manavasi",
+      "name": "Govindh Manavasi",
+      "rank": 61,
+      "rating": 0,
+      "points": 0,
+      "state": "TX",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "62-Hanun Assogba",
+      "name": "Hanun Assogba",
+      "rank": 62,
+      "rating": 126,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2H2",
+      "pairings": []
+    },
+    {
+      "id": "63-Jaryl Tee",
+      "name": "Jaryl Tee",
+      "rank": 63,
+      "rating": 754,
+      "points": 0,
+      "state": "CA",
+      "school": "CARCOA",
+      "pairings": []
+    },
+    {
+      "id": "64-Mira Yang",
+      "name": "Mira Yang",
+      "rank": 64,
+      "rating": 0,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "65-Maximilian Hagouel",
+      "name": "Maximilian Hagouel",
+      "rank": 65,
+      "rating": 117,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY06",
+      "pairings": []
+    },
+    {
+      "id": "66-Riaan Rohan Chowlkar",
+      "name": "Riaan Rohan Chowlkar",
+      "rank": 66,
+      "rating": 755,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIAA",
+      "pairings": []
+    },
+    {
+      "id": "67-Eitan Ives",
+      "name": "Eitan Ives",
+      "rank": 67,
+      "rating": 575,
+      "points": 0,
+      "state": "FL",
+      "school": "FLGAOH",
+      "pairings": []
+    },
+    {
+      "id": "68-Oliver Pham",
+      "name": "Oliver Pham",
+      "rank": 68,
+      "rating": 399,
+      "points": 0,
+      "state": "WA",
+      "school": "WAVABF",
+      "pairings": []
+    },
+    {
+      "id": "69-Owen Wright Jones",
+      "name": "Owen Wright Jones",
+      "rank": 69,
+      "rating": 354,
+      "points": 0,
+      "state": "NY",
+      "school": "NYB2TP",
+      "pairings": []
+    },
+    {
+      "id": "70-Noor Bhandari",
+      "name": "Noor Bhandari",
+      "rank": 70,
+      "rating": 109,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "71-Emma Lucia Alanis",
+      "name": "Emma Lucia Alanis",
+      "rank": 71,
+      "rating": 279,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYIE",
+      "pairings": []
+    },
+    {
+      "id": "72-Leon M Palsson",
+      "name": "Leon M Palsson",
+      "rank": 72,
+      "rating": 329,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "73-Edward Hong",
+      "name": "Edward Hong",
+      "rank": 73,
+      "rating": 624,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "74-Yilai Jiang",
+      "name": "Yilai Jiang",
+      "rank": 74,
+      "rating": 309,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "75-Nathan Ing",
+      "name": "Nathan Ing",
+      "rank": 75,
+      "rating": 703,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRWH",
+      "pairings": []
+    },
+    {
+      "id": "76-Eartha Wang",
+      "name": "Eartha Wang",
+      "rank": 76,
+      "rating": 106,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "77-Hanan Assogba",
+      "name": "Hanan Assogba",
+      "rank": 77,
+      "rating": 246,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2H2",
+      "pairings": []
+    },
+    {
+      "id": "78-Himantika Bandaru",
+      "name": "Himantika Bandaru",
+      "rank": 78,
+      "rating": 264,
+      "points": 0,
+      "state": "FL",
+      "school": "FLSAMO",
+      "pairings": []
+    },
+    {
+      "id": "79-Julian J Wang",
+      "name": "Julian J Wang",
+      "rank": 79,
+      "rating": 719,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "80-Amutha Yaazhini Muthoo",
+      "name": "Amutha Yaazhini Muthoo",
+      "rank": 80,
+      "rating": 0,
+      "points": 0,
+      "state": "TX",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "81-Anay Patel",
+      "name": "Anay Patel",
+      "rank": 81,
+      "rating": 271,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
     }
   ],
   "sectionName": "Kindergarten Championship",

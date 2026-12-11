@@ -499,6 +499,1466 @@
       "state": "SC",
       "school": "SCTCGH",
       "pairings": []
+    },
+    {
+      "id": "51-Jack Tang",
+      "name": "Jack Tang",
+      "rank": 51,
+      "rating": 1789,
+      "points": 0,
+      "state": "MO",
+      "school": "MOSLCY",
+      "pairings": []
+    },
+    {
+      "id": "52-Dylan Lam",
+      "name": "Dylan Lam",
+      "rank": 52,
+      "rating": 1661,
+      "points": 0,
+      "state": "NY",
+      "school": "NYQNIG",
+      "pairings": []
+    },
+    {
+      "id": "53-Anbu Chezhiyan Muthoo",
+      "name": "Anbu Chezhiyan Muthoo",
+      "rank": 53,
+      "rating": 1605,
+      "points": 0,
+      "state": "TX",
+      "school": "TXIRBP",
+      "pairings": []
+    },
+    {
+      "id": "54-Aaron Shin-Chen Tsai",
+      "name": "Aaron Shin-Chen Tsai",
+      "rank": 54,
+      "rating": 1466,
+      "points": 0,
+      "state": "NC",
+      "school": "NCAPSM",
+      "pairings": []
+    },
+    {
+      "id": "55-Jayaditya Reddy Pittu",
+      "name": "Jayaditya Reddy Pittu",
+      "rank": 55,
+      "rating": 1875,
+      "points": 0,
+      "state": "SC",
+      "school": "SCILHA",
+      "pairings": []
+    },
+    {
+      "id": "56-Avery Goodrich",
+      "name": "Avery Goodrich",
+      "rank": 56,
+      "rating": 1693,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYDT",
+      "pairings": []
+    },
+    {
+      "id": "57-Mark Xu",
+      "name": "Mark Xu",
+      "rank": 57,
+      "rating": 1693,
+      "points": 0,
+      "state": "NJ",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "58-Beckett Houston Lasch",
+      "name": "Beckett Houston Lasch",
+      "rank": 58,
+      "rating": 1695,
+      "points": 0,
+      "state": "TX",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "59-Vyshnav Shathishkumar",
+      "name": "Vyshnav Shathishkumar",
+      "rank": 59,
+      "rating": 1570,
+      "points": 0,
+      "state": "TX",
+      "school": "TXDLU4",
+      "pairings": []
+    },
+    {
+      "id": "60-Edison Kean Chen",
+      "name": "Edison Kean Chen",
+      "rank": 60,
+      "rating": 1473,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY59",
+      "pairings": []
+    },
+    {
+      "id": "61-Rihaan Rahul",
+      "name": "Rihaan Rahul",
+      "rank": 61,
+      "rating": 1695,
+      "points": 0,
+      "state": "OR",
+      "school": "ORPRSO",
+      "pairings": []
+    },
+    {
+      "id": "62-Rihaan Gopinathan",
+      "name": "Rihaan Gopinathan",
+      "rank": 62,
+      "rating": 1469,
+      "points": 0,
+      "state": "FL",
+      "school": "FLTMBR",
+      "pairings": []
+    },
+    {
+      "id": "63-Azariah Chen",
+      "name": "Azariah Chen",
+      "rank": 63,
+      "rating": 1645,
+      "points": 0,
+      "state": "CA",
+      "school": "CAZEMK",
+      "pairings": []
+    },
+    {
+      "id": "64-David Jette",
+      "name": "David Jette",
+      "rank": 64,
+      "rating": 1657,
+      "points": 0,
+      "state": "MA",
+      "school": "MAARMN",
+      "pairings": []
+    },
+    {
+      "id": "65-Jacob Brandon Vassiliev",
+      "name": "Jacob Brandon Vassiliev",
+      "rank": 65,
+      "rating": 1769,
+      "points": 0,
+      "state": "FL",
+      "school": "FLODWM",
+      "pairings": []
+    },
+    {
+      "id": "66-Amey Bhat",
+      "name": "Amey Bhat",
+      "rank": 66,
+      "rating": 1635,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJPOPC",
+      "pairings": []
+    },
+    {
+      "id": "67-Weili Wen",
+      "name": "Weili Wen",
+      "rank": 67,
+      "rating": 1491,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "68-Prateek C Karanam",
+      "name": "Prateek C Karanam",
+      "rank": 68,
+      "rating": 1599,
+      "points": 0,
+      "state": "NY",
+      "school": "NYSTHB",
+      "pairings": []
+    },
+    {
+      "id": "69-Zayn Shanmuganathan",
+      "name": "Zayn Shanmuganathan",
+      "rank": 69,
+      "rating": 1484,
+      "points": 0,
+      "state": "TX",
+      "school": "TXAUAI",
+      "pairings": []
+    },
+    {
+      "id": "70-Maximus A Phillips",
+      "name": "Maximus A Phillips",
+      "rank": 70,
+      "rating": 1704,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY33",
+      "pairings": []
+    },
+    {
+      "id": "71-Rohan Sehgal",
+      "name": "Rohan Sehgal",
+      "rank": 71,
+      "rating": 1817,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "72-Krishna Chaitanya Santhosh Kumar",
+      "name": "Krishna Chaitanya Santhosh Kumar",
+      "rank": 72,
+      "rating": 1634,
+      "points": 0,
+      "state": "MA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "73-George Lucas Yeh",
+      "name": "George Lucas Yeh",
+      "rank": 73,
+      "rating": 1434,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "74-Anastasia Keck",
+      "name": "Anastasia Keck",
+      "rank": 74,
+      "rating": 1312,
+      "points": 0,
+      "state": "MO",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "75-Teddy Mazur",
+      "name": "Teddy Mazur",
+      "rank": 75,
+      "rating": 1516,
+      "points": 0,
+      "state": "MO",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "76-Lev Leonidovich Loginov",
+      "name": "Lev Leonidovich Loginov",
+      "rank": 76,
+      "rating": 1459,
+      "points": 0,
+      "state": "AL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "77-Bo-Yuan Nathan Wang",
+      "name": "Bo-Yuan Nathan Wang",
+      "rank": 77,
+      "rating": 1641,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJMTOK",
+      "pairings": []
+    },
+    {
+      "id": "78-Jonathan Katz",
+      "name": "Jonathan Katz",
+      "rank": 78,
+      "rating": 1610,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "79-Nakshwin Mehta",
+      "name": "Nakshwin Mehta",
+      "rank": 79,
+      "rating": 1721,
+      "points": 0,
+      "state": "TX",
+      "school": "TXCAPE",
+      "pairings": []
+    },
+    {
+      "id": "80-Dario Neshvadian",
+      "name": "Dario Neshvadian",
+      "rank": 80,
+      "rating": 1700,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMITN",
+      "pairings": []
+    },
+    {
+      "id": "81-Raphael X Martinez-Villar",
+      "name": "Raphael X Martinez-Villar",
+      "rank": 81,
+      "rating": 1719,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY09",
+      "pairings": []
+    },
+    {
+      "id": "82-Reed Shlisky",
+      "name": "Reed Shlisky",
+      "rank": 82,
+      "rating": 1785,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYEM",
+      "pairings": []
+    },
+    {
+      "id": "83-Julien Kulla",
+      "name": "Julien Kulla",
+      "rank": 83,
+      "rating": 1413,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "84-Ajay Beuria Sreenivasan",
+      "name": "Ajay Beuria Sreenivasan",
+      "rank": 84,
+      "rating": 1819,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTR",
+      "pairings": []
+    },
+    {
+      "id": "85-Viaan Bahl",
+      "name": "Viaan Bahl",
+      "rank": 85,
+      "rating": 1424,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCASU",
+      "pairings": []
+    },
+    {
+      "id": "86-Vidhaath Sasisekar",
+      "name": "Vidhaath Sasisekar",
+      "rank": 86,
+      "rating": 1493,
+      "points": 0,
+      "state": "GA",
+      "school": "GACUNH",
+      "pairings": []
+    },
+    {
+      "id": "87-Dhanvanth Prem Kumar",
+      "name": "Dhanvanth Prem Kumar",
+      "rank": 87,
+      "rating": 1575,
+      "points": 0,
+      "state": "MA",
+      "school": "MALOPM",
+      "pairings": []
+    },
+    {
+      "id": "88-Ethan Zhou",
+      "name": "Ethan Zhou",
+      "rank": 88,
+      "rating": 1542,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "89-Shourya Meka",
+      "name": "Shourya Meka",
+      "rank": 89,
+      "rating": 1410,
+      "points": 0,
+      "state": "CA",
+      "school": "CAC3SH",
+      "pairings": []
+    },
+    {
+      "id": "90-Yitian Zhou-Ma",
+      "name": "Yitian Zhou-Ma",
+      "rank": 90,
+      "rating": 1471,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "91-Nolan Gray",
+      "name": "Nolan Gray",
+      "rank": 91,
+      "rating": 1169,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJAJL",
+      "pairings": []
+    },
+    {
+      "id": "92-Vihaandev Vignesh",
+      "name": "Vihaandev Vignesh",
+      "rank": 92,
+      "rating": 1501,
+      "points": 0,
+      "state": "NC",
+      "school": "NCAPWC",
+      "pairings": []
+    },
+    {
+      "id": "93-Henry Honstein",
+      "name": "Henry Honstein",
+      "rank": 93,
+      "rating": 1603,
+      "points": 0,
+      "state": "NY",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "94-Andrew Thomas Deutsch",
+      "name": "Andrew Thomas Deutsch",
+      "rank": 94,
+      "rating": 1485,
+      "points": 0,
+      "state": "CA",
+      "school": "CAL2LU",
+      "pairings": []
+    },
+    {
+      "id": "95-Alexander J Mathew",
+      "name": "Alexander J Mathew",
+      "rank": 95,
+      "rating": 1049,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWCMN",
+      "pairings": []
+    },
+    {
+      "id": "96-Charles X Don",
+      "name": "Charles X Don",
+      "rank": 96,
+      "rating": 1268,
+      "points": 0,
+      "state": "NJ",
+      "school": "NYN2NM",
+      "pairings": []
+    },
+    {
+      "id": "97-Swathi Praveen",
+      "name": "Swathi Praveen",
+      "rank": 97,
+      "rating": 1207,
+      "points": 0,
+      "state": "NC",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "98-Sebastian Knight Varma",
+      "name": "Sebastian Knight Varma",
+      "rank": 98,
+      "rating": 1255,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRWH",
+      "pairings": []
+    },
+    {
+      "id": "99-Ethan Lee BLATT",
+      "name": "Ethan Lee BLATT",
+      "rank": 99,
+      "rating": 1357,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "100-Rishabh Chanda",
+      "name": "Rishabh Chanda",
+      "rank": 100,
+      "rating": 1422,
+      "points": 0,
+      "state": "WA",
+      "school": "WABEBA",
+      "pairings": []
+    },
+    {
+      "id": "101-Jacob Mishuris",
+      "name": "Jacob Mishuris",
+      "rank": 101,
+      "rating": 1476,
+      "points": 0,
+      "state": "MA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "102-Vihaan Rahul",
+      "name": "Vihaan Rahul",
+      "rank": 102,
+      "rating": 1336,
+      "points": 0,
+      "state": "OR",
+      "school": "ORPRSO",
+      "pairings": []
+    },
+    {
+      "id": "103-Ethan Rubinstein",
+      "name": "Ethan Rubinstein",
+      "rank": 103,
+      "rating": 1561,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYTY",
+      "pairings": []
+    },
+    {
+      "id": "104-Benjamin Brovman",
+      "name": "Benjamin Brovman",
+      "rank": 104,
+      "rating": 1338,
+      "points": 0,
+      "state": "FL",
+      "school": "FLPLAH",
+      "pairings": []
+    },
+    {
+      "id": "105-Abhiram Maddela",
+      "name": "Abhiram Maddela",
+      "rank": 105,
+      "rating": 1127,
+      "points": 0,
+      "state": "IN",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "106-Sriya Pradeep",
+      "name": "Sriya Pradeep",
+      "rank": 106,
+      "rating": 1106,
+      "points": 0,
+      "state": "NC",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "107-Varun Raval",
+      "name": "Varun Raval",
+      "rank": 107,
+      "rating": 936,
+      "points": 0,
+      "state": "AL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "108-Aryan Pande",
+      "name": "Aryan Pande",
+      "rank": 108,
+      "rating": 1442,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "109-Maxwell Hu",
+      "name": "Maxwell Hu",
+      "rank": 109,
+      "rating": 895,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "110-Aidan Lin",
+      "name": "Aidan Lin",
+      "rank": 110,
+      "rating": 1410,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "111-Joshua Mathews George",
+      "name": "Joshua Mathews George",
+      "rank": 111,
+      "rating": 1401,
+      "points": 0,
+      "state": "NC",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "112-Aariv Hase",
+      "name": "Aariv Hase",
+      "rank": 112,
+      "rating": 1088,
+      "points": 0,
+      "state": "CA",
+      "school": "CASZBS",
+      "pairings": []
+    },
+    {
+      "id": "113-Sloane Beth Murphy",
+      "name": "Sloane Beth Murphy",
+      "rank": 113,
+      "rating": 1466,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYM2",
+      "pairings": []
+    },
+    {
+      "id": "114-Sakthi Senga Rajasekar",
+      "name": "Sakthi Senga Rajasekar",
+      "rank": 114,
+      "rating": 1147,
+      "points": 0,
+      "state": "SC",
+      "school": "SCFMDB",
+      "pairings": []
+    },
+    {
+      "id": "115-Syed Imam",
+      "name": "Syed Imam",
+      "rank": 115,
+      "rating": 1326,
+      "points": 0,
+      "state": "TX",
+      "school": "TXWYRS",
+      "pairings": []
+    },
+    {
+      "id": "116-Maximus Chesbro",
+      "name": "Maximus Chesbro",
+      "rank": 116,
+      "rating": 1363,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBK31",
+      "pairings": []
+    },
+    {
+      "id": "117-Lorelai X Martinez-Villar",
+      "name": "Lorelai X Martinez-Villar",
+      "rank": 117,
+      "rating": 1113,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY09",
+      "pairings": []
+    },
+    {
+      "id": "118-Samir P Salem",
+      "name": "Samir P Salem",
+      "rank": 118,
+      "rating": 1847,
+      "points": 0,
+      "state": "KY",
+      "school": "KYLVKC",
+      "pairings": []
+    },
+    {
+      "id": "119-Taj Ahluwalia",
+      "name": "Taj Ahluwalia",
+      "rank": 119,
+      "rating": 1252,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRBR",
+      "pairings": []
+    },
+    {
+      "id": "120-Adam Dromy",
+      "name": "Adam Dromy",
+      "rank": 120,
+      "rating": 1436,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "121-Sidharth Srinivasan",
+      "name": "Sidharth Srinivasan",
+      "rank": 121,
+      "rating": 1399,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJLWLI",
+      "pairings": []
+    },
+    {
+      "id": "122-Ethan Metzer",
+      "name": "Ethan Metzer",
+      "rank": 122,
+      "rating": 1360,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "123-Alexander Schain",
+      "name": "Alexander Schain",
+      "rank": 123,
+      "rating": 1074,
+      "points": 0,
+      "state": "NH",
+      "school": "NHBEMI",
+      "pairings": []
+    },
+    {
+      "id": "124-Lila Willow Reynolds",
+      "name": "Lila Willow Reynolds",
+      "rank": 124,
+      "rating": 1440,
+      "points": 0,
+      "state": "NY",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "125-Connie Ye",
+      "name": "Connie Ye",
+      "rank": 125,
+      "rating": 1361,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKBI",
+      "pairings": []
+    },
+    {
+      "id": "126-Isaac Zenn",
+      "name": "Isaac Zenn",
+      "rank": 126,
+      "rating": 960,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICN",
+      "pairings": []
+    },
+    {
+      "id": "127-Ori Raz",
+      "name": "Ori Raz",
+      "rank": 127,
+      "rating": 635,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJPOPC",
+      "pairings": []
+    },
+    {
+      "id": "128-Krishan Dharmaraj",
+      "name": "Krishan Dharmaraj",
+      "rank": 128,
+      "rating": 1148,
+      "points": 0,
+      "state": "SC",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "129-Mustafa Yilanli",
+      "name": "Mustafa Yilanli",
+      "rank": 129,
+      "rating": 763,
+      "points": 0,
+      "state": "OH",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "130-Charles Adelman",
+      "name": "Charles Adelman",
+      "rank": 130,
+      "rating": 1349,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "131-Rhys Dan Yasuda",
+      "name": "Rhys Dan Yasuda",
+      "rank": 131,
+      "rating": 1212,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYP5",
+      "pairings": []
+    },
+    {
+      "id": "132-Theodore Soylemez",
+      "name": "Theodore Soylemez",
+      "rank": 132,
+      "rating": 1345,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWPGR",
+      "pairings": []
+    },
+    {
+      "id": "133-Chloe Yip",
+      "name": "Chloe Yip",
+      "rank": 133,
+      "rating": 1179,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "134-Agastya C Srikanth",
+      "name": "Agastya C Srikanth",
+      "rank": 134,
+      "rating": 1486,
+      "points": 0,
+      "state": "TX",
+      "school": "TXFRTL",
+      "pairings": []
+    },
+    {
+      "id": "135-Anirvin Shrikkanth",
+      "name": "Anirvin Shrikkanth",
+      "rank": 135,
+      "rating": 0,
+      "points": 0,
+      "state": "TX",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "136-Yuvin Charlakola",
+      "name": "Yuvin Charlakola",
+      "rank": 136,
+      "rating": 1278,
+      "points": 0,
+      "state": "GA",
+      "school": "GAALFS",
+      "pairings": []
+    },
+    {
+      "id": "137-Jacob Thomas Vann",
+      "name": "Jacob Thomas Vann",
+      "rank": 137,
+      "rating": 1379,
+      "points": 0,
+      "state": "TN",
+      "school": "TNMIC3",
+      "pairings": []
+    },
+    {
+      "id": "138-Armaan Gulati",
+      "name": "Armaan Gulati",
+      "rank": 138,
+      "rating": 1133,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJRECH",
+      "pairings": []
+    },
+    {
+      "id": "139-Antharya Akarsh",
+      "name": "Antharya Akarsh",
+      "rank": 139,
+      "rating": 1002,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORWC",
+      "pairings": []
+    },
+    {
+      "id": "140-Maisie Bleakley",
+      "name": "Maisie Bleakley",
+      "rank": 140,
+      "rating": 1091,
+      "points": 0,
+      "state": "FL",
+      "school": "FLORAP",
+      "pairings": []
+    },
+    {
+      "id": "141-Ty Parker",
+      "name": "Ty Parker",
+      "rank": 141,
+      "rating": 923,
+      "points": 0,
+      "state": "FL",
+      "school": "FLPGTH",
+      "pairings": []
+    },
+    {
+      "id": "142-Henrik Dashyan",
+      "name": "Henrik Dashyan",
+      "rank": 142,
+      "rating": 777,
+      "points": 0,
+      "state": "FL",
+      "school": "FLJAJC",
+      "pairings": []
+    },
+    {
+      "id": "143-Abhimanyu Meka",
+      "name": "Abhimanyu Meka",
+      "rank": 143,
+      "rating": 851,
+      "points": 0,
+      "state": "CA",
+      "school": "CAC3SH",
+      "pairings": []
+    },
+    {
+      "id": "144-Brandon Lu",
+      "name": "Brandon Lu",
+      "rank": 144,
+      "rating": 594,
+      "points": 0,
+      "state": "CA",
+      "school": "CADUQL",
+      "pairings": []
+    },
+    {
+      "id": "145-Drew Villa Murphy",
+      "name": "Drew Villa Murphy",
+      "rank": 145,
+      "rating": 1238,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "146-Amalia Katz",
+      "name": "Amalia Katz",
+      "rank": 146,
+      "rating": 881,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRS",
+      "pairings": []
+    },
+    {
+      "id": "147-Hedya Kancherla",
+      "name": "Hedya Kancherla",
+      "rank": 147,
+      "rating": 1161,
+      "points": 0,
+      "state": "GA",
+      "school": "GAALMO",
+      "pairings": []
+    },
+    {
+      "id": "148-Melody Zeng",
+      "name": "Melody Zeng",
+      "rank": 148,
+      "rating": 1207,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "149-Graham Shlisky",
+      "name": "Graham Shlisky",
+      "rank": 149,
+      "rating": 1442,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY77",
+      "pairings": []
+    },
+    {
+      "id": "150-Sahaj Samyak Jasani",
+      "name": "Sahaj Samyak Jasani",
+      "rank": 150,
+      "rating": 988,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJJCRD",
+      "pairings": []
+    },
+    {
+      "id": "151-Adhitya Manikandaraam",
+      "name": "Adhitya Manikandaraam",
+      "rank": 151,
+      "rating": 1143,
+      "points": 0,
+      "state": "TX",
+      "school": "TXLBBL",
+      "pairings": []
+    },
+    {
+      "id": "152-Aarush Samant",
+      "name": "Aarush Samant",
+      "rank": 152,
+      "rating": 1383,
+      "points": 0,
+      "state": "TX",
+      "school": "TXGEPA",
+      "pairings": []
+    },
+    {
+      "id": "153-Fabian Shahade Meirom",
+      "name": "Fabian Shahade Meirom",
+      "rank": 153,
+      "rating": 993,
+      "points": 0,
+      "state": "PA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "154-Ayan Chopdar",
+      "name": "Ayan Chopdar",
+      "rank": 154,
+      "rating": 851,
+      "points": 0,
+      "state": "WA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "155-Shin Tong Tsai",
+      "name": "Shin Tong Tsai",
+      "rank": 155,
+      "rating": 739,
+      "points": 0,
+      "state": "NC",
+      "school": "NCAPSM",
+      "pairings": []
+    },
+    {
+      "id": "156-Viraj Aggarwal",
+      "name": "Viraj Aggarwal",
+      "rank": 156,
+      "rating": 813,
+      "points": 0,
+      "state": "AL",
+      "school": "ALBHHG",
+      "pairings": []
+    },
+    {
+      "id": "157-Riyaa Nandagopal",
+      "name": "Riyaa Nandagopal",
+      "rank": 157,
+      "rating": 883,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJSBCA",
+      "pairings": []
+    },
+    {
+      "id": "158-Oliver Schwinn",
+      "name": "Oliver Schwinn",
+      "rank": 158,
+      "rating": 617,
+      "points": 0,
+      "state": "VA",
+      "school": "VAHENG",
+      "pairings": []
+    },
+    {
+      "id": "159-Brian Silverman",
+      "name": "Brian Silverman",
+      "rank": 159,
+      "rating": 1094,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "160-Christian Cardenas",
+      "name": "Christian Cardenas",
+      "rank": 160,
+      "rating": 1320,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBXZC",
+      "pairings": []
+    },
+    {
+      "id": "161-Avery Bear Van Arman",
+      "name": "Avery Bear Van Arman",
+      "rank": 161,
+      "rating": 1517,
+      "points": 0,
+      "state": "NY",
+      "school": "NYBKBP",
+      "pairings": []
+    },
+    {
+      "id": "162-Benjamin Abramowitz",
+      "name": "Benjamin Abramowitz",
+      "rank": 162,
+      "rating": 1512,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYMQ",
+      "pairings": []
+    },
+    {
+      "id": "163-Dylan Dawkins",
+      "name": "Dylan Dawkins",
+      "rank": 163,
+      "rating": 780,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMADO",
+      "pairings": []
+    },
+    {
+      "id": "164-Sanjana Srinivasan",
+      "name": "Sanjana Srinivasan",
+      "rank": 164,
+      "rating": 1024,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJLWLI",
+      "pairings": []
+    },
+    {
+      "id": "165-Kiaan Kadambi",
+      "name": "Kiaan Kadambi",
+      "rank": 165,
+      "rating": 749,
+      "points": 0,
+      "state": "CA",
+      "school": "CAC3WF",
+      "pairings": []
+    },
+    {
+      "id": "166-Emerson Sullivan",
+      "name": "Emerson Sullivan",
+      "rank": 166,
+      "rating": 1120,
+      "points": 0,
+      "state": "CA",
+      "school": "CAPPWW",
+      "pairings": []
+    },
+    {
+      "id": "167-Divam Kumar",
+      "name": "Divam Kumar",
+      "rank": 167,
+      "rating": 896,
+      "points": 0,
+      "state": "NE",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "168-Anushree Venkatesh",
+      "name": "Anushree Venkatesh",
+      "rank": 168,
+      "rating": 867,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJBTHI",
+      "pairings": []
+    },
+    {
+      "id": "169-Theodore K Lewis",
+      "name": "Theodore K Lewis",
+      "rank": 169,
+      "rating": 1380,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNY11",
+      "pairings": []
+    },
+    {
+      "id": "170-Alora Zenn",
+      "name": "Alora Zenn",
+      "rank": 170,
+      "rating": 1001,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMICN",
+      "pairings": []
+    },
+    {
+      "id": "171-Jayden William Kuan",
+      "name": "Jayden William Kuan",
+      "rank": 171,
+      "rating": 634,
+      "points": 0,
+      "state": "CA",
+      "school": "CAIRCA",
+      "pairings": []
+    },
+    {
+      "id": "172-Justin Kang",
+      "name": "Justin Kang",
+      "rank": 172,
+      "rating": 922,
+      "points": 0,
+      "state": "TN",
+      "school": "TNMIPD",
+      "pairings": []
+    },
+    {
+      "id": "173-Juan Pabon",
+      "name": "Juan Pabon",
+      "rank": 173,
+      "rating": 758,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIES",
+      "pairings": []
+    },
+    {
+      "id": "174-Saarang Shyam",
+      "name": "Saarang Shyam",
+      "rank": 174,
+      "rating": 714,
+      "points": 0,
+      "state": "CA",
+      "school": "CASJCN",
+      "pairings": []
+    },
+    {
+      "id": "175-Alex Laubenthal",
+      "name": "Alex Laubenthal",
+      "rank": 175,
+      "rating": 605,
+      "points": 0,
+      "state": "VA",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "176-Henry Adelman",
+      "name": "Henry Adelman",
+      "rank": 176,
+      "rating": 918,
+      "points": 0,
+      "state": "NY",
+      "school": "NYN2SL",
+      "pairings": []
+    },
+    {
+      "id": "177-Nathan Ing",
+      "name": "Nathan Ing",
+      "rank": 177,
+      "rating": 703,
+      "points": 0,
+      "state": "CT",
+      "school": "CTGRWH",
+      "pairings": []
+    },
+    {
+      "id": "178-Yugan Saravanakumar",
+      "name": "Yugan Saravanakumar",
+      "rank": 178,
+      "rating": 302,
+      "points": 0,
+      "state": "NC",
+      "school": "NCCYJA",
+      "pairings": []
+    },
+    {
+      "id": "179-Aadhvik Purushoth",
+      "name": "Aadhvik Purushoth",
+      "rank": 179,
+      "rating": 548,
+      "points": 0,
+      "state": "CA",
+      "school": "CAFMJH",
+      "pairings": []
+    },
+    {
+      "id": "180-Theo Klocke",
+      "name": "Theo Klocke",
+      "rank": 180,
+      "rating": 625,
+      "points": 0,
+      "state": "FL",
+      "school": "FLWPGR",
+      "pairings": []
+    },
+    {
+      "id": "181-Aditya Venkatesh",
+      "name": "Aditya Venkatesh",
+      "rank": 181,
+      "rating": 609,
+      "points": 0,
+      "state": "NJ",
+      "school": "NJBTHA",
+      "pairings": []
+    },
+    {
+      "id": "182-Atlas Perinei",
+      "name": "Atlas Perinei",
+      "rank": 182,
+      "rating": 660,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "183-Gaizka Fernandez",
+      "name": "Gaizka Fernandez",
+      "rank": 183,
+      "rating": 329,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIES",
+      "pairings": []
+    },
+    {
+      "id": "184-Advaith Thejas",
+      "name": "Advaith Thejas",
+      "rank": 184,
+      "rating": 266,
+      "points": 0,
+      "state": "CA",
+      "school": "CADUQL",
+      "pairings": []
+    },
+    {
+      "id": "185-Adrian Noland",
+      "name": "Adrian Noland",
+      "rank": 185,
+      "rating": 652,
+      "points": 0,
+      "state": "KY",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "186-Rachel Palathingal",
+      "name": "Rachel Palathingal",
+      "rank": 186,
+      "rating": 150,
+      "points": 0,
+      "state": "WA",
+      "school": "WAWOKO",
+      "pairings": []
+    },
+    {
+      "id": "187-Andy Abad",
+      "name": "Andy Abad",
+      "rank": 187,
+      "rating": 578,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIES",
+      "pairings": []
+    },
+    {
+      "id": "188-Karla Diaz",
+      "name": "Karla Diaz",
+      "rank": 188,
+      "rating": 469,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIES",
+      "pairings": []
+    },
+    {
+      "id": "189-Maximo Maniatis",
+      "name": "Maximo Maniatis",
+      "rank": 189,
+      "rating": 0,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYAW",
+      "pairings": []
+    },
+    {
+      "id": "190-Alibeth Abad",
+      "name": "Alibeth Abad",
+      "rank": 190,
+      "rating": 361,
+      "points": 0,
+      "state": "FL",
+      "school": "FLMIES",
+      "pairings": []
+    },
+    {
+      "id": "191-Yuvan Choudhury",
+      "name": "Yuvan Choudhury",
+      "rank": 191,
+      "rating": 1369,
+      "points": 0,
+      "state": "NY",
+      "school": "NYNYRR",
+      "pairings": []
+    },
+    {
+      "id": "192-Everett Federman",
+      "name": "Everett Federman",
+      "rank": 192,
+      "rating": 474,
+      "points": 0,
+      "state": "MN",
+      "school": "",
+      "pairings": []
+    },
+    {
+      "id": "193-Felix Tellez-Garcia",
+      "name": "Felix Tellez-Garcia",
+      "rank": 193,
+      "rating": 952,
+      "points": 0,
+      "state": "AR",
+      "school": "ARLRPA",
+      "pairings": []
+    },
+    {
+      "id": "194-Christian Hardy",
+      "name": "Christian Hardy",
+      "rank": 194,
+      "rating": 1513,
+      "points": 0,
+      "state": "CO",
+      "school": "COENCA",
+      "pairings": []
+    },
+    {
+      "id": "195-Nolan Watkins",
+      "name": "Nolan Watkins",
+      "rank": 195,
+      "rating": 1391,
+      "points": 0,
+      "state": "IL",
+      "school": "ILSFHZ",
+      "pairings": []
+    },
+    {
+      "id": "196-Shivaansh Girish",
+      "name": "Shivaansh Girish",
+      "rank": 196,
+      "rating": 1246,
+      "points": 0,
+      "state": "CA",
+      "school": "CARPMV",
+      "pairings": []
     }
   ],
   "sectionName": "Blitz K-6",
