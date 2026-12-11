@@ -3,7 +3,8 @@ import { Player, Section, Pairing } from '../data/mockData';
 const BASE_URL = 'https://www.uschess.org/results/2026/k12/';
 const PROXIES = [
     'https://corsproxy.io/?',
-    'https://api.codetabs.com/v1/proxy?quest='
+    'https://api.codetabs.com/v1/proxy?quest=',
+    'https://api.allorigins.win/raw?url='
 ];
 
 async function fetchHtml(url: string): Promise<string> {

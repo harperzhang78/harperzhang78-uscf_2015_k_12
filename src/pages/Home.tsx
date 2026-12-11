@@ -8,18 +8,27 @@ import { GraduationCap, ChevronRight, Loader2 } from 'lucide-react';
 export function Home() {
   const [sections, setSections] = useState<Section[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const loadSections = async () => {
+    setLoading(true);
+    setError(null);
+    try {
+      const data = await fetchSections();
+      if (data.length === 0) {
+        setError('No sections found. The tournament data may not be available yet, or the data source is temporarily unreachable.');
+      } else {
+        setSections(data);
+      }
+    } catch (e: any) {
+      console.error('Failed to load sections:', e);
+      setError('Failed to load tournament data. Please check your connection and try again.');
+    } finally {
+      setLoading(false);
+    }
+  };
 
   useEffect(() => {
-    async function loadSections() {
-      try {
-        const data = await fetchSections();
-        setSections(data);
-      } catch (e) {
-        setSections([]);
-      } finally {
-        setLoading(false);
-      }
-    }
     loadSections();
   }, []);
 
@@ -39,6 +48,18 @@ export function Home() {
       {loading ? (
         <div className="flex justify-center py-12">
             <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
+        </div>
+      ) : error ? (
+        <div className="text-center py-12">
+          <div className="bg-red-50 border border-red-200 rounded-lg p-6 max-w-md mx-auto">
+            <p className="text-red-800 mb-4">{error}</p>
+            <button 
+              onClick={loadSections}
+              className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors"
+            >
+              Try Again
+            </button>
+          </div>
         </div>
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
