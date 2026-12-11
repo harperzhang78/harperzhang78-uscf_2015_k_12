@@ -11,6 +11,19 @@ function getFirstAndLastName(name: string): string {
   return parts.length > 1 ? `${parts[0]} ${parts[parts.length - 1]}` : parts[0];
 }
 
+function formatPairingNameForLink(rawName: string): string | null {
+  const name = rawName.replace(/(?:\s*\([^()]*\))+\s*$/, '').trim();
+  if (!name || /\b(?:bye|unknown|pending|please\s+wait|tbd|unassigned)\b/i.test(name) ||
+      /^opponent\s*#/i.test(name) || !/\p{L}/u.test(name)) {
+    return null;
+  }
+
+  // Normalize "Last, First" before applying the same lookup rule as Standings.
+  const parts = name.split(',').map(part => part.trim());
+  const playerName = parts.length === 2 ? `${parts[1]} ${parts[0]}` : name;
+  return encodeURIComponent(getFirstAndLastName(playerName));
+}
+
 export function SectionView() {
   const { sectionId } = useParams<{ sectionId: string }>();
   const [searchQuery, setSearchQuery] = useState('');
@@ -326,22 +339,6 @@ export function SectionView() {
                     const whiteName = pairing.fullWhiteName || "Unknown";
                     const blackName = pairing.fullBlackName || pairing.opponentName || "Unknown";
                     
-                    // Helper to extract name for link: "Last, First (Info)" -> "First Last"
-                    const formatPairingNameForLink = (rawString: string) => {
-                        if (!rawString || rawString === "Unknown" || rawString.includes("BYE") || rawString.includes("Please wait")) return null;
-                        
-                        // Extract name part before parenthesis
-                        const namePart = rawString.split('(')[0].trim();
-                        
-                        // Split "Last, First"
-                        const parts = namePart.split(',').map(s => s.trim());
-                        if (parts.length < 2) return null;
-                        
-                        const lastName = parts[0];
-                        const firstName = parts[1].split(' ')[0]; // Take only first part of first name
-                        return `${firstName} ${lastName}`;
-                    };
-
                     const whiteLink = formatPairingNameForLink(whiteName);
                     const blackLink = formatPairingNameForLink(blackName);
                     
