@@ -7,7 +7,7 @@ interface SectionData {
 }
 
 async function fetchJson<T>(url: string): Promise<T> {
-  const response = await fetch(url);
+  const response = await fetch(url, { cache: 'no-cache' });
   if (!response.ok) {
     const body = await response.json().catch(() => null);
     throw new Error(body?.error || `Request failed (${response.status})`);
@@ -16,11 +16,11 @@ async function fetchJson<T>(url: string): Promise<T> {
 }
 
 export function fetchSections(): Promise<Section[]> {
-  return fetchJson('/api/sections');
+  return fetchJson('/data/sections.json');
 }
 
 export function fetchSectionData(sectionId: string): Promise<SectionData> {
-  return fetchJson(`/api/section/${encodeURIComponent(sectionId)}`);
+  return fetchJson(`/data/section-${encodeURIComponent(sectionId)}.json`);
 }
 
 export async function fetchPairings(sectionId: string): Promise<Record<string, Pairing>> {

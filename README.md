@@ -1,35 +1,47 @@
 # K-12 Championship
 
-US Chess 2026 K-12 standings and pairings, with an Express proxy API and React/Vite frontend.
+US Chess 2026 K-12 standings and pairings, with a React/Vite frontend reading committed static JSON snapshots.
 
 Requires Node.js 22.12 or newer.
 
 ```sh
 npm ci
-npx playwright install --with-deps chromium
 npm run dev
 ```
 
-Open http://localhost:3000. Express serves the API and Vite supplies development middleware.
+Open http://localhost:3000. The frontend reads `/data/sections.json` and `/data/section-{id}.json`; it does not call the legacy Express API. No browser is needed to serve the frontend.
 
-For production, build the frontend before starting the backend:
+## Data updates
+
+`.github/workflows/scrape-data.yml` runs daily at 00:00, 06:00, 12:00 and 18:00 UTC (GitHub may delay scheduled runs), and supports manual dispatch. It installs Node.js 22, dependencies and the matching Playwright Chromium browser, then runs `npm run scrape`. Changed JSON files are committed and pushed to the run's branch using `GITHUB_TOKEN` with `contents: write` permission. Repository rules must allow these bot commits.
+
+After first pushing this workflow to the default branch, open **Actions → Scrape US Chess data → Run workflow** to generate the initial data. No placeholder results are included; until the first successful scrape, data requests will fail. Scheduled runs use the default branch.
+
+To generate data locally:
 
 ```sh
-npm run build:start
+npx playwright install --with-deps chromium
+npm run scrape
 ```
 
-Alternatively, run `npm run build` during deployment and `npm start` to serve the built `dist` directory and API. `PORT` defaults to 3000.
+The scraper reuses the existing section, standings and pairings parsers. It shares a browser session across reports, retries failed requests up to three times, and waits up to 60 seconds for a JavaScript challenge after navigation. GitHub Actions does not guarantee access through Cloudflare. Failed requests, missing sections, empty standings or empty pairings abort the run before replacing existing snapshots. Unpublished pairings therefore defer the entire update until all reports are available. No commit step runs after a scraping failure.
+
+JSON filenames and serialization are stable, with no changing timestamps. Temporary files are ignored. The frontend requests cache revalidation so stable URLs can receive updated data.
+
+## Deployment
+
+```sh
+npm run build
+npm start
+```
+
+`PORT` defaults to 3000. Alternatively, serve `dist` using static hosting. Vite copies `public/data` into `dist/data` during the build, so rebuild/redeploy after data commits to publish new snapshots. Ensure your hosting integration deploys bot commits; do not assume a separate push-triggered GitHub Actions deployment will run for commits made using `GITHUB_TOKEN`.
 
 ```sh
 docker build -t k12 .
-docker run --rm --init --ipc=host -p 3000:3000 k12
+docker run --rm --ipc=host -p 3000:3000 k12
 ```
 
-## API
+The legacy Express API remains available for compatibility but is not used by the frontend.
 
-- `GET /api/sections` returns `{ id, name, gradeLevel }[]` discovered from https://www.uschess.org/results/2026/k12/.
-- `GET /api/section/:id` returns `{ sectionName, players, pairings }`, combining the section's standings and pairings reports. Pairings are keyed by normalized player name.
-
-The backend follows discovered report links only within the tournament source, caches successful pages for 30 seconds, and uses headless Chromium with a 45-second navigation timeout plus up to 30 seconds for a Cloudflare challenge to clear. The browser is closed after each uncached request. Unknown sections return 404; upstream failures or Cloudflare challenges return 502. Browser execution can handle JavaScript challenges but does not guarantee Cloudflare access: the deployment server must be able to access US Chess. Static-only hosting does not run this API; deploy the Node server or Docker image.
-
-`npm run lint`, `npm test`, and `npm run build` check types, fixture-based parsing/API behavior, and the frontend production build. Fixture tests do not establish that the live source is accessible.
+`npm run lint`, `npm test`, and `npm run build` check types, parser/API fixtures, snapshot generation and failure preservation, and the frontend production build. Fixture tests do not establish that the live source is accessible.
