@@ -4,441 +4,2869 @@
       "id": "1-Harjwet Brewistor - Wallace H",
       "name": "Harjwet Brewistor - Wallace H",
       "rank": 1,
+      "grade": "",
       "rating": 2590,
-      "points": 0,
+      "points": 11,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW29b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW20w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW4b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW19w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW3b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL2w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "2-Goodrich Elliot - Guo Ethan",
       "name": "Goodrich Elliot - Guo Ethan",
       "rank": 2,
+      "grade": "",
       "rating": 2430,
-      "points": 0,
+      "points": 10,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL12w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW41b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW15w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW10b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW19w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW1b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "3-Chakrabrti Brajesh - Sattaru",
       "name": "Chakrabrti Brajesh - Sattaru",
       "rank": 3,
+      "grade": "",
       "rating": 2387,
-      "points": 0,
+      "points": 9,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW21b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW9w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW11b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW6w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL1w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW5b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "4-Moorhouse Will - Wilson Ronen",
       "name": "Moorhouse Will - Wilson Ronen",
       "rank": 4,
+      "grade": "",
       "rating": 2294,
-      "points": 0,
+      "points": 9,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW44w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW13b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL1w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW8b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL6w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW9b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "5-Jasinkski Alexander - Vuyyuru",
       "name": "Jasinkski Alexander - Vuyyuru",
       "rank": 5,
+      "grade": "",
       "rating": 2322,
-      "points": 0,
+      "points": 9,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW27b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW8w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL6b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW13w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW14b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL3w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "6-Marian Aaron - Nair Advait",
       "name": "Marian Aaron - Nair Advait",
       "rank": 6,
+      "grade": "",
       "rating": 2171,
-      "points": 0,
+      "points": 9,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW26b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW35w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW5w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL3b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW4b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW11w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "7-Harit Neil - Liang Warren",
       "name": "Harit Neil - Liang Warren",
       "rank": 7,
+      "grade": "",
       "rating": 2003,
-      "points": 0,
+      "points": 9,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL40w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW33b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL10w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW12b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW29w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW19b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "8-Goodrich A - Goodrich S",
       "name": "Goodrich A - Goodrich S",
       "rank": 8,
+      "grade": "",
       "rating": 1826,
-      "points": 0,
+      "points": 8,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW36b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL5b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW35w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL4w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW26b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW20w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "9-Egelhof T - Waters K",
       "name": "Egelhof T - Waters K",
       "rank": 9,
+      "grade": "",
       "rating": 2056,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW18b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL3b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW27w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW22w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW11b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL4w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "10-Kirshbaum A - Li L",
       "name": "Kirshbaum A - Li L",
       "rank": 10,
+      "grade": "",
       "rating": 1916,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL22w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW34b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW7b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL2w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW20b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL14w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "11-Jani A - Yue T",
       "name": "Jani A - Yue T",
       "rank": 11,
+      "grade": "",
       "rating": 2289,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW23b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW24w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL3w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW25b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL9w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL6b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "12-Mazur T - Tang J",
       "name": "Mazur T - Tang J",
       "rank": 12,
+      "grade": "",
       "rating": 1789,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW2b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL17w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW20b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL7w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW31w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "XX32b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "13-Daftuar O - Liu T",
       "name": "Daftuar O - Liu T",
       "rank": 13,
+      "grade": "",
       "rating": 1826,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW42w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL4w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW26b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL5b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW37w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL16w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "14-Boydell O - Cheung K",
       "name": "Boydell O - Cheung K",
       "rank": 14,
+      "grade": "",
       "rating": 2198,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW25w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW28b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL19b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW24w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL5w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW10b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "15-Tadros N - Toth J",
       "name": "Tadros N - Toth J",
       "rank": 15,
+      "grade": "",
       "rating": 1961,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW34b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW40w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL2b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL23w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW25w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW17b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "16-Jackson C - Jackson M",
       "name": "Jackson C - Jackson M",
       "rank": 16,
+      "grade": "",
       "rating": 1996,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW31w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL19w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW23b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW18b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW27w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW13b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "17-Bamer O - Keck A",
       "name": "Bamer O - Keck A",
       "rank": 17,
+      "grade": "",
       "rating": 1274,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL32w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW12b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW29b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL21w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW23b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL15w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "18-Ho R - Liu K",
       "name": "Ho R - Liu K",
       "rank": 18,
+      "grade": "",
       "rating": 1575,
-      "points": 0,
+      "points": 7,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL9w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL21w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW34b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL16w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW24b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW29b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "19-Shafer L - Vayyuru S",
       "name": "Shafer L - Vayyuru S",
       "rank": 19,
+      "grade": "",
       "rating": 2381,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW30w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW16b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW14w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL1b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL2b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL7w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "20-Li A - Li J",
       "name": "Li A - Li J",
       "rank": 20,
+      "grade": "",
       "rating": 2102,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW37w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL1b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL12w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW30b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL10w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL8b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "21-Muhammad K - Vassiliev J",
       "name": "Muhammad K - Vassiliev J",
       "rank": 21,
+      "grade": "",
       "rating": 1780,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL3w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW18b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW36w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW17b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW22b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL24w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "22-Jani S - Vassiliev A",
       "name": "Jani S - Vassiliev A",
       "rank": 22,
+      "grade": "",
       "rating": 1329,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW10b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW32b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW28w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL9b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL21w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL30w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "23-Hu M - Parizianu P",
       "name": "Hu M - Parizianu P",
       "rank": 23,
+      "grade": "",
       "rating": 1700,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL11w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW38b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL16w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW15b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL17w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW34b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "24-Iuga Martyanov L - Sreenivasa",
       "name": "Iuga Martyanov L - Sreenivasa",
       "rank": 24,
+      "grade": "",
       "rating": 1819,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW38w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL11b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW41w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL14b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL18w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW21b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "25-Griffin A - Horowitz M",
       "name": "Griffin A - Horowitz M",
       "rank": 25,
+      "grade": "",
       "rating": 1691,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL14b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW39w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW32w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL11w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL15b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW36b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "26-Deutsch A - Pang J",
       "name": "Deutsch A - Pang J",
       "rank": 26,
+      "grade": "",
       "rating": 1584,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL6w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW43b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL13w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW39b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL8w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW38w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "27-Bleakley G - Bleakley M",
       "name": "Bleakley G - Bleakley M",
       "rank": 27,
+      "grade": "",
       "rating": 1718,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL5w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW42b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL9b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW36w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL16b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW35w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "28-Gopu A - Jeedigunta S",
       "name": "Gopu A - Jeedigunta S",
       "rank": 28,
+      "grade": "",
       "rating": 1813,
-      "points": 0,
+      "points": 6,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW39b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL14w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL22b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL41w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW35b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW37w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "29-Paleja J - Paleja Z",
       "name": "Paleja J - Paleja Z",
       "rank": 29,
+      "grade": "",
       "rating": 1800,
-      "points": 0,
+      "points": 5,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL1w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW37b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL17w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW31b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL7b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL18w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "30-Haalder S - Mehta R",
       "name": "Haalder S - Mehta R",
       "rank": 30,
+      "grade": "",
       "rating": 1721,
-      "points": 0,
+      "points": 5,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL19b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL31w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW40b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL20w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL34w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW22b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "31-Sharma S - Yeh G",
       "name": "Sharma S - Yeh G",
       "rank": 31,
+      "grade": "",
       "rating": 1434,
-      "points": 0,
+      "points": 5,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL16b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW30b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW33w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL29w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL12b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW40w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "32-Vinayagaram N - Vinapesh J",
       "name": "Vinayagaram N - Vinapesh J",
       "rank": 32,
+      "grade": "",
       "rating": 1900,
-      "points": 0,
+      "points": 5,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW17b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL22w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL25b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW35b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW33w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "FF12w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "33-Karanam P - Ram A",
       "name": "Karanam P - Ram A",
       "rank": 33,
+      "grade": "",
       "rating": 1599,
-      "points": 0,
+      "points": 5,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL7w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL31b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW40b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL32b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "XX41w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "34-Srinivasan S - Srinivasa S",
       "name": "Srinivasan S - Srinivasa S",
       "rank": 34,
+      "grade": "",
       "rating": 1399,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL15w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL10w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL18w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW42b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW30b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL23w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "35-Manirandaraam A - Manirandara",
       "name": "Manirandaraam A - Manirandara",
       "rank": 35,
+      "grade": "",
       "rating": 1453,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "X",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL6b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL8b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL32w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL28w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL27b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "36-Marqueda L - Shyam S",
       "name": "Marqueda L - Shyam S",
       "rank": 36,
+      "grade": "",
       "rating": 954,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL8w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "XX44b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL21b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL27b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW41b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL25w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "37-Smalley D - White-Ross S",
       "name": "Smalley D - White-Ross S",
       "rank": 37,
+      "grade": "",
       "rating": 1577,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL20b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL29w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW38b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW43w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL13b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL28b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "38-Ricci B - Ricci S",
       "name": "Ricci B - Ricci S",
       "rank": 38,
+      "grade": "",
       "rating": 905,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL24b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL23w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL37w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW39w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL26b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "39-Kadambi K - Laubenthal A",
       "name": "Kadambi K - Laubenthal A",
       "rank": 39,
+      "grade": "",
       "rating": 749,
-      "points": 0,
+      "points": 4,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL28w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL25b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW42w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL26w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL38b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "40-Tsai A - Tsai A",
       "name": "Tsai A - Tsai A",
       "rank": 40,
+      "grade": "",
       "rating": 1516,
-      "points": 0,
+      "points": 3,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW7b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL15b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL30w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL33w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW43w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL31b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "41-Watkins L - Watkins N",
       "name": "Watkins L - Watkins N",
       "rank": 41,
+      "grade": "",
       "rating": 1391,
-      "points": 0,
+      "points": 3,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WW43b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL2w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL24b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW28b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL36w",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "FF33b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "42-Birych Y - Govoni M",
       "name": "Birych Y - Govoni M",
       "rank": 42,
+      "grade": "",
       "rating": 1064,
-      "points": 0,
+      "points": 3,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL13b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL27w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL39b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL34w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LW43b",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "43-Graham D - Hernandez J",
       "name": "Graham D - Hernandez J",
       "rank": 43,
+      "grade": "",
       "rating": 733,
-      "points": 0,
+      "points": 3,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL41w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL26w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL37b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL40b",
+          "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "WL42w",
+          "board": 0
+        }
+      ]
     },
     {
       "id": "44-Cardenas C - Tsybovsky A",
       "name": "Cardenas C - Tsybovsky A",
       "rank": 44,
+      "grade": "",
       "rating": 1702,
       "points": 0,
       "state": "",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "LL4b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "FF36w",
+          "board": 0
+        }
+      ]
     }
   ],
   "sectionName": "Bughouse",

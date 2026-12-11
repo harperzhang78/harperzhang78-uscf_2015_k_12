@@ -1,1294 +1,2767 @@
 {
   "players": [
     {
-      "id": "1-IM Bryan Enming Lin",
+      "id": "30020975",
       "name": "IM Bryan Enming Lin",
       "rank": 1,
+      "grade": "9",
       "rating": 2547,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #126",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W126w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "2-Suvan Baranwal",
+      "id": "16673000",
       "name": "Suvan Baranwal",
       "rank": 2,
+      "grade": "9",
       "rating": 2114,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #78",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W78w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "3-Prajwal Reddy Chintamani",
+      "id": "17273428",
       "name": "Prajwal Reddy Chintamani",
       "rank": 3,
+      "grade": "9",
       "rating": 1738,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLTMCD",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #82",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W82w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "4-Lucas Wu",
+      "id": "17265963",
       "name": "Lucas Wu",
       "rank": 4,
+      "grade": "9",
       "rating": 1652,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYAW",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #83",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W83b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "5-Yotam Doron-Repa",
+      "id": "16771613",
       "name": "Yotam Doron-Repa",
       "rank": 5,
+      "grade": "9",
       "rating": 1645,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #77",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W77w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "6-Somario Blagrove",
+      "id": "17118570",
       "name": "Somario Blagrove",
       "rank": 6,
+      "grade": "9",
       "rating": 1903,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYS1",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #80",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W80b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "7-Evan Zeyu Qian",
+      "id": "17323973",
       "name": "Evan Zeyu Qian",
       "rank": 7,
+      "grade": "9",
       "rating": 2028,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLWIWP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #109",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W109w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "8-Aadit Mordani",
+      "id": "16528576",
       "name": "Aadit Mordani",
       "rank": 8,
+      "grade": "9",
       "rating": 1800,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYCF",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #124",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W124w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "9-CM Shriyan Vuyyuru",
+      "id": "17035355",
       "name": "CM Shriyan Vuyyuru",
       "rank": 9,
+      "grade": "9",
       "rating": 2125,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXFRIH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #86",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W86b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "10-Ian Lin",
+      "id": "31367435",
       "name": "Ian Lin",
       "rank": 10,
+      "grade": "9",
       "rating": 1542,
-      "points": 0,
+      "points": 1,
       "state": "CA",
       "school": "CAZ2SH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #91",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W91b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "11-Arjun Nair",
+      "id": "30708435",
       "name": "Arjun Nair",
       "rank": 11,
+      "grade": "9",
       "rating": 1870,
-      "points": 0,
+      "points": 1,
       "state": "NC",
       "school": "NCCAAK",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #116",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W116b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "12-Anthony Chen",
+      "id": "31537345",
       "name": "Anthony Chen",
       "rank": 12,
+      "grade": "9",
       "rating": 1578,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #115",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W115b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "13-Anay Varma",
+      "id": "16581703",
       "name": "Anay Varma",
       "rank": 13,
+      "grade": "9",
       "rating": 1862,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #102",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W102w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "14-Elliott Crawford",
+      "id": "16416245",
       "name": "Elliott Crawford",
       "rank": 14,
+      "grade": "9",
       "rating": 1577,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYEC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #112",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W112w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "15-Cian Pathange",
+      "id": "16602057",
       "name": "Cian Pathange",
       "rank": 15,
+      "grade": "9",
       "rating": 1630,
-      "points": 0,
+      "points": 1,
       "state": "CT",
       "school": "NYNYCF",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #85",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W85b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "16-Krish J Iyer",
+      "id": "17142804",
       "name": "Krish J Iyer",
       "rank": 16,
+      "grade": "9",
       "rating": 1781,
-      "points": 0,
+      "points": 1,
       "state": "MO",
       "school": "MOCEMS",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #117",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W117b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "17-CM Kyle Yiwen Wang",
+      "id": "16586700",
       "name": "CM Kyle Yiwen Wang",
       "rank": 17,
+      "grade": "9",
       "rating": 2236,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXKATA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #123",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W123w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "18-Bryan Andrei",
+      "id": "16902491",
       "name": "Bryan Andrei",
       "rank": 18,
+      "grade": "9",
       "rating": 1781,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #110",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W110w",
+          "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "19-Micah Horowitz",
+      "id": "30928367",
       "name": "Micah Horowitz",
       "rank": 19,
+      "grade": "9",
       "rating": 1691,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLJARC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #122",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W122w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "20-Seojin Ryan Park",
+      "id": "17200375",
       "name": "Seojin Ryan Park",
       "rank": 20,
+      "grade": "9",
       "rating": 1607,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #99",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W99b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "21-Kushagra Bhargava",
+      "id": "16956146",
       "name": "Kushagra Bhargava",
       "rank": 21,
+      "grade": "9",
       "rating": 2189,
-      "points": 0,
+      "points": 1,
       "state": "CT",
       "school": "CTTRTH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #97",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W97b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "22-Arsenio Bachurin",
+      "id": "16790750",
       "name": "Arsenio Bachurin",
       "rank": 22,
+      "grade": "9",
       "rating": 1698,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #95",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W95w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "23-CM Samant Robert Sen",
+      "id": "16723842",
       "name": "CM Samant Robert Sen",
       "rank": 23,
+      "grade": "9",
       "rating": 2153,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYDT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #103",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W103w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "24-Hannah Chan",
+      "id": "16857178",
       "name": "Hannah Chan",
       "rank": 24,
+      "grade": "9",
       "rating": 1606,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYDT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #120",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W120w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "25-Diego Jimenez Leyva",
+      "id": "30721391",
       "name": "Diego Jimenez Leyva",
       "rank": 25,
+      "grade": "9",
       "rating": 2163,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLMITE",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #92",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W92b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "26-Owen Morrow",
+      "id": "17186475",
       "name": "Owen Morrow",
       "rank": 26,
+      "grade": "9",
       "rating": 1500,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #105",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W105b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "27-Analaya Muneepeerakul",
+      "id": "16128815",
       "name": "Analaya Muneepeerakul",
       "rank": 27,
+      "grade": "9",
       "rating": 2059,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #94",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W94b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "28-Anthony Tsybovsky",
+      "id": "30024259",
       "name": "Anthony Tsybovsky",
       "rank": 28,
+      "grade": "9",
       "rating": 1744,
-      "points": 0,
+      "points": 1,
       "state": "MD",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #119",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W119b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "29-Jonathan Tieng",
+      "id": "16811454",
       "name": "Jonathan Tieng",
       "rank": 29,
+      "grade": "9",
       "rating": 1893,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYTR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #79",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W79w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "30-Youran Evan Zhao",
+      "id": "16121970",
       "name": "Youran Evan Zhao",
       "rank": 30,
+      "grade": "9",
       "rating": 1528,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #87",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W87w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "31-Nirvan Sivakumar",
+      "id": "30072163",
       "name": "Nirvan Sivakumar",
       "rank": 31,
+      "grade": "9",
       "rating": 1774,
-      "points": 0,
+      "points": 1,
       "state": "GA",
       "school": "GAALFS",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #104",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W104b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "32-Dev Sivaganesh Nagavalli",
+      "id": "31876236",
       "name": "Dev Sivaganesh Nagavalli",
       "rank": 32,
+      "grade": "9",
       "rating": 1535,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLORLN",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #89",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W89w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "33-Adriella Nelson",
+      "id": "16892816",
       "name": "Adriella Nelson",
       "rank": 33,
+      "grade": "9",
       "rating": 1532,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYS1",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #125",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W125b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "34-Jaime Agustin Jariton",
+      "id": "17292303",
       "name": "Jaime Agustin Jariton",
       "rank": 34,
+      "grade": "9",
       "rating": 1888,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYCF",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #114",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W114w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "35-Joshua Varughese Kuruvilla",
+      "id": "16555885",
       "name": "Joshua Varughese Kuruvilla",
       "rank": 35,
+      "grade": "9",
       "rating": 1676,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYDT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #107",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W107b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "36-Connor Liao",
+      "id": "16509733",
       "name": "Connor Liao",
       "rank": 36,
+      "grade": "9",
       "rating": 2000,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYGC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #121",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W121b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "37-Austin Zhao",
+      "id": "17280624",
       "name": "Austin Zhao",
       "rank": 37,
+      "grade": "9",
       "rating": 2072,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYBKPP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #127",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W127b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "38-Ishaan Rajendran",
+      "id": "16484910",
       "name": "Ishaan Rajendran",
       "rank": 38,
+      "grade": "9",
       "rating": 1987,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYCF",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W76b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "39-Samvik Indrakanti",
+      "id": "16771001",
       "name": "Samvik Indrakanti",
       "rank": 39,
+      "grade": "9",
       "rating": 1779,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXRRRR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #108",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W108b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "40-Mark Sunagatullin",
+      "id": "30683123",
       "name": "Mark Sunagatullin",
       "rank": 40,
+      "grade": "9",
       "rating": 1922,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXHOMH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #90",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W90b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "41-Arjun Sarin Pradhan",
+      "id": "16810507",
       "name": "Arjun Sarin Pradhan",
       "rank": 41,
+      "grade": "9",
       "rating": 1716,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYCG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #73",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W73b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "42-Idan Zablocki",
+      "id": "17020462",
       "name": "Idan Zablocki",
       "rank": 42,
+      "grade": "9",
       "rating": 1779,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYCG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #100",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W100w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "43-Yuntao Liu",
+      "id": "16731492",
       "name": "Yuntao Liu",
       "rank": 43,
+      "grade": "9",
       "rating": 1767,
-      "points": 0,
+      "points": 1,
       "state": "WA",
       "school": "WABEIS",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #88",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W88w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "44-Aarush Bandreddi",
+      "id": "16421685",
       "name": "Aarush Bandreddi",
       "rank": 44,
+      "grade": "9",
       "rating": 1778,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYTR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #74",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W74w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "45-Reyansh Joshi",
+      "id": "31315653",
       "name": "Reyansh Joshi",
       "rank": 45,
+      "grade": "9",
       "rating": 1672,
-      "points": 0,
+      "points": 1,
       "state": "NC",
       "school": "NCCRGL",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #101",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W101w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "46-Jeremy K Yoon",
+      "id": "16880148",
       "name": "Jeremy K Yoon",
       "rank": 46,
+      "grade": "9",
       "rating": 1920,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #111",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W111w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "47-Jack Holder",
+      "id": "30685259",
       "name": "Jack Holder",
       "rank": 47,
+      "grade": "9",
       "rating": 1722,
-      "points": 0,
+      "points": 1,
       "state": "NJ",
       "school": "NJS3SR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #98",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W98w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "48-Bryson Wolf",
+      "id": "16618274",
       "name": "Bryson Wolf",
       "rank": 48,
+      "grade": "9",
       "rating": 1879,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYHC",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #96",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W96b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "49-Charles Ho",
+      "id": "16786622",
       "name": "Charles Ho",
       "rank": 49,
+      "grade": "9",
       "rating": 1849,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYS1",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #106",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W106b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "50-Anthony John Mavroudis",
+      "id": "16577383",
       "name": "Anthony John Mavroudis",
       "rank": 50,
+      "grade": "9",
       "rating": 1628,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYDT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #75",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W75w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "51-Jesse Lee",
+      "id": "16262240",
       "name": "Jesse Lee",
       "rank": 51,
+      "grade": "9",
       "rating": 1973,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYBXBH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #71",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W71w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "52-Marco Ciacci",
+      "id": "30051673",
       "name": "Marco Ciacci",
       "rank": 52,
+      "grade": "9",
       "rating": 1990,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYWPWP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #118",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W118w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "53-Sebastian Koh Hemlock",
+      "id": "30025346",
       "name": "Sebastian Koh Hemlock",
       "rank": 53,
+      "grade": "9",
       "rating": 1836,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYNYDT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #81",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W81w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "54-John Moina",
+      "id": "16890908",
       "name": "John Moina",
       "rank": 54,
+      "grade": "9",
       "rating": 1872,
-      "points": 0,
+      "points": 1,
       "state": "NY",
       "school": "NYBXBH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #93",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W93w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "55-Arjun Vadlamani",
+      "id": "31185062",
       "name": "Arjun Vadlamani",
       "rank": 55,
+      "grade": "9",
       "rating": 1796,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXHODP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #72",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W72b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "56-Ishaan Ikkurthi",
+      "id": "30361280",
       "name": "Ishaan Ikkurthi",
       "rank": 56,
+      "grade": "9",
       "rating": 2066,
-      "points": 0,
+      "points": 1,
       "state": "TX",
       "school": "TXCECH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #84",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W84w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "57-Srithan Ram Reddy Nallamilli",
+      "id": "32323305",
       "name": "Srithan Ram Reddy Nallamilli",
       "rank": 57,
+      "grade": "9",
       "rating": 1694,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "FLLOLO",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #113",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W113b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "58-Tattva Chevuri",
+      "id": "31866785",
       "name": "Tattva Chevuri",
       "rank": 58,
+      "grade": "9",
       "rating": 1423,
-      "points": 0,
+      "points": 1,
       "state": "WA",
       "school": "WARDRH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #128",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "X128b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "59-Platon Kaidash",
+      "id": "16638737",
       "name": "Platon Kaidash",
       "rank": 59,
+      "grade": "9",
       "rating": 1727,
-      "points": 0,
+      "points": 1,
       "state": "FL",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "60-Shrehit Rajesh Dhiman",
+      "id": "31724278",
       "name": "Shrehit Rajesh Dhiman",
       "rank": 60,
+      "grade": "9",
       "rating": 1802,
-      "points": 0,
+      "points": 1,
       "state": "NC",
       "school": "NCWAMR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #129",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "X129b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "61-Spencer Cappolla",
+      "id": "17133665",
       "name": "Spencer Cappolla",
       "rank": 61,
+      "grade": "9",
       "rating": 1496,
-      "points": 0,
+      "points": 0.5,
       "state": "MD",
       "school": "MDBLGN",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #65",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D65w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "62-Pavel Ielizarov",
+      "id": "16660197",
       "name": "Pavel Ielizarov",
       "rank": 62,
+      "grade": "9",
       "rating": 789,
-      "points": 0,
+      "points": 0.5,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #66",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D66w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "63-Dylan J Melendez",
+      "id": "17140181",
       "name": "Dylan J Melendez",
       "rank": 63,
+      "grade": "9",
       "rating": 1192,
-      "points": 0,
+      "points": 0.5,
       "state": "FL",
       "school": "FLHGHG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #64",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D64w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "64-Ahaan Alsisaria",
+      "id": "31961053",
       "name": "Ahaan Alsisaria",
       "rank": 64,
+      "grade": "9",
       "rating": 1888,
-      "points": 0,
+      "points": 0.5,
       "state": "TX",
       "school": "TXFRLH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #63",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D63b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "65-Vijay Srinivas Anandh",
+      "id": "16996844",
       "name": "Vijay Srinivas Anandh",
       "rank": 65,
+      "grade": "9",
       "rating": 2333,
-      "points": 0,
+      "points": 0.5,
       "state": "TX",
       "school": "TXMCLE",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #61",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D61b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "66-Kenny Truong",
+      "id": "32905839",
       "name": "Kenny Truong",
       "rank": 66,
+      "grade": "9",
       "rating": 1735,
-      "points": 0,
+      "points": 0.5,
       "state": "FL",
       "school": "FLOROH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D62b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "67-Rocco Jan Degeest",
+      "id": "30438419",
       "name": "Rocco Jan Degeest",
       "rank": 67,
+      "grade": "9",
       "rating": 1971,
-      "points": 0,
+      "points": 0.5,
       "state": "NY",
       "school": "NYNYDW",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "68-Giorgio Stefan De Erbiti Ramirez",
+      "id": "32794890",
       "name": "Giorgio Stefan De Erbiti Ramirez",
       "rank": 68,
+      "grade": "9",
       "rating": 1052,
-      "points": 0,
+      "points": 0.5,
       "state": "FL",
       "school": "FLWIWP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "69-Sasikar Sunkavalli",
+      "id": "31633061",
       "name": "Sasikar Sunkavalli",
       "rank": 69,
+      "grade": "9",
       "rating": 1899,
-      "points": 0,
+      "points": 0.5,
       "state": "FL",
       "school": "FLLQNH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "70-Maadhav Dawda",
+      "id": "17212452",
       "name": "Maadhav Dawda",
       "rank": 70,
+      "grade": "9",
       "rating": 1701,
-      "points": 0,
+      "points": 0.5,
       "state": "NC",
       "school": "NCAPAF",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "71-Ashwin Kush Rai",
+      "id": "32757638",
       "name": "Ashwin Kush Rai",
       "rank": 71,
+      "grade": "9",
       "rating": 1265,
       "points": 0,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #51",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L51b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "72-Maysaa Patel",
+      "id": "31407351",
       "name": "Maysaa Patel",
       "rank": 72,
+      "grade": "9",
       "rating": 964,
       "points": 0,
       "state": "TX",
       "school": "TXAUMH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #55",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L55w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "73-Cash Ransom",
+      "id": "31300965",
       "name": "Cash Ransom",
       "rank": 73,
+      "grade": "9",
       "rating": 779,
       "points": 0,
       "state": "FL",
       "school": "FLORLN",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #41",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L41w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "74-Jacob Beureuse",
+      "id": "32405613",
       "name": "Jacob Beureuse",
       "rank": 74,
+      "grade": "9",
       "rating": 886,
       "points": 0,
       "state": "FL",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #44",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L44b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "75-Jackson Graves",
+      "id": "31420601",
       "name": "Jackson Graves",
       "rank": 75,
+      "grade": "9",
       "rating": 378,
       "points": 0,
       "state": "NH",
       "school": "NHWIWH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #50",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L50b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "76-Joshua Antony Aby",
+      "id": "32759691",
       "name": "Joshua Antony Aby",
       "rank": 76,
+      "grade": "9",
       "rating": 1268,
       "points": 0,
       "state": "FL",
       "school": "FLORLN",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L38w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "77-Gabriel Nanava",
+      "id": "32862068",
       "name": "Gabriel Nanava",
       "rank": 77,
+      "grade": "9",
       "rating": 587,
       "points": 0,
       "state": "NY",
       "school": "NYBKER",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L5b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "78-Owen Zalcmann",
+      "id": "30203147",
       "name": "Owen Zalcmann",
       "rank": 78,
+      "grade": "9",
       "rating": 1371,
       "points": 0,
       "state": "NJ",
       "school": "NJICSJ",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L2b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "79-Jonas Teh",
+      "id": "30654009",
       "name": "Jonas Teh",
       "rank": 79,
+      "grade": "9",
       "rating": 1207,
       "points": 0,
       "state": "CA",
       "school": "CAMTMH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L29b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "80-Andrew Faustini",
+      "id": "16529680",
       "name": "Andrew Faustini",
       "rank": 80,
+      "grade": "9",
       "rating": 1212,
       "points": 0,
       "state": "MD",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L6w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "81-Joaquin Acosta",
+      "id": "30801432",
       "name": "Joaquin Acosta",
       "rank": 81,
+      "grade": "9",
       "rating": 1026,
       "points": 0,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #53",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L53b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "82-Bijan Foroughi",
+      "id": "30462921",
       "name": "Bijan Foroughi",
       "rank": 82,
+      "grade": "9",
       "rating": 842,
       "points": 0,
       "state": "PA",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "83-Albert Atri",
+      "id": "31458229",
       "name": "Albert Atri",
       "rank": 83,
+      "grade": "9",
       "rating": 696,
       "points": 0,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L4w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "84-Rohan Mathur",
+      "id": "30833941",
       "name": "Rohan Mathur",
       "rank": 84,
+      "grade": "9",
       "rating": 1319,
       "points": 0,
       "state": "NJ",
       "school": "NJVTEH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #56",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L56b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "85-Adith Murali",
+      "id": "32412299",
       "name": "Adith Murali",
       "rank": 85,
+      "grade": "9",
       "rating": 443,
       "points": 0,
       "state": "FL",
       "school": "FLORLN",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L15w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "86-Ananya Hariharan",
+      "id": "30405421",
       "name": "Ananya Hariharan",
       "rank": 86,
+      "grade": "9",
       "rating": 1407,
       "points": 0,
       "state": "FL",
       "school": "FLTLFS",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L9w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "87-Matias Sebastian Gonzalez",
+      "id": "33298338",
       "name": "Matias Sebastian Gonzalez",
       "rank": 87,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "FLHAML",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L30b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "88-Roberto Antonio Pelayo",
+      "id": "30801485",
       "name": "Roberto Antonio Pelayo",
       "rank": 88,
+      "grade": "9",
       "rating": 859,
       "points": 0,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #43",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L43b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "89-Johanna Piacentini",
+      "id": "33252777",
       "name": "Johanna Piacentini",
       "rank": 89,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "FLCTCH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L32b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "90-Mahmoud Mohamed Elsaadawy",
+      "id": "33230605",
       "name": "Mahmoud Mohamed Elsaadawy",
       "rank": 90,
+      "grade": "9",
       "rating": 1262,
       "points": 0,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L40w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "91-Aiden L Agudelo",
+      "id": "33376649",
       "name": "Aiden L Agudelo",
       "rank": 91,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "FLWIWP",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L10w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "92-Riya Dadala",
+      "id": "31777503",
       "name": "Riya Dadala",
       "rank": 92,
+      "grade": "9",
       "rating": 1422,
       "points": 0,
       "state": "MN",
       "school": "MNME4E",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L25w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "93-Joshua Mathew",
+      "id": "33202639",
       "name": "Joshua Mathew",
       "rank": 93,
+      "grade": "9",
       "rating": 1110,
       "points": 0,
       "state": "NJ",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #54",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L54b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "94-Danielle Yorke",
+      "id": "30339435",
       "name": "Danielle Yorke",
       "rank": 94,
+      "grade": "9",
       "rating": 1289,
       "points": 0,
       "state": "NY",
       "school": "NYNYS1",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L27w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "95-Samuel Josue Perez",
+      "id": "32751608",
       "name": "Samuel Josue Perez",
       "rank": 95,
+      "grade": "9",
       "rating": 768,
       "points": 0,
       "state": "FL",
       "school": "FLHGHG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L22b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "96-Matthew Valladares",
+      "id": "32164546",
       "name": "Matthew Valladares",
       "rank": 96,
+      "grade": "9",
       "rating": 1125,
       "points": 0,
       "state": "FL",
       "school": "FLMITE",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #48",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L48w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "97-Alvin Butler",
+      "id": "30324168",
       "name": "Alvin Butler",
       "rank": 97,
+      "grade": "9",
       "rating": 1437,
       "points": 0,
       "state": "NY",
       "school": "NYBKER",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L21w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "98-Shreyashi Rajesh Dhiman",
+      "id": "32379923",
       "name": "Shreyashi Rajesh Dhiman",
       "rank": 98,
+      "grade": "9",
       "rating": 786,
       "points": 0,
       "state": "NC",
       "school": "NCWAMR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L47b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "99-Gregory Dolguikh",
+      "id": "16984107",
       "name": "Gregory Dolguikh",
       "rank": 99,
+      "grade": "9",
       "rating": 187,
       "points": 0,
       "state": "FL",
       "school": "FLNACO",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L20w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "100-Aarav Kohli",
+      "id": "31792095",
       "name": "Aarav Kohli",
       "rank": 100,
+      "grade": "9",
       "rating": 908,
       "points": 0,
       "state": "NJ",
       "school": "NJVTEH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #42",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L42b",
+          "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "101-Hannah Kaminsky",
+      "id": "30622695",
       "name": "Hannah Kaminsky",
       "rank": 101,
+      "grade": "9",
       "rating": 710,
       "points": 0,
       "state": "NY",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #45",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L45b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "102-Ishmael A Guachiac Tambriz",
+      "id": "17278734",
       "name": "Ishmael A Guachiac Tambriz",
       "rank": 102,
+      "grade": "9",
       "rating": 1053,
       "points": 0,
       "state": "NY",
       "school": "NYBKER",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L13b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "103-Alain Serradet",
+      "id": "31793791",
       "name": "Alain Serradet",
       "rank": 103,
+      "grade": "9",
       "rating": 1414,
       "points": 0,
       "state": "FL",
       "school": "FLMITE",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L23b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "104-Skyler White-Ross",
+      "id": "31608084",
       "name": "Skyler White-Ross",
       "rank": 104,
+      "grade": "9",
       "rating": 880,
       "points": 0,
       "state": "OR",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L31w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "105-Termir Dezinat",
+      "id": "33440039",
       "name": "Termir Dezinat",
       "rank": 105,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "FLMINM",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L26w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "106-Harsha K Gounder",
+      "id": "16437367",
       "name": "Harsha K Gounder",
       "rank": 106,
+      "grade": "9",
       "rating": 1037,
       "points": 0,
       "state": "NH",
       "school": "NHWIWH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L49w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "107-Abhinav Karthik",
+      "id": "31832535",
       "name": "Abhinav Karthik",
       "rank": 107,
+      "grade": "9",
       "rating": 719,
       "points": 0,
       "state": "FL",
       "school": "FLPVAD",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L35w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "108-Jackson Hicks Blouet",
+      "id": "17090260",
       "name": "Jackson Hicks Blouet",
       "rank": 108,
+      "grade": "9",
       "rating": 908,
       "points": 0,
       "state": "FL",
       "school": "FLWNWH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L39w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "109-Lucas Jang",
+      "id": "17190190",
       "name": "Lucas Jang",
       "rank": 109,
+      "grade": "9",
       "rating": 1287,
       "points": 0,
       "state": "NY",
       "school": "NYNYCG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L7b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "110-Lucas Chen",
+      "id": "30165108",
       "name": "Lucas Chen",
       "rank": 110,
+      "grade": "9",
       "rating": 920,
       "points": 0,
       "state": "IL",
       "school": "ILCHWY",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L18b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "111-Ritika Nayak",
+      "id": "31413793",
       "name": "Ritika Nayak",
       "rank": 111,
+      "grade": "9",
       "rating": 1241,
       "points": 0,
       "state": "TX",
       "school": "TXRRRR",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #46",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L46b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "112-Daniel Garcia-Chamorro",
+      "id": "33405262",
       "name": "Daniel Garcia-Chamorro",
       "rank": 112,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L14b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "113-Asher Khanna",
+      "id": "31419532",
       "name": "Asher Khanna",
       "rank": 113,
+      "grade": "9",
       "rating": 727,
       "points": 0,
       "state": "NH",
       "school": "NHWIWH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L57w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "114-Spencer Axelrod",
+      "id": "31669642",
       "name": "Spencer Axelrod",
       "rank": 114,
+      "grade": "9",
       "rating": 1136,
       "points": 0,
       "state": "NJ",
       "school": "",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L34b",
+          "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "115-Orion Connor Wong",
+      "id": "33290769",
       "name": "Orion Connor Wong",
       "rank": 115,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "NY",
       "school": "NYBKER",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L12w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "116-Yauheniya Birych",
+      "id": "32105582",
       "name": "Yauheniya Birych",
       "rank": 116,
+      "grade": "9",
       "rating": 1064,
       "points": 0,
       "state": "FL",
       "school": "FLNMAA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L11w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "117-Abhinav Y Nidadavolu",
+      "id": "30182723",
       "name": "Abhinav Y Nidadavolu",
       "rank": 117,
+      "grade": "9",
       "rating": 914,
       "points": 0,
       "state": "FL",
       "school": "FLOROS",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L16w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "118-Lucas Sabater",
+      "id": "31463919",
       "name": "Lucas Sabater",
       "rank": 118,
+      "grade": "9",
       "rating": 1269,
       "points": 0,
       "state": "FL",
       "school": "FLHGHG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #52",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L52b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "119-Royal Puritz",
+      "id": "16468622",
       "name": "Royal Puritz",
       "rank": 119,
+      "grade": "9",
       "rating": 858,
       "points": 0,
       "state": "FL",
       "school": "FLMIZM",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L28w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "120-Alberto Civale",
+      "id": "33310962",
       "name": "Alberto Civale",
       "rank": 120,
+      "grade": "9",
       "rating": 120,
       "points": 0,
       "state": "FL",
       "school": "FLNMMA",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L24b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "121-Varick Mok",
+      "id": "17123020",
       "name": "Varick Mok",
       "rank": 121,
+      "grade": "9",
       "rating": 1274,
       "points": 0,
       "state": "CA",
       "school": "CAFMIH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L36w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "122-Yagnaveer Chandra Marthandan",
+      "id": "31014567",
       "name": "Yagnaveer Chandra Marthandan",
       "rank": 122,
+      "grade": "9",
       "rating": 720,
       "points": 0,
       "state": "NJ",
       "school": "NJMTMT",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L19b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "123-Aahan Gupta",
+      "id": "16708584",
       "name": "Aahan Gupta",
       "rank": 123,
+      "grade": "9",
       "rating": 1464,
       "points": 0,
       "state": "FL",
       "school": "FLLMLM",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L17b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "124-Sayrus Otero",
+      "id": "31534896",
       "name": "Sayrus Otero",
       "rank": 124,
+      "grade": "9",
       "rating": 976,
       "points": 0,
       "state": "FL",
       "school": "FLHGHG",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L8b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "125-Ritvika Gupta",
+      "id": "33343381",
       "name": "Ritvika Gupta",
       "rank": 125,
+      "grade": "9",
       "rating": 0,
       "points": 0,
       "state": "FL",
       "school": "FLPVAD",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L33w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "126-Jacer Caraballo",
+      "id": "30337414",
       "name": "Jacer Caraballo",
       "rank": 126,
+      "grade": "9",
       "rating": 1498,
       "points": 0,
       "state": "NY",
       "school": "NYNYSH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L1b",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "127-Sophie Rohrs",
+      "id": "16694060",
       "name": "Sophie Rohrs",
       "rank": 127,
+      "grade": "9",
       "rating": 1339,
       "points": 0,
       "state": "CT",
       "school": "NYNYTH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L37w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "128-Nivaan Shrivastava",
+      "id": "30075883",
       "name": "Nivaan Shrivastava",
       "rank": 128,
+      "grade": "9",
       "rating": 2169,
       "points": 0,
       "state": "NJ",
       "school": "NJEDEH",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #58",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "F58w",
+          "board": 0
+        }
+      ]
     },
     {
-      "id": "129-Jackson Wes Isenberg",
+      "id": "30721967",
       "name": "Jackson Wes Isenberg",
       "rank": 129,
+      "grade": "9",
       "rating": 1000,
       "points": 0,
       "state": "NY",
       "school": "NYBXET",
-      "pairings": []
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #60",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "F60w",
+          "board": 0
+        }
+      ]
     }
   ],
   "sectionName": "9th Grade Championship",
