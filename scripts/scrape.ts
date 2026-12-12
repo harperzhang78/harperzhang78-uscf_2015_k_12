@@ -10,7 +10,6 @@ function getLastUpdateTimestamp(): string {
   // Use current time as the actual scrape timestamp
   return new Date().toISOString();
 }
-}
 
 const outputDir = fileURLToPath(new URL('../public/data/', import.meta.url));
 
