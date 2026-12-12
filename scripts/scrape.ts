@@ -7,15 +7,9 @@ import * as cheerio from 'cheerio';
 import { BASE_URL, parseSections, parseStandings, parsePairings } from '../server/usChess.ts';
 
 function getLastUpdateTimestamp(): string {
-  try {
-    // Get the last commit time that touched public/data/
-    const result = execSync('git log -1 --format=%ct -- public/data/', { encoding: 'utf-8' }).trim();
-    const timestamp = parseInt(result, 10);
-    return timestamp > 0 ? new Date(timestamp * 1000).toISOString() : new Date().toISOString();
-  } catch {
-    // Fallback to current time if git is unavailable
-    return new Date().toISOString();
-  }
+  // Use current time as the actual scrape timestamp
+  return new Date().toISOString();
+}
 }
 
 const outputDir = fileURLToPath(new URL('../public/data/', import.meta.url));
