@@ -1,6 +1,18 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, Outlet } from 'react-router-dom';
 import { Trophy, Calendar, Home } from 'lucide-react';
+import { fetchSectionsWithTimestamp } from '../services/usChessService';
+
+  const [lastUpdated, setLastUpdated] = useState<string | null>(null);
+
+  useEffect(() => {
+    fetchSectionsWithTimestamp()
+      .then(data => {
+        const lastUpdated = Array.isArray(data) ? null : data.lastUpdated;
+        setLastUpdated(lastUpdated);
+      })
+      .catch(() => {});
+  }, []);
 
 export function Layout() {
   return (
@@ -26,6 +38,18 @@ export function Layout() {
             </Link>
           </nav>
         </div>
+        {lastUpdated && (
+          <div className="bg-indigo-700 py-2 text-center text-xs text-indigo-100">
+            Last updated: {new Date(lastUpdated).toLocaleString('en-US', {
+              year: 'numeric',
+              month: 'short',
+              day: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit',
+              timeZoneName: 'short'
+            })}
+          </div>
+        )}
       </header>
 
       <main className="container mx-auto px-4 py-8">
