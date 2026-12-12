@@ -3,6 +3,7 @@ import { Link, Outlet } from 'react-router-dom';
 import { Trophy, Calendar, Home } from 'lucide-react';
 import { fetchSectionsWithTimestamp } from '../services/usChessService';
 
+export function Layout() {
   const [lastUpdated, setLastUpdated] = useState<string | null>(null);
 
   useEffect(() => {
@@ -14,7 +15,6 @@ import { fetchSectionsWithTimestamp } from '../services/usChessService';
       .catch(() => {});
   }, []);
 
-export function Layout() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
       <header className="bg-indigo-600 text-white shadow-lg sticky top-0 z-50">
