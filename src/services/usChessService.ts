@@ -15,6 +15,15 @@ async function fetchJson<T>(url: string): Promise<T> {
   return response.json();
 }
 
+interface SectionsWithTimestamp {
+  sections: Section[];
+  lastUpdated: string;
+}
+
+export async function fetchSectionsWithTimestamp(): Promise<SectionsWithTimestamp> {
+  return fetchJson('/data/sections.json');
+}
+
 export function fetchSections(): Promise<Section[]> {
   return fetchJson('/data/sections.json');
 }

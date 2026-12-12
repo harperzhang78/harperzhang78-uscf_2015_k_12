@@ -2,23 +2,25 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Section } from '../data/mockData';
-import { fetchSections } from '../services/usChessService';
+import { fetchSectionsWithTimestamp } from '../services/usChessService';
 import { GraduationCap, ChevronRight, Loader2 } from 'lucide-react';
 
 export function Home() {
   const [sections, setSections] = useState<Section[]>([]);
   const [loading, setLoading] = useState(true);
+  const [lastUpdated, setLastUpdated] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const loadSections = async () => {
     setLoading(true);
     setError(null);
     try {
-      const data = await fetchSections();
-      if (data.length === 0) {
+      const data = await fetchSectionsWithTimestamp();
+      if (data.sections.length === 0) {
         setError('No sections found. The tournament data may not be available yet, or the data source is temporarily unreachable.');
       } else {
-        setSections(data);
+        setSections(data.sections);
+      setLastUpdated(data.lastUpdated);
       }
     } catch (e) {
       console.error('Failed to load sections:', e);
@@ -42,6 +44,25 @@ export function Home() {
         <h2 className="text-4xl font-extrabold text-slate-900 mb-4">Select Your Section</h2>
         <p className="text-lg text-slate-600 max-w-2xl mx-auto">
           Choose a grade level to view pairings, standings, and player statistics for the 2026 National K-12 Grade Championship.
+      {lastUpdated && (
+        <motion.div 
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.2 }}
+          className="text-center mb-8"
+        >
+          <p className="text-sm text-slate-500">
+            Last updated: {new Date(lastUpdated).toLocaleString('en-US', { 
+              year: 'numeric', 
+              month: 'short', 
+              day: 'numeric', 
+              hour: '2-digit', 
+              minute: '2-digit',
+              timeZoneName: 'short'
+            })}
+          </p>
+        </motion.div>
+      )}
         </p>
       </motion.div>
 
