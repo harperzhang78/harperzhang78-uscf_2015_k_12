@@ -1,97 +1,100 @@
-[
-  {
-    "id": "1",
-    "name": "1st Grade Championship",
-    "gradeLevel": "1"
-  },
-  {
-    "id": "2",
-    "name": "2nd Grade Championship",
-    "gradeLevel": "2"
-  },
-  {
-    "id": "3",
-    "name": "3rd Grade Championship",
-    "gradeLevel": "3"
-  },
-  {
-    "id": "4",
-    "name": "4th Grade Championship",
-    "gradeLevel": "4"
-  },
-  {
-    "id": "5",
-    "name": "5th Grade Championship",
-    "gradeLevel": "5"
-  },
-  {
-    "id": "6",
-    "name": "6th Grade Championship",
-    "gradeLevel": "6"
-  },
-  {
-    "id": "7",
-    "name": "7th Grade Championship",
-    "gradeLevel": "7"
-  },
-  {
-    "id": "8",
-    "name": "8th Grade Championship",
-    "gradeLevel": "8"
-  },
-  {
-    "id": "9",
-    "name": "9th Grade Championship",
-    "gradeLevel": "9"
-  },
-  {
-    "id": "10",
-    "name": "10th Grade Championship",
-    "gradeLevel": "10"
-  },
-  {
-    "id": "11",
-    "name": "11th Grade Championship",
-    "gradeLevel": "11"
-  },
-  {
-    "id": "12",
-    "name": "Section 12",
-    "gradeLevel": "12"
-  },
-  {
-    "id": "bug",
-    "name": "Bughouse",
-    "gradeLevel": ""
-  },
-  {
-    "id": "ffc",
-    "name": "Friends & Family - Combined",
-    "gradeLevel": ""
-  },
-  {
-    "id": "ffr",
-    "name": "Friends & Family - Rated",
-    "gradeLevel": ""
-  },
-  {
-    "id": "ffu",
-    "name": "Friends & Family - Unrated",
-    "gradeLevel": ""
-  },
-  {
-    "id": "k",
-    "name": "Kindergarten Championship",
-    "gradeLevel": "K"
-  },
-  {
-    "id": "k6blitz",
-    "name": "Blitz K-6",
-    "gradeLevel": "6"
-  },
-  {
-    "id": "k12blitz",
-    "name": "Blitz K-12",
-    "gradeLevel": "12"
-  }
-]
+{
+  "sections": [
+    {
+      "id": "1",
+      "name": "1st Grade Championship",
+      "gradeLevel": "1"
+    },
+    {
+      "id": "2",
+      "name": "2nd Grade Championship",
+      "gradeLevel": "2"
+    },
+    {
+      "id": "3",
+      "name": "3rd Grade Championship",
+      "gradeLevel": "3"
+    },
+    {
+      "id": "4",
+      "name": "4th Grade Championship",
+      "gradeLevel": "4"
+    },
+    {
+      "id": "5",
+      "name": "5th Grade Championship",
+      "gradeLevel": "5"
+    },
+    {
+      "id": "6",
+      "name": "6th Grade Championship",
+      "gradeLevel": "6"
+    },
+    {
+      "id": "7",
+      "name": "7th Grade Championship",
+      "gradeLevel": "7"
+    },
+    {
+      "id": "8",
+      "name": "8th Grade Championship",
+      "gradeLevel": "8"
+    },
+    {
+      "id": "9",
+      "name": "9th Grade Championship",
+      "gradeLevel": "9"
+    },
+    {
+      "id": "10",
+      "name": "10th Grade Championship",
+      "gradeLevel": "10"
+    },
+    {
+      "id": "11",
+      "name": "11th Grade Championship",
+      "gradeLevel": "11"
+    },
+    {
+      "id": "12",
+      "name": "Section 12",
+      "gradeLevel": "12"
+    },
+    {
+      "id": "bug",
+      "name": "Bughouse",
+      "gradeLevel": ""
+    },
+    {
+      "id": "ffc",
+      "name": "Friends & Family - Combined",
+      "gradeLevel": ""
+    },
+    {
+      "id": "ffr",
+      "name": "Friends & Family - Rated",
+      "gradeLevel": ""
+    },
+    {
+      "id": "ffu",
+      "name": "Friends & Family - Unrated",
+      "gradeLevel": ""
+    },
+    {
+      "id": "k",
+      "name": "Kindergarten Championship",
+      "gradeLevel": "K"
+    },
+    {
+      "id": "k6blitz",
+      "name": "Blitz K-6",
+      "gradeLevel": "6"
+    },
+    {
+      "id": "k12blitz",
+      "name": "Blitz K-12",
+      "gradeLevel": "12"
+    }
+  ],
+  "lastUpdated": "2026-12-12T02:37:13.000Z"
+}
