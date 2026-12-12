@@ -17,7 +17,7 @@ say() { printf '[%s] %s\n' "$(date -Is)" "$*"; }
 # Match the real Chrome UA used to obtain the Cloudflare clearance cookie.
 export USCHESS_USER_AGENT="${USCHESS_USER_AGENT:-Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36}"
 
-cooldown=${AUTO_SCRAPE_COOLDOWN_SECONDS:-900}
+cooldown=${AUTO_SCRAPE_COOLDOWN_SECONDS:-60}
 if [[ ! $cooldown =~ ^[0-9]{1,7}$ ]]; then
   say 'Invalid AUTO_SCRAPE_COOLDOWN_SECONDS.'
   exit 1
