@@ -16,11 +16,13 @@ export function Home() {
     setError(null);
     try {
       const data = await fetchSectionsWithTimestamp();
-      if (data.sections.length === 0) {
+      const sections = Array.isArray(data) ? data : data.sections;
+      const lastUpdated = Array.isArray(data) ? null : data.lastUpdated;
+      if (sections.length === 0) {
         setError('No sections found. The tournament data may not be available yet, or the data source is temporarily unreachable.');
       } else {
-        setSections(data.sections);
-      setLastUpdated(data.lastUpdated);
+        setSections(sections);
+        setLastUpdated(lastUpdated);
       }
     } catch (e) {
       console.error('Failed to load sections:', e);
