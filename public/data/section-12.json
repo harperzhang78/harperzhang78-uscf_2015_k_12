@@ -6,279 +6,48 @@
       "rank": 1,
       "grade": "12",
       "rating": 2591,
-      "points": 4,
+      "points": 4.5,
       "state": "NY",
       "school": "",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #42",
+          "opponentName": "Opponent #35",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W42w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #18",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W18b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #12",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W12w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #8",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W8b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15346712",
-      "name": "IM Erick Zhao",
-      "rank": 2,
-      "grade": "12",
-      "rating": 2540,
-      "points": 3.5,
-      "state": "PA",
-      "school": "PAPTWT",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #43",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W43b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #17",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W17w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #21",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W21b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #5",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D5w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16019966",
-      "name": "FM Logan C Shafer",
-      "rank": 3,
-      "grade": "12",
-      "rating": 2381,
-      "points": 3.5,
-      "state": "TX",
-      "school": "TXWAHM",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #44",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W44w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #19",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W19b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #34",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W34w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #6",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D6b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15349011",
-      "name": "FM Ronen Wilson",
-      "rank": 4,
-      "grade": "12",
-      "rating": 2294,
-      "points": 3.5,
-      "state": "VA",
-      "school": "VAASBW",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #45",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W45b",
+          "rawResult": "W35w",
           "board": 0
         },
         {
           "round": 2,
           "opponentName": "Opponent #24",
           "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D24w",
+          "color": "B",
+          "result": "W",
+          "rawResult": "W24b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #26",
+          "opponentName": "Opponent #9",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W26w",
+          "rawResult": "W9w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #14",
+          "opponentName": "Opponent #5",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W14b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15560780",
-      "name": "Abhiram Sai Pothuri",
-      "rank": 5,
-      "grade": "12",
-      "rating": 2213,
-      "points": 3.5,
-      "state": "FL",
-      "school": "FLGAFS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #33",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W33w",
+          "rawResult": "W5b",
           "board": 0
         },
         {
-          "round": 2,
-          "opponentName": "Opponent #37",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W37b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #15",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W15w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #2",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D2b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16608942",
-      "name": "WIM Chloe Gaw",
-      "rank": 6,
-      "grade": "12",
-      "rating": 2185,
-      "points": 3.5,
-      "state": "NY",
-      "school": "NYNYCL",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #55",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W55b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #25",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W25w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #23",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W23b",
-          "board": 0
-        },
-        {
-          "round": 4,
+          "round": 5,
           "opponentName": "Opponent #3",
           "opponentRating": 0,
           "color": "W",
@@ -289,14 +58,14 @@
       ]
     },
     {
-      "id": "15840554",
-      "name": "Xavier Bruni",
-      "rank": 7,
+      "id": "16019966",
+      "name": "FM Logan C Shafer",
+      "rank": 2,
       "grade": "12",
-      "rating": 2106,
-      "points": 3.5,
-      "state": "AL",
-      "school": "ALMABJ",
+      "rating": 2381,
+      "points": 4.5,
+      "state": "TX",
+      "school": "TXWAHM",
       "pairings": [
         {
           "round": 1,
@@ -309,29 +78,152 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #20",
+          "opponentName": "Opponent #25",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W20b",
+          "rawResult": "W25b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #9",
+          "opponentName": "Opponent #21",
           "opponentRating": 0,
           "color": "W",
-          "result": "D",
-          "rawResult": "D9w",
+          "result": "W",
+          "rawResult": "W21w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #30",
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D7b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W11w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15346712",
+      "name": "IM Erick Zhao",
+      "rank": 3,
+      "grade": "12",
+      "rating": 2540,
+      "points": 4,
+      "state": "PA",
+      "school": "PAPTWT",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #36",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W30b",
+          "rawResult": "W36b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W23w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W13b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D11w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D1b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15349011",
+      "name": "FM Ronen Wilson",
+      "rank": 4,
+      "grade": "12",
+      "rating": 2294,
+      "points": 4,
+      "state": "VA",
+      "school": "VAASBW",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #51",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W51b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D19w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W30w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W16b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D7w",
           "board": 0
         }
       ]
@@ -339,38 +231,38 @@
     {
       "id": "16633636",
       "name": "Sunav Adhikari",
-      "rank": 8,
+      "rank": 5,
       "grade": "12",
       "rating": 2241,
-      "points": 3,
+      "points": 4,
       "state": "OH",
       "school": "OHCISH",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #54",
+          "opponentName": "Opponent #44",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W54w",
+          "rawResult": "W44w",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #35",
+          "opponentName": "Opponent #26",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W35b",
+          "rawResult": "W26b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #16",
+          "opponentName": "Opponent #18",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W16w",
+          "rawResult": "W18w",
           "board": 0
         },
         {
@@ -381,30 +273,144 @@
           "result": "L",
           "rawResult": "L1w",
           "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W15b",
+          "board": 0
         }
       ]
     },
     {
       "id": "16084553",
       "name": "Sritej Sai Sattaru",
-      "rank": 9,
+      "rank": 6,
       "grade": "12",
       "rating": 2227,
-      "points": 3,
+      "points": 4,
       "state": "FL",
       "school": "FLORLN",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #46",
+          "opponentName": "Opponent #52",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W46b",
+          "rawResult": "W52b",
           "board": 0
         },
         {
           "round": 2,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W38w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D15b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D10w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W22b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16608942",
+      "name": "WIM Chloe Gaw",
+      "rank": 7,
+      "grade": "12",
+      "rating": 2185,
+      "points": 4,
+      "state": "NY",
+      "school": "NYNYCL",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #65",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W65b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W29w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W17b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D2w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D4b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16590231",
+      "name": "Arav Patel",
+      "rank": 8,
+      "grade": "12",
+      "rating": 2185,
+      "points": 4,
+      "state": "FL",
+      "school": "FLSJCH",
+      "pairings": [
+        {
+          "round": 1,
           "opponentName": "Opponent #53",
           "opponentRating": 0,
           "color": "W",
@@ -413,117 +419,39 @@
           "board": 0
         },
         {
-          "round": 3,
-          "opponentName": "Opponent #7",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D7b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #13",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D13w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15970938",
-      "name": "Kyle Cheung",
-      "rank": 10,
-      "grade": "12",
-      "rating": 2198,
-      "points": 3,
-      "state": "NY",
-      "school": "NYBXBH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #47",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W47b",
-          "board": 0
-        },
-        {
           "round": 2,
-          "opponentName": "Opponent #36",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W36w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #14",
+          "opponentName": "Opponent #30",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L14b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #32",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W32w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16590231",
-      "name": "Arav Patel",
-      "rank": 11,
-      "grade": "12",
-      "rating": 2185,
-      "points": 3,
-      "state": "FL",
-      "school": "FLSJCH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #48",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W48w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #26",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L26b",
+          "rawResult": "L30b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #42",
+          "opponentName": "Opponent #35",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W42w",
+          "rawResult": "W35w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #37",
+          "opponentName": "Opponent #28",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W37b",
+          "rawResult": "W28b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W24w",
           "board": 0
         }
       ]
@@ -531,29 +459,29 @@
     {
       "id": "15860426",
       "name": "Jerry Yao",
-      "rank": 12,
+      "rank": 9,
       "grade": "12",
       "rating": 2146,
-      "points": 3,
+      "points": 4,
       "state": "FL",
       "school": "FLGAFS",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #57",
+          "opponentName": "Opponent #66",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W57b",
+          "rawResult": "W66b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #27",
+          "opponentName": "Opponent #39",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W27w",
+          "rawResult": "W39w",
           "board": 0
         },
         {
@@ -567,11 +495,20 @@
         },
         {
           "round": 4,
-          "opponentName": "Opponent #36",
+          "opponentName": "Opponent #27",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W36w",
+          "rawResult": "W27w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W23b",
           "board": 0
         }
       ]
@@ -579,68 +516,20 @@
     {
       "id": "15900267",
       "name": "Advait Nair",
-      "rank": 13,
+      "rank": 10,
       "grade": "12",
       "rating": 2133,
-      "points": 3,
+      "points": 4,
       "state": "FL",
       "school": "FLPVAD",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #49",
+          "opponentName": "Opponent #37",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W49w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #30",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D30b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #29",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W29w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #9",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D9b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16253356",
-      "name": "Justin Weicheng Zhang",
-      "rank": 14,
-      "grade": "12",
-      "rating": 2064,
-      "points": 3,
-      "state": "IL",
-      "school": "ILCHWY",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #51",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W51w",
+          "rawResult": "W37w",
           "board": 0
         },
         {
@@ -648,335 +537,56 @@
           "opponentName": "Opponent #31",
           "opponentRating": 0,
           "color": "B",
-          "result": "W",
-          "rawResult": "W31b",
+          "result": "D",
+          "rawResult": "D31b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #10",
+          "opponentName": "Opponent #41",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W10w",
+          "rawResult": "W41w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #4",
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D6b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #25",
           "opponentRating": 0,
           "color": "W",
-          "result": "L",
-          "rawResult": "L4w",
+          "result": "W",
+          "rawResult": "W25w",
           "board": 0
         }
       ]
     },
     {
-      "id": "17106686",
-      "name": "Dominic Paragua",
-      "rank": 15,
+      "id": "15560780",
+      "name": "Abhiram Sai Pothuri",
+      "rank": 11,
       "grade": "12",
-      "rating": 2063,
-      "points": 3,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #62",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W62b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #39",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W39w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #5",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L5b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #38",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W38w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15831064",
-      "name": "Jolie Huang",
-      "rank": 16,
-      "grade": "12",
-      "rating": 2019,
-      "points": 3,
+      "rating": 2213,
+      "points": 3.5,
       "state": "FL",
       "school": "FLGAFS",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #64",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W64b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #40",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W40w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #8",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L8b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #39",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W39w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16100492",
-      "name": "Cayden Jackson",
-      "rank": 17,
-      "grade": "12",
-      "rating": 2015,
-      "points": 3,
-      "state": "VA",
-      "school": "VASMJH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #65",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W65w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #2",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L2b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #44",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W44w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #41",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W41b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15429990",
-      "name": "Aiden Teitelman",
-      "rank": 18,
-      "grade": "12",
-      "rating": 2014,
-      "points": 3,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #66",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W66b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #1",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L1w",
-          "board": 0
-        },
-        {
-          "round": 3,
           "opponentName": "Opponent #45",
           "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W45b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #40",
-          "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W40w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31359642",
-      "name": "Neil Harit",
-      "rank": 19,
-      "grade": "12",
-      "rating": 1973,
-      "points": 3,
-      "state": "NC",
-      "school": "NCCAAK",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #68",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W68b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #3",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L3w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #43",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W43b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #46",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W46w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16287282",
-      "name": "Ken Wakida",
-      "rank": 20,
-      "grade": "12",
-      "rating": 1796,
-      "points": 3,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #80",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W80b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #7",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L7w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #50",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W50b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #34",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W34b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16285567",
-      "name": "Sudeep Vadderaju",
-      "rank": 21,
-      "grade": "12",
-      "rating": 2161,
-      "points": 2.5,
-      "state": "MO",
-      "school": "MOCEMS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #56",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W56w",
+          "rawResult": "W45w",
           "board": 0
         },
         {
@@ -990,20 +600,143 @@
         },
         {
           "round": 3,
-          "opponentName": "Opponent #2",
+          "opponentName": "Opponent #22",
           "opponentRating": 0,
           "color": "W",
-          "result": "L",
-          "rawResult": "L2w",
+          "result": "W",
+          "rawResult": "W22w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #26",
+          "opponentName": "Opponent #3",
           "opponentRating": 0,
           "color": "B",
           "result": "D",
-          "rawResult": "D26b",
+          "rawResult": "D3b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L2b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15970938",
+      "name": "Kyle Cheung",
+      "rank": 12,
+      "grade": "12",
+      "rating": 2198,
+      "points": 3.5,
+      "state": "NY",
+      "school": "NYBXBH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #46",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W46b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W27w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L16b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W34w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D18b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16285567",
+      "name": "Sudeep Vadderaju",
+      "rank": 13,
+      "grade": "12",
+      "rating": 2161,
+      "points": 3.5,
+      "state": "MO",
+      "school": "MOCEMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W47w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W40b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L3w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D30b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #41",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W41w",
           "board": 0
         }
       ]
@@ -1011,77 +744,86 @@
     {
       "id": "30072898",
       "name": "John Blomer",
-      "rank": 22,
+      "rank": 14,
       "grade": "12",
       "rating": 2108,
-      "points": 2.5,
+      "points": 3.5,
       "state": "MN",
       "school": "",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #58",
+          "opponentName": "Opponent #67",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W58b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #29",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D29w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #32",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L32b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #55",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W55w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16995547",
-      "name": "Louis Barry",
-      "rank": 23,
-      "grade": "12",
-      "rating": 2024,
-      "points": 2.5,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #63",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W63w",
+          "rawResult": "W67b",
           "board": 0
         },
         {
           "round": 2,
           "opponentName": "Opponent #41",
           "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D41w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L34b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #65",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W65w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W41b",
+          "rawResult": "W39b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15840554",
+      "name": "Xavier Bruni",
+      "rank": 15,
+      "grade": "12",
+      "rating": 2106,
+      "points": 3.5,
+      "state": "AL",
+      "school": "ALMABJ",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #54",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W54w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W20b",
           "board": 0
         },
         {
@@ -1089,8 +831,8 @@
           "opponentName": "Opponent #6",
           "opponentRating": 0,
           "color": "W",
-          "result": "L",
-          "rawResult": "L6w",
+          "result": "D",
+          "rawResult": "D6w",
           "board": 0
         },
         {
@@ -1098,8 +840,188 @@
           "opponentName": "Opponent #31",
           "opponentRating": 0,
           "color": "B",
+          "result": "W",
+          "rawResult": "W31b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L5w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16253356",
+      "name": "Justin Weicheng Zhang",
+      "rank": 16,
+      "grade": "12",
+      "rating": 2064,
+      "points": 3.5,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #55",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W55w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #42",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W42b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W12w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L4w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "B",
           "result": "D",
-          "rawResult": "D31b",
+          "rawResult": "D20b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16995547",
+      "name": "Louis Barry",
+      "rank": 17,
+      "grade": "12",
+      "rating": 2024,
+      "points": 3.5,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W57w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #43",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W43b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L7w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #42",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D42b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W40w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15831064",
+      "name": "Jolie Huang",
+      "rank": 18,
+      "grade": "12",
+      "rating": 2019,
+      "points": 3.5,
+      "state": "FL",
+      "school": "FLGAFS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #71",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W71b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W49w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L5b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W33w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D12w",
           "board": 0
         }
       ]
@@ -1107,59 +1029,11 @@
     {
       "id": "30294359",
       "name": "Nicolas Wethington",
-      "rank": 24,
+      "rank": 19,
       "grade": "12",
       "rating": 1994,
-      "points": 2.5,
+      "points": 3.5,
       "state": "FL",
-      "school": "",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #67",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W67w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #4",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D4b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #30",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L30w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #54",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W54b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "30119849",
-      "name": "Zane Collier",
-      "rank": 25,
-      "grade": "12",
-      "rating": 1916,
-      "points": 2.5,
-      "state": "PA",
       "school": "",
       "pairings": [
         {
@@ -1173,98 +1047,458 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #6",
+          "opponentName": "Opponent #4",
           "opponentRating": 0,
           "color": "B",
-          "result": "L",
-          "rawResult": "L6b",
+          "result": "D",
+          "rawResult": "D4b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #33",
+          "opponentName": "Opponent #31",
           "opponentRating": 0,
           "color": "W",
-          "result": "D",
-          "rawResult": "D33w",
+          "result": "L",
+          "rawResult": "L31w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #56",
+          "opponentName": "Opponent #44",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W56b",
+          "rawResult": "W44b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #42",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W42w",
           "board": 0
         }
       ]
     },
     {
-      "id": "30730684",
-      "name": "Jayden Chan",
-      "rank": 26,
+      "id": "16287282",
+      "name": "Ken Wakida",
+      "rank": 20,
       "grade": "12",
-      "rating": 1910,
-      "points": 2.5,
+      "rating": 1796,
+      "points": 3.5,
       "state": "NY",
-      "school": "NYBXBH",
+      "school": "NYNYSH",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #73",
+          "opponentName": "Opponent #82",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W73b",
+          "rawResult": "W82b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #11",
+          "opponentName": "Opponent #15",
           "opponentRating": 0,
           "color": "W",
-          "result": "W",
-          "rawResult": "W11w",
+          "result": "L",
+          "rawResult": "L15w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #4",
+          "opponentName": "Opponent #54",
           "opponentRating": 0,
           "color": "B",
-          "result": "L",
-          "rawResult": "L4b",
+          "result": "W",
+          "rawResult": "W54b",
           "board": 0
         },
         {
           "round": 4,
           "opponentName": "Opponent #21",
           "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W21b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
           "color": "W",
           "result": "D",
-          "rawResult": "D21w",
+          "rawResult": "D16w",
           "board": 0
         }
       ]
     },
     {
-      "id": "30264181",
-      "name": "Adit Zetshi",
-      "rank": 27,
+      "id": "15791966",
+      "name": "Abinav Dinesh",
+      "rank": 21,
       "grade": "12",
-      "rating": 1907,
-      "points": 2.5,
+      "rating": 2087,
+      "points": 3,
+      "state": "OH",
+      "school": "OHCISH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #68",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W68b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W32w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L2b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L20w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #45",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W45w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "17106686",
+      "name": "Dominic Paragua",
+      "rank": 22,
+      "grade": "12",
+      "rating": 2063,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #56",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W56b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W33w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L11b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W32w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L6w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16100492",
+      "name": "Cayden Jackson",
+      "rank": 23,
+      "grade": "12",
+      "rating": 2015,
+      "points": 3,
+      "state": "VA",
+      "school": "VASMJH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #58",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W58w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #50",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W50w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #43",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W43b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L9w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15429990",
+      "name": "Aiden Teitelman",
+      "rank": 24,
+      "grade": "12",
+      "rating": 2014,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #59",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W59b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L1w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #51",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W51b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W49w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L8b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31359642",
+      "name": "Neil Harit",
+      "rank": 25,
+      "grade": "12",
+      "rating": 1973,
+      "points": 3,
       "state": "NC",
-      "school": "NCCRGL",
+      "school": "NCCAAK",
       "pairings": [
         {
           "round": 1,
           "opponentName": "Opponent #60",
           "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W60b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L2w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W36b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #52",
+          "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W60w",
+          "rawResult": "W52w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L10b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15626781",
+      "name": "William Wang",
+      "rank": 26,
+      "grade": "12",
+      "rating": 1934,
+      "points": 3,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #81",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W81b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L5w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #52",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L52b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W57w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #50",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W50b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31124780",
+      "name": "Shu Chen",
+      "rank": 27,
+      "grade": "12",
+      "rating": 1933,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W62w",
           "board": 0
         },
         {
@@ -1278,33 +1512,156 @@
         },
         {
           "round": 3,
-          "opponentName": "Opponent #56",
+          "opponentName": "Opponent #53",
           "opponentRating": 0,
           "color": "W",
-          "result": "D",
-          "rawResult": "D56w",
+          "result": "W",
+          "rawResult": "W53w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #57",
+          "opponentName": "Opponent #9",
           "opponentRating": 0,
           "color": "B",
+          "result": "L",
+          "rawResult": "L9b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #51",
+          "opponentRating": 0,
+          "color": "W",
           "result": "W",
-          "rawResult": "W57b",
+          "rawResult": "W51w",
           "board": 0
         }
       ]
     },
     {
-      "id": "15800411",
-      "name": "Noah Gillston",
+      "id": "15887402",
+      "name": "Harper Wallace",
       "rank": 28,
       "grade": "12",
-      "rating": 1876,
-      "points": 2.5,
+      "rating": 1918,
+      "points": 3,
       "state": "NY",
-      "school": "NYNYFS",
+      "school": "NYNYCG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #63",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W63b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L11w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #46",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W46b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L8w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #52",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W52b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30119849",
+      "name": "Zane Collier",
+      "rank": 29,
+      "grade": "12",
+      "rating": 1916,
+      "points": 3,
+      "state": "PA",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #73",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W73w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L7b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #45",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D45w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W47b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D31w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30730684",
+      "name": "Jayden Chan",
+      "rank": 30,
+      "grade": "12",
+      "rating": 1910,
+      "points": 3,
+      "state": "NY",
+      "school": "NYBXBH",
       "pairings": [
         {
           "round": 1,
@@ -1317,42 +1674,450 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #21",
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W8w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L4b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D13w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D34b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16458281",
+      "name": "David Shen",
+      "rank": 31,
+      "grade": "12",
+      "rating": 1820,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #70",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W70b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D10w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W19b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #15",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L21w",
+          "rawResult": "L15w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D29b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16624874",
+      "name": "Tyler Hiroshi Horiuchi",
+      "rank": 32,
+      "grade": "12",
+      "rating": 1797,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W76w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L21b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W37w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L22b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #53",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W53w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16108126",
+      "name": "Caden Cao",
+      "rank": 33,
+      "grade": "12",
+      "rating": 1785,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #78",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W78w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L22b",
           "board": 0
         },
         {
           "round": 3,
           "opponentName": "Opponent #55",
           "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D55b",
+          "color": "W",
+          "result": "W",
+          "rawResult": "W55w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #58",
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L18b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #64",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W58w",
+          "rawResult": "W64w",
           "board": 0
         }
       ]
     },
     {
-      "id": "16397422",
-      "name": "Kory Chen",
-      "rank": 29,
+      "id": "30317559",
+      "name": "Tristan Lucas Squire",
+      "rank": 34,
       "grade": "12",
-      "rating": 1845,
-      "points": 2.5,
+      "rating": 1758,
+      "points": 3,
+      "state": "FL",
+      "school": "FLWIWP",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #77",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W77b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W14w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L12b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D30w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15558067",
+      "name": "Oliver Hua",
+      "rank": 35,
+      "grade": "12",
+      "rating": 1610,
+      "points": 3,
       "state": "NY",
       "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L1b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #59",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W59w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L8b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #71",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W71w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #54",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W54b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16110640",
+      "name": "Milana Ward",
+      "rank": 36,
+      "grade": "12",
+      "rating": 1599,
+      "points": 3,
+      "state": "NY",
+      "school": "NYNYCG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L3w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #58",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W58b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L25w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #72",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W72b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #55",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W55w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31765481",
+      "name": "Anikait Gollakoti",
+      "rank": 37,
+      "grade": "12",
+      "rating": 1296,
+      "points": 3,
+      "state": "FL",
+      "school": "FLORLN",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L10b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #70",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W70w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L32b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W62w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W49b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16383244",
+      "name": "Agrim Kumar",
+      "rank": 38,
+      "grade": "12",
+      "rating": 1969,
+      "points": 2.5,
+      "state": "FL",
+      "school": "FLJASC",
       "pairings": [
         {
           "round": 1,
@@ -1365,42 +2130,108 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #22",
+          "opponentName": "Opponent #6",
           "opponentRating": 0,
           "color": "B",
-          "result": "D",
-          "rawResult": "D22b",
+          "result": "L",
+          "rawResult": "L6b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #13",
+          "opponentName": "Opponent #44",
           "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L13b",
+          "color": "W",
+          "result": "D",
+          "rawResult": "D44w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #59",
+          "opponentName": "Opponent #45",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L45b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #66",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W59w",
+          "rawResult": "W66w",
           "board": 0
         }
       ]
     },
     {
-      "id": "16458281",
-      "name": "David Shen",
-      "rank": 30,
+      "id": "30264181",
+      "name": "Adit Zetshi",
+      "rank": 39,
       "grade": "12",
-      "rating": 1820,
+      "rating": 1907,
+      "points": 2.5,
+      "state": "NC",
+      "school": "NCCRGL",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #48",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W48w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L9b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D47w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #66",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W66b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L14w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15800411",
+      "name": "Noah Gillston",
+      "rank": 40,
+      "grade": "12",
+      "rating": 1876,
       "points": 2.5,
       "state": "NY",
-      "school": "NYNYCG",
+      "school": "NYNYFS",
       "pairings": [
         {
           "round": 1,
@@ -1416,26 +2247,92 @@
           "opponentName": "Opponent #13",
           "opponentRating": 0,
           "color": "W",
-          "result": "D",
-          "rawResult": "D13w",
+          "result": "L",
+          "rawResult": "L13w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #24",
+          "opponentName": "Opponent #65",
           "opponentRating": 0,
           "color": "B",
-          "result": "W",
-          "rawResult": "W24b",
+          "result": "D",
+          "rawResult": "D65b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #7",
+          "opponentName": "Opponent #67",
           "opponentRating": 0,
           "color": "W",
+          "result": "W",
+          "rawResult": "W67w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "B",
           "result": "L",
-          "rawResult": "L7w",
+          "rawResult": "L17b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16397422",
+      "name": "Kory Chen",
+      "rank": 41,
+      "grade": "12",
+      "rating": 1845,
+      "points": 2.5,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #69",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W69w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D14b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L10b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #68",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W68w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L13b",
           "board": 0
         }
       ]
@@ -1443,7 +2340,7 @@
     {
       "id": "30807177",
       "name": "Adwait Nair",
-      "rank": 31,
+      "rank": 42,
       "grade": "12",
       "rating": 1781,
       "points": 2.5,
@@ -1452,195 +2349,60 @@
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #82",
+          "opponentName": "Opponent #80",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W82b",
+          "rawResult": "W80b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #14",
+          "opponentName": "Opponent #16",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L14w",
+          "rawResult": "L16w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #62",
+          "opponentName": "Opponent #56",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W62b",
+          "rawResult": "W56b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #23",
+          "opponentName": "Opponent #17",
           "opponentRating": 0,
           "color": "W",
           "result": "D",
-          "rawResult": "D23w",
+          "rawResult": "D17w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L19b",
           "board": 0
         }
       ]
     },
     {
-      "id": "30317559",
-      "name": "Tristan Lucas Squire",
-      "rank": 32,
+      "id": "15786271",
+      "name": "Everett Shupe",
+      "rank": 43,
       "grade": "12",
-      "rating": 1758,
+      "rating": 1732,
       "points": 2.5,
-      "state": "FL",
-      "school": "FLWIWP",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Unknown",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "Pending",
-          "rawResult": "H",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #76",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W76b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #22",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W22w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #10",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L10b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32790000",
-      "name": "Raymond Chen",
-      "rank": 33,
-      "grade": "12",
-      "rating": 1482,
-      "points": 2.5,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #5",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L5b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #71",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W71w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #25",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D25b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #53",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W53w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15791966",
-      "name": "Abinav Dinesh",
-      "rank": 34,
-      "grade": "12",
-      "rating": 2087,
-      "points": 2,
-      "state": "OH",
-      "school": "OHCISH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #59",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W59b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #38",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W38w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #3",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L3b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #20",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L20w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15626781",
-      "name": "William Wang",
-      "rank": 35,
-      "grade": "12",
-      "rating": 1934,
-      "points": 2,
-      "state": "IL",
-      "school": "ILCHWY",
+      "state": "TX",
+      "school": "",
       "pairings": [
         {
           "round": 1,
@@ -1653,93 +2415,15 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #8",
+          "opponentName": "Opponent #17",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L8w",
+          "rawResult": "L17w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #46",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L46b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #63",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W63w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31124780",
-      "name": "Shu Chen",
-      "rank": 36,
-      "grade": "12",
-      "rating": 1933,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #70",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W70w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #10",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L10b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #48",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W48w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #12",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L12b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15887402",
-      "name": "Harper Wallace",
-      "rank": 37,
-      "grade": "12",
-      "rating": 1918,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": [
-        {
-          "round": 1,
           "opponentName": "Opponent #71",
           "opponentRating": 0,
           "color": "B",
@@ -1748,199 +2432,7 @@
           "board": 0
         },
         {
-          "round": 2,
-          "opponentName": "Opponent #5",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L5w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #47",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W47b",
-          "board": 0
-        },
-        {
           "round": 4,
-          "opponentName": "Opponent #11",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L11w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16624874",
-      "name": "Tyler Hiroshi Horiuchi",
-      "rank": 38,
-      "grade": "12",
-      "rating": 1797,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #78",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W78w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #34",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L34b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #49",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W49w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #15",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L15b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16108126",
-      "name": "Caden Cao",
-      "rank": 39,
-      "grade": "12",
-      "rating": 1785,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #77",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W77w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #15",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L15b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #51",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W51w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #16",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L16b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "17044610",
-      "name": "Aziz Abdijalilov",
-      "rank": 40,
-      "grade": "12",
-      "rating": 1763,
-      "points": 2,
-      "state": "NY",
-      "school": "NYBKBT",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #52",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W52w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #16",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L16b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #63",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W63w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #18",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L18b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "15786271",
-      "name": "Everett Shupe",
-      "rank": 41,
-      "grade": "12",
-      "rating": 1732,
-      "points": 2,
-      "state": "TX",
-      "school": "",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #81",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W81b",
-          "board": 0
-        },
-        {
-          "round": 2,
           "opponentName": "Opponent #23",
           "opponentRating": 0,
           "color": "W",
@@ -1949,103 +2441,55 @@
           "board": 0
         },
         {
-          "round": 3,
-          "opponentName": "Opponent #64",
+          "round": 5,
+          "opponentName": "Opponent #46",
           "opponentRating": 0,
           "color": "B",
-          "result": "W",
-          "rawResult": "W64b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #17",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L17w",
+          "result": "D",
+          "rawResult": "D46b",
           "board": 0
         }
       ]
     },
     {
-      "id": "15558067",
-      "name": "Oliver Hua",
-      "rank": 42,
+      "id": "16064042",
+      "name": "Andy Cao",
+      "rank": 44,
       "grade": "12",
-      "rating": 1610,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYSH",
+      "rating": 1556,
+      "points": 2.5,
+      "state": "IL",
+      "school": "ILCHWY",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #1",
+          "opponentName": "Opponent #5",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L1b",
+          "rawResult": "L5b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #66",
+          "opponentName": "Opponent #81",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W66w",
+          "rawResult": "W81w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #11",
+          "opponentName": "Opponent #38",
           "opponentRating": 0,
           "color": "B",
-          "result": "L",
-          "rawResult": "L11b",
+          "result": "D",
+          "rawResult": "D38b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #64",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W64w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16110640",
-      "name": "Milana Ward",
-      "rank": 43,
-      "grade": "12",
-      "rating": 1599,
-      "points": 2,
-      "state": "NY",
-      "school": "NYNYCG",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #2",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L2w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #65",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W65b",
-          "board": 0
-        },
-        {
-          "round": 3,
           "opponentName": "Opponent #19",
           "opponentRating": 0,
           "color": "W",
@@ -2054,7 +2498,7 @@
           "board": 0
         },
         {
-          "round": 4,
+          "round": 5,
           "opponentName": "Opponent #67",
           "opponentRating": 0,
           "color": "B",
@@ -2065,9 +2509,294 @@
       ]
     },
     {
+      "id": "32790000",
+      "name": "Raymond Chen",
+      "rank": 45,
+      "grade": "12",
+      "rating": 1482,
+      "points": 2.5,
+      "state": "NY",
+      "school": "NYNYSH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L11b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #63",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W63w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D29b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W38w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L21b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31793905",
+      "name": "Kushal Rajiv",
+      "rank": 46,
+      "grade": "12",
+      "rating": 1454,
+      "points": 2.5,
+      "state": "CA",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L12w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W62b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L28w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #61",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W61b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #43",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D43w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16422322",
+      "name": "Paras Cherukuri",
+      "rank": 47,
+      "grade": "12",
+      "rating": 1375,
+      "points": 2.5,
+      "state": "IL",
+      "school": "ILCHWY",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L13b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #75",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W75w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D39b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L29w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #68",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W68b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31400363",
+      "name": "David Paul Graham",
+      "rank": 48,
+      "grade": "12",
+      "rating": 527,
+      "points": 2.5,
+      "state": "FL",
+      "school": "FLCTCH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L39b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #66",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D66w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #67",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L67b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #77",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W77w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #65",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W65b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "17044610",
+      "name": "Aziz Abdijalilov",
+      "rank": 49,
+      "grade": "12",
+      "rating": 1763,
+      "points": 2,
+      "state": "NY",
+      "school": "NYBKBT",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #64",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W64w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L18b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W57w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L24b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L37w",
+          "board": 0
+        }
+      ]
+    },
+    {
       "id": "32398018",
       "name": "Sophia Cao",
-      "rank": 44,
+      "rank": 50,
       "grade": "12",
       "rating": 1559,
       "points": 2,
@@ -2076,38 +2805,47 @@
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #3",
+          "opponentName": "Opponent #2",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L3b",
+          "rawResult": "L2b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #68",
+          "opponentName": "Opponent #60",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W68w",
+          "rawResult": "W60w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #17",
+          "opponentName": "Opponent #23",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L17b",
+          "rawResult": "L23b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #66",
+          "opponentName": "Opponent #59",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W66w",
+          "rawResult": "W59w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L26w",
           "board": 0
         }
       ]
@@ -2115,7 +2853,7 @@
     {
       "id": "32015595",
       "name": "Leo Zamichiei",
-      "rank": 45,
+      "rank": 51,
       "grade": "12",
       "rating": 1517,
       "points": 2,
@@ -2133,29 +2871,38 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #67",
+          "opponentName": "Opponent #72",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W67b",
+          "rawResult": "W72b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #18",
+          "opponentName": "Opponent #24",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L18w",
+          "rawResult": "L24w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #65",
+          "opponentName": "Opponent #58",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W65b",
+          "rawResult": "W58b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L27b",
           "board": 0
         }
       ]
@@ -2163,444 +2910,12 @@
     {
       "id": "16118652",
       "name": "Josiah Sillau",
-      "rank": 46,
+      "rank": 52,
       "grade": "12",
       "rating": 1516,
       "points": 2,
       "state": "NY",
       "school": "NYNRSH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #9",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L9w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #69",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W69b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #35",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W35w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #19",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L19b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31793905",
-      "name": "Kushal Rajiv",
-      "rank": 47,
-      "grade": "12",
-      "rating": 1454,
-      "points": 2,
-      "state": "CA",
-      "school": "",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #10",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L10w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #70",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W70b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #37",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L37w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #69",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W69b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31278231",
-      "name": "Kaiden Taing",
-      "rank": 48,
-      "grade": "12",
-      "rating": 1450,
-      "points": 2,
-      "state": "FL",
-      "school": "FLWIWP",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #11",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L11b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #73",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W73w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #36",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L36b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #68",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W68w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31765481",
-      "name": "Anikait Gollakoti",
-      "rank": 49,
-      "grade": "12",
-      "rating": 1296,
-      "points": 2,
-      "state": "FL",
-      "school": "FLORLN",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #13",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L13b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #75",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W75w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #38",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L38b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #70",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W70w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32347582",
-      "name": "Kostiantyn Lapko",
-      "rank": 50,
-      "grade": "12",
-      "rating": 1166,
-      "points": 2,
-      "state": "NY",
-      "school": "NYBKER",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #7",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L7b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #80",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W80w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #20",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L20w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #72",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W72b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32209183",
-      "name": "Zohirshoh Shodmonqulov",
-      "rank": 51,
-      "grade": "12",
-      "rating": 1105,
-      "points": 2,
-      "state": "NY",
-      "school": "NYBKER",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #14",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L14b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #82",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W82w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #39",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L39b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #77",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W77w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "33374850",
-      "name": "Nelson Garcia",
-      "rank": 52,
-      "grade": "12",
-      "rating": 0,
-      "points": 2,
-      "state": "FL",
-      "school": "FLMIMS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #40",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L40b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #64",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L64w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #79",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W79b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #62",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W62w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16383244",
-      "name": "Agrim Kumar",
-      "rank": 53,
-      "grade": "12",
-      "rating": 1969,
-      "points": 1.5,
-      "state": "FL",
-      "school": "FLJASC",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #69",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W69w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #9",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L9b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #54",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D54w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #33",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L33b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16064042",
-      "name": "Andy Cao",
-      "rank": 54,
-      "grade": "12",
-      "rating": 1556,
-      "points": 1.5,
-      "state": "IL",
-      "school": "ILCHWY",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #8",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L8b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #79",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W79w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #53",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D53b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #24",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L24w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32080723",
-      "name": "Cristhian Osorio",
-      "rank": 55,
-      "grade": "12",
-      "rating": 1376,
-      "points": 1.5,
-      "state": "FL",
-      "school": "FLMIMS",
       "pairings": [
         {
           "round": 1,
@@ -2613,50 +2928,59 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #72",
+          "opponentName": "Opponent #61",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W72b",
+          "rawResult": "W61b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #28",
+          "opponentName": "Opponent #26",
           "opponentRating": 0,
           "color": "W",
-          "result": "D",
-          "rawResult": "D28w",
+          "result": "W",
+          "rawResult": "W26w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #22",
+          "opponentName": "Opponent #25",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L22b",
+          "rawResult": "L25b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L28w",
           "board": 0
         }
       ]
     },
     {
-      "id": "16422322",
-      "name": "Paras Cherukuri",
-      "rank": 56,
+      "id": "31278231",
+      "name": "Kaiden Taing",
+      "rank": 53,
       "grade": "12",
-      "rating": 1375,
-      "points": 1.5,
-      "state": "IL",
-      "school": "ILCHWY",
+      "rating": 1450,
+      "points": 2,
+      "state": "FL",
+      "school": "FLWIWP",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #21",
+          "opponentName": "Opponent #8",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L21b",
+          "rawResult": "L8b",
           "board": 0
         },
         {
@@ -2673,78 +2997,153 @@
           "opponentName": "Opponent #27",
           "opponentRating": 0,
           "color": "B",
-          "result": "D",
-          "rawResult": "D27b",
+          "result": "L",
+          "rawResult": "L27b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #25",
+          "opponentName": "Opponent #60",
           "opponentRating": 0,
           "color": "W",
+          "result": "W",
+          "rawResult": "W60w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
           "result": "L",
-          "rawResult": "L25w",
+          "rawResult": "L32b",
           "board": 0
         }
       ]
     },
     {
-      "id": "32279028",
-      "name": "Ashley Onofre",
-      "rank": 57,
+      "id": "32347582",
+      "name": "Kostiantyn Lapko",
+      "rank": 54,
       "grade": "12",
-      "rating": 1310,
-      "points": 1.5,
+      "rating": 1166,
+      "points": 2,
       "state": "NY",
       "school": "NYBKER",
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #12",
+          "opponentName": "Opponent #15",
           "opponentRating": 0,
-          "color": "W",
+          "color": "B",
           "result": "L",
-          "rawResult": "L12w",
+          "rawResult": "L15b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #60",
+          "opponentName": "Opponent #82",
           "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D60b",
+          "color": "W",
+          "result": "W",
+          "rawResult": "W82w",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #76",
+          "opponentName": "Opponent #20",
           "opponentRating": 0,
           "color": "W",
-          "result": "W",
-          "rawResult": "W76w",
+          "result": "L",
+          "rawResult": "L20w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #27",
+          "opponentName": "Opponent #73",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W73b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #35",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L27w",
+          "rawResult": "L35w",
           "board": 0
         }
       ]
     },
     {
-      "id": "31457233",
-      "name": "Angel Vargas",
-      "rank": 58,
+      "id": "32209183",
+      "name": "Zohirshoh Shodmonqulov",
+      "rank": 55,
       "grade": "12",
-      "rating": 1243,
-      "points": 1.5,
+      "rating": 1105,
+      "points": 2,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L16b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #80",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W80w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L33b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #78",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W78w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L36b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16660176",
+      "name": "Serafim Ielizarov",
+      "rank": 56,
+      "grade": "12",
+      "rating": 1060,
+      "points": 2,
       "state": "FL",
-      "school": "FLMIMS",
+      "school": "FLNMMA",
       "pairings": [
         {
           "round": 1,
@@ -2757,221 +3156,38 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #61",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "D",
-          "rawResult": "D61b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #60",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W60w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #28",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L28b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "30536010",
-      "name": "Sheldon Taylor",
-      "rank": 59,
-      "grade": "12",
-      "rating": 1115,
-      "points": 1.5,
-      "state": "NY",
-      "school": "NYBKER",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #34",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L34w",
-          "board": 0
-        },
-        {
-          "round": 2,
           "opponentName": "Opponent #78",
           "opponentRating": 0,
           "color": "B",
-          "result": "D",
-          "rawResult": "D78b",
+          "result": "W",
+          "rawResult": "W78b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #61",
+          "opponentName": "Opponent #42",
           "opponentRating": 0,
           "color": "W",
-          "result": "W",
-          "rawResult": "W61w",
+          "result": "L",
+          "rawResult": "L42w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #29",
+          "opponentName": "Opponent #64",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L29b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31400363",
-      "name": "David Paul Graham",
-      "rank": 60,
-      "grade": "12",
-      "rating": 527,
-      "points": 1.5,
-      "state": "FL",
-      "school": "FLCTCH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #27",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L27b",
+          "rawResult": "L64b",
           "board": 0
         },
         {
-          "round": 2,
-          "opponentName": "Opponent #57",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D57w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #58",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L58b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #76",
+          "round": 5,
+          "opponentName": "Opponent #69",
           "opponentRating": 0,
           "color": "W",
           "result": "W",
-          "rawResult": "W76w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31414649",
-      "name": "Aiden Charles Bryan",
-      "rank": 61,
-      "grade": "12",
-      "rating": 439,
-      "points": 1.5,
-      "state": "FL",
-      "school": "FLCTCH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #29",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L29b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #58",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D58w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #59",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L59b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #78",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W78w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "16660176",
-      "name": "Serafim Ielizarov",
-      "rank": 62,
-      "grade": "12",
-      "rating": 1060,
-      "points": 1,
-      "state": "FL",
-      "school": "FLNMMA",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #15",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L15w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #77",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W77b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #31",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L31w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #52",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L52b",
+          "rawResult": "W69w",
           "board": 0
         }
       ]
@@ -2979,108 +3195,12 @@
     {
       "id": "30308911",
       "name": "David Cabrera",
-      "rank": 63,
+      "rank": 57,
       "grade": "12",
       "rating": 1044,
-      "points": 1,
+      "points": 2,
       "state": "FL",
       "school": "FLDODS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #23",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L23b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #81",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "W",
-          "rawResult": "W81w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #40",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L40b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #35",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L35b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "30801669",
-      "name": "Matheo Francisco Amado",
-      "rank": 64,
-      "grade": "12",
-      "rating": 1042,
-      "points": 1,
-      "state": "FL",
-      "school": "FLNMMA",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #16",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L16w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #52",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W52b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #41",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L41w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #42",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L42b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "30801545",
-      "name": "Matvey Alexander Herrera-Amaran",
-      "rank": 65,
-      "grade": "12",
-      "rating": 999,
-      "points": 1,
-      "state": "FL",
-      "school": "FLNMMA",
       "pairings": [
         {
           "round": 1,
@@ -3093,15 +3213,462 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #43",
+          "opponentName": "Opponent #79",
           "opponentRating": 0,
           "color": "W",
-          "result": "L",
-          "rawResult": "L43w",
+          "result": "W",
+          "rawResult": "W79w",
           "board": 0
         },
         {
           "round": 3,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L49b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L26b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #73",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W73w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30801545",
+      "name": "Matvey Alexander Herrera-Amaran",
+      "rank": 58,
+      "grade": "12",
+      "rating": 999,
+      "points": 2,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L23b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L36w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #74",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W74b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #51",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L51w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #75",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W75b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30801363",
+      "name": "Sophia Christina Pelayo",
+      "rank": 59,
+      "grade": "12",
+      "rating": 979,
+      "points": 2,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L24w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L35b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W76w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #50",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L50b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #74",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W74w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32593107",
+      "name": "Bryan Arias",
+      "rank": 60,
+      "grade": "12",
+      "rating": 951,
+      "points": 2,
+      "state": "FL",
+      "school": "FLHGHG",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L25w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #50",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L50b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #70",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W70w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #53",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L53b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #78",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W78b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "17291494",
+      "name": "Joshua Ramos",
+      "rank": 61,
+      "grade": "12",
+      "rating": 889,
+      "points": 2,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L38b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #52",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L52w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #82",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W82b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #46",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L46w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #77",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W77b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31470825",
+      "name": "Bryan Ayala",
+      "rank": 62,
+      "grade": "12",
+      "rating": 852,
+      "points": 2,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L27b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #46",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L46w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #79",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W79b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L37b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #71",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W71w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "17277155",
+      "name": "Rowan Albertini",
+      "rank": 63,
+      "grade": "12",
+      "rating": 817,
+      "points": 2,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L28w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #45",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L45b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #78",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L78w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #82",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W82b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #72",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W72w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33374850",
+      "name": "Nelson Garcia",
+      "rank": 64,
+      "grade": "12",
+      "rating": 0,
+      "points": 2,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #49",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L49b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #71",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L71w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #81",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W81b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #56",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W56w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L33b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32080723",
+      "name": "Cristhian Osorio",
+      "rank": 65,
+      "grade": "12",
+      "rating": 1376,
+      "points": 1.5,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L7w",
+          "board": 0
+        },
+        {
+          "round": 2,
           "opponentName": "Opponent #73",
           "opponentRating": 0,
           "color": "B",
@@ -3110,22 +3677,325 @@
           "board": 0
         },
         {
+          "round": 3,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D40w",
+          "board": 0
+        },
+        {
           "round": 4,
-          "opponentName": "Opponent #45",
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L14b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #48",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L45w",
+          "rawResult": "L48w",
           "board": 0
         }
       ]
     },
     {
-      "id": "30801363",
-      "name": "Sophia Christina Pelayo",
+      "id": "32279028",
+      "name": "Ashley Onofre",
       "rank": 66,
       "grade": "12",
-      "rating": 979,
+      "rating": 1310,
+      "points": 1.5,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L9w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #48",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D48b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #77",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W77w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L39w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L38b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31457233",
+      "name": "Angel Vargas",
+      "rank": 67,
+      "grade": "12",
+      "rating": 1243,
+      "points": 1.5,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L14w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #69",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D69b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #48",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W48w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L40b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #44",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L44w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30536010",
+      "name": "Sheldon Taylor",
+      "rank": 68,
+      "grade": "12",
+      "rating": 1115,
+      "points": 1.5,
+      "state": "NY",
+      "school": "NYBKER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L21w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D76b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #69",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W69w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #41",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L41b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L47w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31414649",
+      "name": "Aiden Charles Bryan",
+      "rank": 69,
+      "grade": "12",
+      "rating": 439,
+      "points": 1.5,
+      "state": "FL",
+      "school": "FLCTCH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #41",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L41b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #67",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D67w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #68",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L68b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W76w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #56",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L56b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33374885",
+      "name": "Daniel Cabanzon",
+      "rank": 70,
+      "grade": "12",
+      "rating": 423,
+      "points": 1.5,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L31w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L37b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #60",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L60b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #81",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W81w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #76",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D76b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30801669",
+      "name": "Matheo Francisco Amado",
+      "rank": 71,
+      "grade": "12",
+      "rating": 1042,
       "points": 1,
       "state": "FL",
       "school": "FLNMMA",
@@ -3141,29 +4011,38 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #42",
+          "opponentName": "Opponent #64",
           "opponentRating": 0,
           "color": "B",
-          "result": "L",
-          "rawResult": "L42b",
+          "result": "W",
+          "rawResult": "W64b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #78",
+          "opponentName": "Opponent #43",
           "opponentRating": 0,
           "color": "W",
-          "result": "W",
-          "rawResult": "W78w",
+          "result": "L",
+          "rawResult": "L43w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #44",
+          "opponentName": "Opponent #35",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L44b",
+          "rawResult": "L35b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L62b",
           "board": 0
         }
       ]
@@ -3171,7 +4050,7 @@
     {
       "id": "16561935",
       "name": "Hannah Guachiac Tambriz",
-      "rank": 67,
+      "rank": 72,
       "grade": "12",
       "rating": 968,
       "points": 1,
@@ -3180,230 +4059,47 @@
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #24",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L24b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #45",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L45w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #74",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W74b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #43",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L43w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32593107",
-      "name": "Bryan Arias",
-      "rank": 68,
-      "grade": "12",
-      "rating": 951,
-      "points": 1,
-      "state": "FL",
-      "school": "FLHGHG",
-      "pairings": [
-        {
-          "round": 1,
           "opponentName": "Opponent #19",
           "opponentRating": 0,
-          "color": "W",
+          "color": "B",
           "result": "L",
-          "rawResult": "L19w",
+          "rawResult": "L19b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #44",
+          "opponentName": "Opponent #51",
           "opponentRating": 0,
-          "color": "B",
+          "color": "W",
           "result": "L",
-          "rawResult": "L44b",
+          "rawResult": "L51w",
           "board": 0
         },
         {
           "round": 3,
           "opponentName": "Opponent #75",
           "opponentRating": 0,
-          "color": "W",
+          "color": "B",
           "result": "W",
-          "rawResult": "W75w",
+          "rawResult": "W75b",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #48",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L48b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "17291494",
-      "name": "Joshua Ramos",
-      "rank": 69,
-      "grade": "12",
-      "rating": 889,
-      "points": 1,
-      "state": "FL",
-      "school": "FLNMMA",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #53",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L53b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #46",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L46w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #80",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W80b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #47",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L47w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31470825",
-      "name": "Bryan Ayala",
-      "rank": 70,
-      "grade": "12",
-      "rating": 852,
-      "points": 1,
-      "state": "FL",
-      "school": "FLMIMS",
-      "pairings": [
-        {
-          "round": 1,
           "opponentName": "Opponent #36",
           "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L36b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #47",
-          "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L47w",
+          "rawResult": "L36w",
           "board": 0
         },
         {
-          "round": 3,
-          "opponentName": "Opponent #81",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W81b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #49",
+          "round": 5,
+          "opponentName": "Opponent #63",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L49b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "17277155",
-      "name": "Rowan Albertini",
-      "rank": 71,
-      "grade": "12",
-      "rating": 817,
-      "points": 1,
-      "state": "FL",
-      "school": "FLNMMA",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #37",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L37w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #33",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L33b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #77",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L77w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #80",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W80b",
+          "rawResult": "L63b",
           "board": 0
         }
       ]
@@ -3411,7 +4107,7 @@
     {
       "id": "32066518",
       "name": "Jonathan Polyak",
-      "rank": 72,
+      "rank": 73,
       "grade": "12",
       "rating": 790,
       "points": 1,
@@ -3420,72 +4116,15 @@
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #25",
+          "opponentName": "Opponent #29",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L25b",
+          "rawResult": "L29b",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #55",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L55w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #82",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W82b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #50",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L50w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31419750",
-      "name": "Jaccob Nicholas Porter",
-      "rank": 73,
-      "grade": "12",
-      "rating": 593,
-      "points": 1,
-      "state": "FL",
-      "school": "FLCTCH",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #26",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L26w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #48",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L48b",
-          "board": 0
-        },
-        {
-          "round": 3,
           "opponentName": "Opponent #65",
           "opponentRating": 0,
           "color": "W",
@@ -3494,73 +4133,43 @@
           "board": 0
         },
         {
-          "round": 4,
-          "opponentName": "Opponent #81",
+          "round": 3,
+          "opponentName": "Opponent #80",
           "opponentRating": 0,
           "color": "B",
           "result": "W",
-          "rawResult": "W81b",
+          "rawResult": "W80b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #54",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L54w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L57b",
           "board": 0
         }
       ]
     },
     {
-      "id": "33109582",
-      "name": "Vinh Ba Phan",
+      "id": "31419750",
+      "name": "Jaccob Nicholas Porter",
       "rank": 74,
       "grade": "12",
-      "rating": 450,
+      "rating": 593,
       "points": 1,
       "state": "FL",
-      "school": "",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #28",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L28w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #56",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L56b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #67",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L67w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #82",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W82b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "33374885",
-      "name": "Daniel Cabanzon",
-      "rank": 75,
-      "grade": "12",
-      "rating": 423,
-      "points": 1,
-      "state": "FL",
-      "school": "FLMIMS",
+      "school": "FLCTCH",
       "pairings": [
         {
           "round": 1,
@@ -3573,29 +4182,152 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #49",
+          "opponentName": "Opponent #53",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L49b",
+          "rawResult": "L53b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #68",
+          "opponentName": "Opponent #58",
           "opponentRating": 0,
-          "color": "B",
+          "color": "W",
           "result": "L",
-          "rawResult": "L68b",
+          "rawResult": "L58w",
           "board": 0
         },
         {
           "round": 4,
           "opponentName": "Opponent #79",
           "opponentRating": 0,
-          "color": "W",
+          "color": "B",
           "result": "W",
-          "rawResult": "W79w",
+          "rawResult": "W79b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #59",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L59b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33109582",
+      "name": "Vinh Ba Phan",
+      "rank": 75,
+      "grade": "12",
+      "rating": 450,
+      "points": 1,
+      "state": "FL",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L40w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #47",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L47b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #72",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L72w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #80",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W80b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #58",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L58w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31469738",
+      "name": "Sebastian Burbank",
+      "rank": 76,
+      "grade": "12",
+      "rating": 385,
+      "points": 1,
+      "state": "OR",
+      "school": "ORMZSJ",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L32b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #68",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D68w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #59",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L59b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #69",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L69b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #70",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D70w",
           "board": 0
         }
       ]
@@ -3603,7 +4335,7 @@
     {
       "id": "33104598",
       "name": "Khanh Doan Vo Pham",
-      "rank": 76,
+      "rank": 77,
       "grade": "12",
       "rating": 218,
       "points": 1,
@@ -3621,107 +4353,11 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #32",
+          "opponentName": "Opponent #34",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L32w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #57",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L57b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #60",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L60b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "33401524",
-      "name": "Miguel Flores",
-      "rank": 77,
-      "grade": "12",
-      "rating": 0,
-      "points": 1,
-      "state": "FL",
-      "school": "FLMIMS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #39",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L39b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #62",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L62w",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #71",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "W",
-          "rawResult": "W71b",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #51",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L51b",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "31469738",
-      "name": "Sebastian Burbank",
-      "rank": 78,
-      "grade": "12",
-      "rating": 385,
-      "points": 0.5,
-      "state": "OR",
-      "school": "ORMZSJ",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #38",
-          "opponentRating": 0,
-          "color": "B",
-          "result": "L",
-          "rawResult": "L38b",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #59",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "D",
-          "rawResult": "D59w",
+          "rawResult": "L34w",
           "board": 0
         },
         {
@@ -3735,11 +4371,191 @@
         },
         {
           "round": 4,
-          "opponentName": "Opponent #61",
+          "opponentName": "Opponent #48",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L61b",
+          "rawResult": "L48b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #61",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L61w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33401524",
+      "name": "Miguel Flores",
+      "rank": 78,
+      "grade": "12",
+      "rating": 0,
+      "points": 1,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L33b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #56",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L56w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #63",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W63b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #55",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L55b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #60",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L60w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32646724",
+      "name": "Luke Jackson",
+      "rank": 79,
+      "grade": "12",
+      "rating": 0,
+      "points": 1,
+      "state": "FL",
+      "school": "FLNMMA",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #43",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L43w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #57",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L57b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #62",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L62w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #74",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L74w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #82",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W82w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33401531",
+      "name": "Juan Santamaria",
+      "rank": 80,
+      "grade": "12",
+      "rating": 0,
+      "points": 1,
+      "state": "FL",
+      "school": "FLMIMS",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #42",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L42w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #55",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L55b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #73",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L73w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #75",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L75w",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #81",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W81b",
           "board": 0
         }
       ]
@@ -3747,7 +4563,7 @@
     {
       "id": "32071079",
       "name": "Noah Alves",
-      "rank": 79,
+      "rank": 81,
       "grade": "12",
       "rating": 879,
       "points": 0,
@@ -3756,38 +4572,47 @@
       "pairings": [
         {
           "round": 1,
-          "opponentName": "Opponent #35",
+          "opponentName": "Opponent #26",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L35w",
+          "rawResult": "L26w",
           "board": 0
         },
         {
           "round": 2,
-          "opponentName": "Opponent #54",
+          "opponentName": "Opponent #44",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L54b",
+          "rawResult": "L44b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #52",
+          "opponentName": "Opponent #64",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L52w",
+          "rawResult": "L64w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #75",
+          "opponentName": "Opponent #70",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L75b",
+          "rawResult": "L70b",
+          "board": 0
+        },
+        {
+          "round": 5,
+          "opponentName": "Opponent #80",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L80w",
           "board": 0
         }
       ]
@@ -3795,7 +4620,7 @@
     {
       "id": "32840982",
       "name": "Agasthya Chadaga Pandeshwar",
-      "rank": 80,
+      "rank": 82,
       "grade": "12",
       "rating": 380,
       "points": 0,
@@ -3813,125 +4638,38 @@
         },
         {
           "round": 2,
-          "opponentName": "Opponent #50",
+          "opponentName": "Opponent #54",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L50b",
+          "rawResult": "L54b",
           "board": 0
         },
         {
           "round": 3,
-          "opponentName": "Opponent #69",
+          "opponentName": "Opponent #61",
           "opponentRating": 0,
           "color": "W",
           "result": "L",
-          "rawResult": "L69w",
+          "rawResult": "L61w",
           "board": 0
         },
         {
           "round": 4,
-          "opponentName": "Opponent #71",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L71w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "32646724",
-      "name": "Luke Jackson",
-      "rank": 81,
-      "grade": "12",
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "FLNMMA",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #41",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L41w",
-          "board": 0
-        },
-        {
-          "round": 2,
           "opponentName": "Opponent #63",
           "opponentRating": 0,
-          "color": "B",
+          "color": "W",
           "result": "L",
-          "rawResult": "L63b",
+          "rawResult": "L63w",
           "board": 0
         },
         {
-          "round": 3,
-          "opponentName": "Opponent #70",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L70w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #73",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L73w",
-          "board": 0
-        }
-      ]
-    },
-    {
-      "id": "33401531",
-      "name": "Juan Santamaria",
-      "rank": 82,
-      "grade": "12",
-      "rating": 0,
-      "points": 0,
-      "state": "FL",
-      "school": "FLMIMS",
-      "pairings": [
-        {
-          "round": 1,
-          "opponentName": "Opponent #31",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L31w",
-          "board": 0
-        },
-        {
-          "round": 2,
-          "opponentName": "Opponent #51",
+          "round": 5,
+          "opponentName": "Opponent #79",
           "opponentRating": 0,
           "color": "B",
           "result": "L",
-          "rawResult": "L51b",
-          "board": 0
-        },
-        {
-          "round": 3,
-          "opponentName": "Opponent #72",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L72w",
-          "board": 0
-        },
-        {
-          "round": 4,
-          "opponentName": "Opponent #74",
-          "opponentRating": 0,
-          "color": "W",
-          "result": "L",
-          "rawResult": "L74w",
+          "rawResult": "L79b",
           "board": 0
         }
       ]
