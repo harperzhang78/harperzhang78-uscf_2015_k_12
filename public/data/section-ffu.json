@@ -1,0 +1,462 @@
+{
+  "players": [
+    {
+      "id": "1-Ryan Yin",
+      "name": "Ryan Yin",
+      "rank": 1,
+      "grade": "",
+      "rating": 0,
+      "points": 3.5,
+      "state": "WA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D3w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W8b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W4w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W6b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "2-Adrian Turner",
+      "name": "Adrian Turner",
+      "rank": 2,
+      "grade": "",
+      "rating": 0,
+      "points": 3,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "X",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "F6b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W5b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W4w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "3-Landon Osio",
+      "name": "Landon Osio",
+      "rank": 3,
+      "grade": "",
+      "rating": 0,
+      "points": 2.5,
+      "state": "FL",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D1b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W5w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L6b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W7w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "4-Eduardo Oliveira",
+      "name": "Eduardo Oliveira",
+      "rank": 4,
+      "grade": "",
+      "rating": 0,
+      "points": 2,
+      "state": "FL",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W8w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W7w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L1b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L2b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "5-Richard Schwinn",
+      "name": "Richard Schwinn",
+      "rank": 5,
+      "grade": "",
+      "rating": 0,
+      "points": 2,
+      "state": "VA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W6w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L2w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W8b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32835158",
+      "name": "Milad Webb",
+      "rank": 6,
+      "grade": "",
+      "rating": 0,
+      "points": 2,
+      "state": "FL",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L5b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "X2w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W3w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L1w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "7-Ankur Malpani",
+      "name": "Ankur Malpani",
+      "rank": 7,
+      "grade": "",
+      "rating": 0,
+      "points": 1,
+      "state": "PA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 2,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L4b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W8w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "8-Emily Keck",
+      "name": "Emily Keck",
+      "rank": 8,
+      "grade": "",
+      "rating": 0,
+      "points": 0,
+      "state": "MO",
+      "school": "SISTER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L4b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L1w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L7b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L5w",
+          "board": 0
+        }
+      ]
+    }
+  ],
+  "sectionName": "Friends & Family - Unrated",
+  "pairings": {
+    "milad webb": {
+      "round": 4,
+      "board": 25,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Milad Webb (2.0, Unr)",
+      "fullBlackName": "Ryan Yin (2.5, Unr)",
+      "color": "W",
+      "opponentName": "ryan yin"
+    },
+    "ryan yin": {
+      "round": 4,
+      "board": 25,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Milad Webb (2.0, Unr)",
+      "fullBlackName": "Ryan Yin (2.5, Unr)",
+      "color": "B",
+      "opponentName": "milad webb"
+    },
+    "adrian turner": {
+      "round": 4,
+      "board": 26,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adrian Turner (2.0, Unr)",
+      "fullBlackName": "Eduardo Oliveira (2.0, Unr)",
+      "color": "W",
+      "opponentName": "eduardo oliveira"
+    },
+    "eduardo oliveira": {
+      "round": 4,
+      "board": 26,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adrian Turner (2.0, Unr)",
+      "fullBlackName": "Eduardo Oliveira (2.0, Unr)",
+      "color": "B",
+      "opponentName": "adrian turner"
+    },
+    "landon osio": {
+      "round": 4,
+      "board": 27,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Landon Osio (1.5, Unr)",
+      "fullBlackName": "Ankur Malpani (1.0, Unr)",
+      "color": "W",
+      "opponentName": "ankur malpani"
+    },
+    "ankur malpani": {
+      "round": 4,
+      "board": 27,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Landon Osio (1.5, Unr)",
+      "fullBlackName": "Ankur Malpani (1.0, Unr)",
+      "color": "B",
+      "opponentName": "landon osio"
+    },
+    "emily keck": {
+      "round": 4,
+      "board": 28,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Emily Keck (0.0, Unr)",
+      "fullBlackName": "Richard Schwinn (1.0, Unr)",
+      "color": "W",
+      "opponentName": "richard schwinn"
+    },
+    "richard schwinn": {
+      "round": 4,
+      "board": 28,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Emily Keck (0.0, Unr)",
+      "fullBlackName": "Richard Schwinn (1.0, Unr)",
+      "color": "B",
+      "opponentName": "emily keck"
+    }
+  }
+}

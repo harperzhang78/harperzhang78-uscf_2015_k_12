@@ -1,0 +1,2222 @@
+{
+  "players": [
+    {
+      "id": "16722628",
+      "name": "Brayan Angel Amaya",
+      "rank": 1,
+      "grade": "",
+      "rating": 2285,
+      "points": 4,
+      "state": "FL",
+      "school": "COACH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W20b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W15w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W17b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W10w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32064119",
+      "name": "Murod Mamasaliev",
+      "rank": 2,
+      "grade": "",
+      "rating": 2300,
+      "points": 3.5,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W18b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W11w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W6b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D3w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "12795028",
+      "name": "FM Weiji Ma",
+      "rank": 3,
+      "grade": "",
+      "rating": 2294,
+      "points": 3.5,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W19w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W24b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W7w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D2b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30927359",
+      "name": "Leysa Bajuelo Curbelo",
+      "rank": 4,
+      "grade": "",
+      "rating": 1543,
+      "points": 3.5,
+      "state": "FL",
+      "school": "FRIEND",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W13b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W26w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W21b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30596739",
+      "name": "Eduard Pulaha",
+      "rank": 5,
+      "grade": "",
+      "rating": 1139,
+      "points": 3.5,
+      "state": "MD",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W37b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W14w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W12w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "14991426",
+      "name": "WIM Prathiba Gounder",
+      "rank": 6,
+      "grade": "",
+      "rating": 2225,
+      "points": 3,
+      "state": "NH",
+      "school": "MOTHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W21w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W9b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L2w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W16b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "15761327",
+      "name": "Shanmuganathan Thirunavukkarasu",
+      "rank": 7,
+      "grade": "",
+      "rating": 2161,
+      "points": 3,
+      "state": "TX",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W32b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W16w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W17w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "14466080",
+      "name": "Eliza Eggert",
+      "rank": 8,
+      "grade": "",
+      "rating": 1600,
+      "points": 3,
+      "state": "FL",
+      "school": "FRIEND",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W27b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W22w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L10b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W19w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31617706",
+      "name": "Raghupathy Sivakumar",
+      "rank": 9,
+      "grade": "",
+      "rating": 1357,
+      "points": 3,
+      "state": "GA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W29b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L6w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W20b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W22w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30951475",
+      "name": "Mingyang Li",
+      "rank": 10,
+      "grade": "",
+      "rating": 1746,
+      "points": 2.5,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W28w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D14b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W8w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L1b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31292513",
+      "name": "Ethan Brenes",
+      "rank": 11,
+      "grade": "",
+      "rating": 1480,
+      "points": 2.5,
+      "state": "FL",
+      "school": "FRIEND",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W36w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L2b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D18w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W26b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32007889",
+      "name": "Lucas Jiachen Li",
+      "rank": 12,
+      "grade": "",
+      "rating": 1216,
+      "points": 2.5,
+      "state": "TN",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W33b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W25w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L5b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "20111306",
+      "name": "Ian Olson",
+      "rank": 13,
+      "grade": "",
+      "rating": 1180,
+      "points": 2.5,
+      "state": "FL",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D23b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L4w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W36b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W29w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32782435",
+      "name": "Asim Choudhury",
+      "rank": 14,
+      "grade": "",
+      "rating": 0,
+      "points": 2.5,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W31b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D10w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L5b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W25w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31172755",
+      "name": "Rafael Tushman",
+      "rank": 15,
+      "grade": "",
+      "rating": 1363,
+      "points": 2,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #40",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "X40w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L1b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L21w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W32w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "12753058",
+      "name": "Zachary Wang",
+      "rank": 16,
+      "grade": "",
+      "rating": 1235,
+      "points": 2,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W35w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L7b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W34w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L6w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32946364",
+      "name": "Bharath Reddy Palle",
+      "rank": 17,
+      "grade": "",
+      "rating": 1102,
+      "points": 2,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W38b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "B",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L1w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L7b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31638262",
+      "name": "Abhishek Shetty",
+      "rank": 18,
+      "grade": "",
+      "rating": 1000,
+      "points": 2,
+      "state": "VA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #2",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L2w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W39b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D11b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D23w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "30460779",
+      "name": "Ryan M. Thomas",
+      "rank": 19,
+      "grade": "",
+      "rating": 930,
+      "points": 2,
+      "state": "FL",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L3b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "X38w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W24w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L8b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32845691",
+      "name": "Sakthiraj Kandasamy",
+      "rank": 20,
+      "grade": "",
+      "rating": 821,
+      "points": 2,
+      "state": "OH",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #1",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L1w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W35b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L9w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W34b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33229338",
+      "name": "Mohit Kabra Shada",
+      "rank": 21,
+      "grade": "",
+      "rating": 795,
+      "points": 2,
+      "state": "NJ",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #6",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L6b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W31w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W15b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L4w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33449554",
+      "name": "Hongcheng Liu",
+      "rank": 22,
+      "grade": "",
+      "rating": 0,
+      "points": 2,
+      "state": "FL",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W34w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L8b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W30w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L9b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33115366",
+      "name": "Niladri Mukhopadhyay",
+      "rank": 23,
+      "grade": "",
+      "rating": 0,
+      "points": 2,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D13w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #26",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L26b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W28w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D18b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "12860849",
+      "name": "Michael B Salinas",
+      "rank": 24,
+      "grade": "",
+      "rating": 1447,
+      "points": 1.5,
+      "state": "TX",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W33b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #3",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L3w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L19b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32488579",
+      "name": "Dinesh Kumar Jagannathan",
+      "rank": 25,
+      "grade": "",
+      "rating": 1074,
+      "points": 1.5,
+      "state": "MA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W39w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L12b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L14b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31384448",
+      "name": "Peri Muthiah",
+      "rank": 26,
+      "grade": "",
+      "rating": 1045,
+      "points": 1.5,
+      "state": "TX",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W23w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #4",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L4b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L11w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "16347455",
+      "name": "Sumeet Lalit Barai",
+      "rank": 27,
+      "grade": "",
+      "rating": 734,
+      "points": 1.5,
+      "state": "TX",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #8",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L8w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W31b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32944163",
+      "name": "Aziel Epilepsia",
+      "rank": 28,
+      "grade": "",
+      "rating": 696,
+      "points": 1.5,
+      "state": "WA",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #10",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L10b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D29w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #23",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L23b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #36",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W36w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32580923",
+      "name": "Gabe Perez-Giz",
+      "rank": 29,
+      "grade": "",
+      "rating": 0,
+      "points": 1.5,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #9",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L9w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D28b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "X37w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L13b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32493350",
+      "name": "Lei Zhang",
+      "rank": 30,
+      "grade": "",
+      "rating": 1292,
+      "points": 1,
+      "state": "NY",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #37",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "D",
+          "rawResult": "D37w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L22b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32315649",
+      "name": "Urvashi Sen",
+      "rank": 31,
+      "grade": "",
+      "rating": 1108,
+      "points": 1,
+      "state": "NY",
+      "school": "MOTHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #14",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L14w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #21",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L21b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #27",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L27w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W39b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "31620834",
+      "name": "Kevin Edward Stuart",
+      "rank": 32,
+      "grade": "",
+      "rating": 762,
+      "points": 1,
+      "state": "OR",
+      "school": "COACH",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #7",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L7w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #34",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L34b",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #39",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W39w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L15b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33157471",
+      "name": "Eric R Carlson",
+      "rank": 33,
+      "grade": "",
+      "rating": 601,
+      "points": 1,
+      "state": "MN",
+      "school": "FRIEND",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #24",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L24w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #12",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L12w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W35b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "F",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32413933",
+      "name": "Rakesh Mehta",
+      "rank": 34,
+      "grade": "",
+      "rating": 559,
+      "points": 1,
+      "state": "TX",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #22",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L22b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "W",
+          "rawResult": "W32w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L16b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L20w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33208942",
+      "name": "Danielle Hemphill",
+      "rank": 35,
+      "grade": "",
+      "rating": 0,
+      "points": 1,
+      "state": "FL",
+      "school": "MOTHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #16",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L16b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #20",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L20w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #33",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L33w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #38",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "W",
+          "rawResult": "W38b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33064021",
+      "name": "Reji G Nair Lalithamma",
+      "rank": 36,
+      "grade": "",
+      "rating": 0,
+      "points": 0.5,
+      "state": "GA",
+      "school": "FATHER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #11",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L11b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "H",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #13",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L13w",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #28",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L28b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "32326493",
+      "name": "Thomas Joseph Ponzini",
+      "rank": 37,
+      "grade": "",
+      "rating": 0,
+      "points": 0.5,
+      "state": "FL",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #30",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "D",
+          "rawResult": "D30b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #5",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L5w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #29",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "F29b",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33057178",
+      "name": "Arya Mukhopadhyay",
+      "rank": 38,
+      "grade": "",
+      "rating": 0,
+      "points": 0,
+      "state": "NY",
+      "school": "SISTER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #17",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L17w",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #19",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "F19b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #35",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L35w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33444628",
+      "name": "Delta Sofia Perinei",
+      "rank": 39,
+      "grade": "",
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "SISTER",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #25",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L25b",
+          "board": 0
+        },
+        {
+          "round": 2,
+          "opponentName": "Opponent #18",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L18w",
+          "board": 0
+        },
+        {
+          "round": 3,
+          "opponentName": "Opponent #32",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "L32b",
+          "board": 0
+        },
+        {
+          "round": 4,
+          "opponentName": "Opponent #31",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "L",
+          "rawResult": "L31w",
+          "board": 0
+        }
+      ]
+    },
+    {
+      "id": "33449220",
+      "name": "Lucy Ponzini",
+      "rank": 40,
+      "grade": "",
+      "rating": 0,
+      "points": 0,
+      "state": "FL",
+      "school": "",
+      "pairings": [
+        {
+          "round": 1,
+          "opponentName": "Opponent #15",
+          "opponentRating": 0,
+          "color": "B",
+          "result": "L",
+          "rawResult": "F15b",
+          "board": 0
+        }
+      ]
+    }
+  ],
+  "sectionName": "Friends & Family - Rated",
+  "pairings": {
+    "murod mamasaliev": {
+      "round": 4,
+      "board": 1,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Murod Mamasaliev (3.0, 2300)",
+      "fullBlackName": "FM Weiji Ma (3.0, 2294)",
+      "color": "W",
+      "opponentName": "fm weiji ma"
+    },
+    "fm weiji ma": {
+      "round": 4,
+      "board": 1,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Murod Mamasaliev (3.0, 2300)",
+      "fullBlackName": "FM Weiji Ma (3.0, 2294)",
+      "color": "B",
+      "opponentName": "murod mamasaliev"
+    },
+    "brayan angel amaya": {
+      "round": 4,
+      "board": 2,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Brayan Angel Amaya (3.0, 2285)",
+      "fullBlackName": "Mingyang Li (2.5, 1746)",
+      "color": "W",
+      "opponentName": "mingyang li"
+    },
+    "mingyang li": {
+      "round": 4,
+      "board": 2,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Brayan Angel Amaya (3.0, 2285)",
+      "fullBlackName": "Mingyang Li (2.5, 1746)",
+      "color": "B",
+      "opponentName": "brayan angel amaya"
+    },
+    "eduard pulaha": {
+      "round": 4,
+      "board": 3,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eduard Pulaha (2.5, 1139)",
+      "fullBlackName": "Lucas Jiachen Li (2.5, 1216)",
+      "color": "W",
+      "opponentName": "lucas jiachen li"
+    },
+    "lucas jiachen li": {
+      "round": 4,
+      "board": 3,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eduard Pulaha (2.5, 1139)",
+      "fullBlackName": "Lucas Jiachen Li (2.5, 1216)",
+      "color": "B",
+      "opponentName": "eduard pulaha"
+    },
+    "zachary wang": {
+      "round": 4,
+      "board": 4,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Zachary Wang (2.0, 1235)",
+      "fullBlackName": "WIM Prathiba Gounder (2.0, 2225)",
+      "color": "W",
+      "opponentName": "wim prathiba gounder"
+    },
+    "wim prathiba gounder": {
+      "round": 4,
+      "board": 4,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Zachary Wang (2.0, 1235)",
+      "fullBlackName": "WIM Prathiba Gounder (2.0, 2225)",
+      "color": "B",
+      "opponentName": "zachary wang"
+    },
+    "shanmuganathan thirunavukkarasu": {
+      "round": 4,
+      "board": 5,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Shanmuganathan Thirunavukkarasu (2.0, 2161)",
+      "fullBlackName": "Bharath Reddy Palle (2.0, 1102)",
+      "color": "W",
+      "opponentName": "bharath reddy palle"
+    },
+    "bharath reddy palle": {
+      "round": 4,
+      "board": 5,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Shanmuganathan Thirunavukkarasu (2.0, 2161)",
+      "fullBlackName": "Bharath Reddy Palle (2.0, 1102)",
+      "color": "B",
+      "opponentName": "shanmuganathan thirunavukkarasu"
+    },
+    "eliza eggert": {
+      "round": 4,
+      "board": 6,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eliza Eggert (2.0, 1600)",
+      "fullBlackName": "Ryan M. Thomas (2.0, 930)",
+      "color": "W",
+      "opponentName": "ryan m. thomas"
+    },
+    "ryan m. thomas": {
+      "round": 4,
+      "board": 6,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eliza Eggert (2.0, 1600)",
+      "fullBlackName": "Ryan M. Thomas (2.0, 930)",
+      "color": "B",
+      "opponentName": "eliza eggert"
+    },
+    "mohit kabra shada": {
+      "round": 4,
+      "board": 7,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mohit Kabra Shada (2.0, 795)",
+      "fullBlackName": "Leysa Bajuelo Curbelo (2.5, 1543)",
+      "color": "W",
+      "opponentName": "leysa bajuelo curbelo"
+    },
+    "leysa bajuelo curbelo": {
+      "round": 4,
+      "board": 7,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mohit Kabra Shada (2.0, 795)",
+      "fullBlackName": "Leysa Bajuelo Curbelo (2.5, 1543)",
+      "color": "B",
+      "opponentName": "mohit kabra shada"
+    },
+    "raghupathy sivakumar": {
+      "round": 4,
+      "board": 8,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Raghupathy Sivakumar (2.0, 1357)",
+      "fullBlackName": "Hongcheng Liu (2.0, Unr)",
+      "color": "W",
+      "opponentName": "hongcheng liu"
+    },
+    "hongcheng liu": {
+      "round": 4,
+      "board": 8,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Raghupathy Sivakumar (2.0, 1357)",
+      "fullBlackName": "Hongcheng Liu (2.0, Unr)",
+      "color": "B",
+      "opponentName": "raghupathy sivakumar"
+    },
+    "peri muthiah": {
+      "round": 4,
+      "board": 9,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Peri Muthiah (1.5, 1045)",
+      "fullBlackName": "Ethan Brenes (1.5, 1480)",
+      "color": "W",
+      "opponentName": "ethan brenes"
+    },
+    "ethan brenes": {
+      "round": 4,
+      "board": 9,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Peri Muthiah (1.5, 1045)",
+      "fullBlackName": "Ethan Brenes (1.5, 1480)",
+      "color": "B",
+      "opponentName": "peri muthiah"
+    },
+    "ian olson": {
+      "round": 4,
+      "board": 10,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ian Olson (1.5, 1180)",
+      "fullBlackName": "Gabe Perez-Giz (1.5, Unr)",
+      "color": "W",
+      "opponentName": "gabe perez-giz"
+    },
+    "gabe perez-giz": {
+      "round": 4,
+      "board": 10,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ian Olson (1.5, 1180)",
+      "fullBlackName": "Gabe Perez-Giz (1.5, Unr)",
+      "color": "B",
+      "opponentName": "ian olson"
+    },
+    "asim choudhury": {
+      "round": 4,
+      "board": 11,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Asim Choudhury (1.5, Unr)",
+      "fullBlackName": "Dinesh Kumar Jagannathan (1.5, 1074)",
+      "color": "W",
+      "opponentName": "dinesh kumar jagannathan"
+    },
+    "dinesh kumar jagannathan": {
+      "round": 4,
+      "board": 11,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Asim Choudhury (1.5, Unr)",
+      "fullBlackName": "Dinesh Kumar Jagannathan (1.5, 1074)",
+      "color": "B",
+      "opponentName": "asim choudhury"
+    },
+    "abhishek shetty": {
+      "round": 4,
+      "board": 12,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Abhishek Shetty (1.5, 1000)",
+      "fullBlackName": "Niladri Mukhopadhyay (1.5, Unr)",
+      "color": "W",
+      "opponentName": "niladri mukhopadhyay"
+    },
+    "niladri mukhopadhyay": {
+      "round": 4,
+      "board": 12,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Abhishek Shetty (1.5, 1000)",
+      "fullBlackName": "Niladri Mukhopadhyay (1.5, Unr)",
+      "color": "B",
+      "opponentName": "abhishek shetty"
+    },
+    "rafael tushman": {
+      "round": 4,
+      "board": 14,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rafael Tushman (1.0, 1363)",
+      "fullBlackName": "Kevin Edward Stuart (1.0, 762)",
+      "color": "W",
+      "opponentName": "kevin edward stuart"
+    },
+    "kevin edward stuart": {
+      "round": 4,
+      "board": 14,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rafael Tushman (1.0, 1363)",
+      "fullBlackName": "Kevin Edward Stuart (1.0, 762)",
+      "color": "B",
+      "opponentName": "rafael tushman"
+    },
+    "rakesh mehta": {
+      "round": 4,
+      "board": 15,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rakesh Mehta (1.0, 559)",
+      "fullBlackName": "Sakthiraj Kandasamy (1.0, 821)",
+      "color": "W",
+      "opponentName": "sakthiraj kandasamy"
+    },
+    "sakthiraj kandasamy": {
+      "round": 4,
+      "board": 15,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rakesh Mehta (1.0, 559)",
+      "fullBlackName": "Sakthiraj Kandasamy (1.0, 821)",
+      "color": "B",
+      "opponentName": "rakesh mehta"
+    },
+    "aziel epilepsia": {
+      "round": 4,
+      "board": 16,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aziel Epilepsia (0.5, 696)",
+      "fullBlackName": "Reji G Nair Lalithamma (0.5, Unr)",
+      "color": "W",
+      "opponentName": "reji g nair lalithamma"
+    },
+    "reji g nair lalithamma": {
+      "round": 4,
+      "board": 16,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aziel Epilepsia (0.5, 696)",
+      "fullBlackName": "Reji G Nair Lalithamma (0.5, Unr)",
+      "color": "B",
+      "opponentName": "aziel epilepsia"
+    },
+    "delta sofia perinei": {
+      "round": 4,
+      "board": 17,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Delta Sofia Perinei (0.0, Unr)",
+      "fullBlackName": "Urvashi Sen (0.0, 1108)",
+      "color": "W",
+      "opponentName": "urvashi sen"
+    },
+    "urvashi sen": {
+      "round": 4,
+      "board": 17,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Delta Sofia Perinei (0.0, Unr)",
+      "fullBlackName": "Urvashi Sen (0.0, 1108)",
+      "color": "B",
+      "opponentName": "delta sofia perinei"
+    },
+    "arya mukhopadhyay": {
+      "round": 4,
+      "board": 18,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Arya Mukhopadhyay (0.0, Unr)",
+      "fullBlackName": "Danielle Hemphill (0.0, Unr)",
+      "color": "W",
+      "opponentName": "danielle hemphill"
+    },
+    "danielle hemphill": {
+      "round": 4,
+      "board": 18,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Arya Mukhopadhyay (0.0, Unr)",
+      "fullBlackName": "Danielle Hemphill (0.0, Unr)",
+      "color": "B",
+      "opponentName": "arya mukhopadhyay"
+    }
+  }
+}
