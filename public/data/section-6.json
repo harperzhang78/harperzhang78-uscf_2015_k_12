@@ -8118,6 +8118,15 @@
           "result": "D",
           "rawResult": "D128w",
           "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
+          "board": 0
         }
       ]
     },
