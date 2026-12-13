@@ -3435,6 +3435,24 @@
           "result": "L",
           "rawResult": "L31b",
           "board": 0
+        },
+        {
+          "round": 6,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
+          "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
+          "board": 0
         }
       ]
     },
@@ -6446,6 +6464,15 @@
           "color": "B",
           "result": "L",
           "rawResult": "L99b",
+          "board": 0
+        },
+        {
+          "round": 7,
+          "opponentName": "Unknown",
+          "opponentRating": 0,
+          "color": "W",
+          "result": "Pending",
+          "rawResult": "U",
           "board": 0
         }
       ]
