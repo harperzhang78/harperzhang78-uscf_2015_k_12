@@ -14048,17 +14048,17 @@
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Ayden Spellman (4.0, 1967)",
-      "fullBlackName": "Noah Hsu (4.0, 1853)",
+      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
       "color": "W",
-      "opponentName": "noah hsu"
+      "opponentName": "kabir partha mutha"
     },
-    "noah hsu": {
+    "kabir partha mutha": {
       "round": 6,
       "board": 534,
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Ayden Spellman (4.0, 1967)",
-      "fullBlackName": "Noah Hsu (4.0, 1853)",
+      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
       "color": "B",
       "opponentName": "ayden spellman"
     },
@@ -14068,17 +14068,17 @@
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Yipei Wan (4.0, 1922)",
-      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
+      "fullBlackName": "Noah Hsu (4.0, 1853)",
       "color": "W",
-      "opponentName": "kabir partha mutha"
+      "opponentName": "noah hsu"
     },
-    "kabir partha mutha": {
+    "noah hsu": {
       "round": 6,
       "board": 535,
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Yipei Wan (4.0, 1922)",
-      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
+      "fullBlackName": "Noah Hsu (4.0, 1853)",
       "color": "B",
       "opponentName": "yipei wan"
     },
