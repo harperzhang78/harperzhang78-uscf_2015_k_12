@@ -4565,765 +4565,765 @@
   ],
   "sectionName": "Kindergarten Championship",
   "pairings": {
-    "armaan gulati": {
-      "round": 5,
+    "james rebele": {
+      "round": 6,
       "board": 1301,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Armaan Gulati (4.0, 1133)",
-      "fullBlackName": "Mustafa Yilanli (4.0, 763)",
+      "fullWhiteName": "James Rebele (5.0, 945)",
+      "fullBlackName": "Armaan Gulati (5.0, 1133)",
       "color": "W",
-      "opponentName": "mustafa yilanli"
-    },
-    "mustafa yilanli": {
-      "round": 5,
-      "board": 1301,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Armaan Gulati (4.0, 1133)",
-      "fullBlackName": "Mustafa Yilanli (4.0, 763)",
-      "color": "B",
       "opponentName": "armaan gulati"
     },
-    "nico yee": {
-      "round": 5,
-      "board": 1302,
+    "armaan gulati": {
+      "round": 6,
+      "board": 1301,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Nico Yee (4.0, 731)",
-      "fullBlackName": "James Rebele (4.0, 945)",
-      "color": "W",
+      "fullWhiteName": "James Rebele (5.0, 945)",
+      "fullBlackName": "Armaan Gulati (5.0, 1133)",
+      "color": "B",
       "opponentName": "james rebele"
     },
-    "james rebele": {
-      "round": 5,
+    "samvedh dasari": {
+      "round": 6,
       "board": 1302,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Nico Yee (4.0, 731)",
-      "fullBlackName": "James Rebele (4.0, 945)",
-      "color": "B",
-      "opponentName": "nico yee"
+      "fullWhiteName": "Samvedh Dasari (4.0, 831)",
+      "fullBlackName": "Lucas Wang (4.0, 687)",
+      "color": "W",
+      "opponentName": "lucas wang"
     },
-    "edward hong": {
-      "round": 5,
-      "board": 1303,
+    "lucas wang": {
+      "round": 6,
+      "board": 1302,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Edward Hong (4.0, 624)",
-      "fullBlackName": "Samvedh Dasari (3.0, 831)",
-      "color": "W",
+      "fullWhiteName": "Samvedh Dasari (4.0, 831)",
+      "fullBlackName": "Lucas Wang (4.0, 687)",
+      "color": "B",
       "opponentName": "samvedh dasari"
     },
-    "samvedh dasari": {
-      "round": 5,
+    "henry hu": {
+      "round": 6,
       "board": 1303,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Edward Hong (4.0, 624)",
-      "fullBlackName": "Samvedh Dasari (3.0, 831)",
-      "color": "B",
-      "opponentName": "edward hong"
+      "fullWhiteName": "Henry Hu (4.0, 797)",
+      "fullBlackName": "Nathan Ing (4.0, 703)",
+      "color": "W",
+      "opponentName": "nathan ing"
     },
-    "samuel chaim burkat": {
-      "round": 5,
-      "board": 1304,
+    "nathan ing": {
+      "round": 6,
+      "board": 1303,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Samuel Chaim Burkat (3.0, 625)",
-      "fullBlackName": "Henry Hu (3.0, 797)",
-      "color": "W",
+      "fullWhiteName": "Henry Hu (4.0, 797)",
+      "fullBlackName": "Nathan Ing (4.0, 703)",
+      "color": "B",
       "opponentName": "henry hu"
     },
-    "henry hu": {
-      "round": 5,
+    "mustafa yilanli": {
+      "round": 6,
       "board": 1304,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Samuel Chaim Burkat (3.0, 625)",
-      "fullBlackName": "Henry Hu (3.0, 797)",
-      "color": "B",
-      "opponentName": "samuel chaim burkat"
-    },
-    "teagan li": {
-      "round": 5,
-      "board": 1305,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Teagan Li (3.0, 795)",
-      "fullBlackName": "Eitan Ives (3.0, 575)",
+      "fullWhiteName": "Mustafa Yilanli (4.0, 763)",
+      "fullBlackName": "Vedansh Vellanki (4.0, 592)",
       "color": "W",
-      "opponentName": "eitan ives"
-    },
-    "eitan ives": {
-      "round": 5,
-      "board": 1305,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Teagan Li (3.0, 795)",
-      "fullBlackName": "Eitan Ives (3.0, 575)",
-      "color": "B",
-      "opponentName": "teagan li"
+      "opponentName": "vedansh vellanki"
     },
     "vedansh vellanki": {
-      "round": 5,
+      "round": 6,
+      "board": 1304,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mustafa Yilanli (4.0, 763)",
+      "fullBlackName": "Vedansh Vellanki (4.0, 592)",
+      "color": "B",
+      "opponentName": "mustafa yilanli"
+    },
+    "jaryl tee": {
+      "round": 6,
+      "board": 1305,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jaryl Tee (4.0, 754)",
+      "fullBlackName": "Lisa Wu (4.0, 671)",
+      "color": "W",
+      "opponentName": "lisa wu"
+    },
+    "lisa wu": {
+      "round": 6,
+      "board": 1305,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jaryl Tee (4.0, 754)",
+      "fullBlackName": "Lisa Wu (4.0, 671)",
+      "color": "B",
+      "opponentName": "jaryl tee"
+    },
+    "edward hong": {
+      "round": 6,
       "board": 1306,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vedansh Vellanki (3.0, 592)",
+      "fullWhiteName": "Edward Hong (4.0, 624)",
+      "fullBlackName": "Nico Yee (4.0, 731)",
+      "color": "W",
+      "opponentName": "nico yee"
+    },
+    "nico yee": {
+      "round": 6,
+      "board": 1306,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Edward Hong (4.0, 624)",
+      "fullBlackName": "Nico Yee (4.0, 731)",
+      "color": "B",
+      "opponentName": "edward hong"
+    },
+    "alan song": {
+      "round": 6,
+      "board": 1307,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alan Song (4.0, 231)",
+      "fullBlackName": "Teagan Li (3.5, 795)",
+      "color": "W",
+      "opponentName": "teagan li"
+    },
+    "teagan li": {
+      "round": 6,
+      "board": 1307,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alan Song (4.0, 231)",
+      "fullBlackName": "Teagan Li (3.5, 795)",
+      "color": "B",
+      "opponentName": "alan song"
+    },
+    "jamie turner": {
+      "round": 6,
+      "board": 1308,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jamie Turner (3.5, Unr)",
+      "fullBlackName": "Julian J Wang (3.5, 719)",
+      "color": "W",
+      "opponentName": "julian j wang"
+    },
+    "julian j wang": {
+      "round": 6,
+      "board": 1308,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jamie Turner (3.5, Unr)",
+      "fullBlackName": "Julian J Wang (3.5, 719)",
+      "color": "B",
+      "opponentName": "jamie turner"
+    },
+    "eitan ives": {
+      "round": 6,
+      "board": 1309,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Eitan Ives (3.5, 575)",
       "fullBlackName": "Riaan Rohan Chowlkar (3.0, 755)",
       "color": "W",
       "opponentName": "riaan rohan chowlkar"
     },
     "riaan rohan chowlkar": {
-      "round": 5,
-      "board": 1306,
+      "round": 6,
+      "board": 1309,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vedansh Vellanki (3.0, 592)",
+      "fullWhiteName": "Eitan Ives (3.5, 575)",
       "fullBlackName": "Riaan Rohan Chowlkar (3.0, 755)",
       "color": "B",
-      "opponentName": "vedansh vellanki"
+      "opponentName": "eitan ives"
     },
-    "jahnu tandon ligtenberg": {
-      "round": 5,
-      "board": 1307,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jahnu Tandon Ligtenberg (3.0, 579)",
-      "fullBlackName": "Jaryl Tee (3.0, 754)",
-      "color": "W",
-      "opponentName": "jaryl tee"
-    },
-    "jaryl tee": {
-      "round": 5,
-      "board": 1307,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jahnu Tandon Ligtenberg (3.0, 579)",
-      "fullBlackName": "Jaryl Tee (3.0, 754)",
-      "color": "B",
-      "opponentName": "jahnu tandon ligtenberg"
-    },
-    "landon zenn": {
-      "round": 5,
-      "board": 1308,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Landon Zenn (3.0, 540)",
-      "fullBlackName": "Nathan Ing (3.0, 703)",
-      "color": "W",
-      "opponentName": "nathan ing"
-    },
-    "nathan ing": {
-      "round": 5,
-      "board": 1308,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Landon Zenn (3.0, 540)",
-      "fullBlackName": "Nathan Ing (3.0, 703)",
-      "color": "B",
-      "opponentName": "landon zenn"
-    },
-    "lucas wang": {
-      "round": 5,
-      "board": 1309,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lucas Wang (3.0, 687)",
-      "fullBlackName": "Hunter Xiangdong Zhou (3.0, 524)",
-      "color": "W",
-      "opponentName": "hunter xiangdong zhou"
-    },
-    "hunter xiangdong zhou": {
-      "round": 5,
-      "board": 1309,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lucas Wang (3.0, 687)",
-      "fullBlackName": "Hunter Xiangdong Zhou (3.0, 524)",
-      "color": "B",
-      "opponentName": "lucas wang"
-    },
-    "lisa wu": {
-      "round": 5,
+    "lia zhao": {
+      "round": 6,
       "board": 1310,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Lisa Wu (3.0, 671)",
+      "fullWhiteName": "Lia Zhao (3.0, 318)",
+      "fullBlackName": "William Lin (3.0, 744)",
+      "color": "W",
+      "opponentName": "william lin"
+    },
+    "william lin": {
+      "round": 6,
+      "board": 1310,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Lia Zhao (3.0, 318)",
+      "fullBlackName": "William Lin (3.0, 744)",
+      "color": "B",
+      "opponentName": "lia zhao"
+    },
+    "sayuri phillips": {
+      "round": 6,
+      "board": 1311,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sayuri Phillips (3.0, 684)",
+      "fullBlackName": "Oliver Pham (3.0, 399)",
+      "color": "W",
+      "opponentName": "oliver pham"
+    },
+    "oliver pham": {
+      "round": 6,
+      "board": 1311,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sayuri Phillips (3.0, 684)",
+      "fullBlackName": "Oliver Pham (3.0, 399)",
+      "color": "B",
+      "opponentName": "sayuri phillips"
+    },
+    "adrian noland": {
+      "round": 6,
+      "board": 1312,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adrian Noland (3.0, 652)",
+      "fullBlackName": "Lani Kulla (3.0, 242)",
+      "color": "W",
+      "opponentName": "lani kulla"
+    },
+    "lani kulla": {
+      "round": 6,
+      "board": 1312,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adrian Noland (3.0, 652)",
+      "fullBlackName": "Lani Kulla (3.0, 242)",
+      "color": "B",
+      "opponentName": "adrian noland"
+    },
+    "yilai jiang": {
+      "round": 6,
+      "board": 1313,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yilai Jiang (3.0, 309)",
+      "fullBlackName": "Samuel Chaim Burkat (3.0, 625)",
+      "color": "W",
+      "opponentName": "samuel chaim burkat"
+    },
+    "samuel chaim burkat": {
+      "round": 6,
+      "board": 1313,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yilai Jiang (3.0, 309)",
+      "fullBlackName": "Samuel Chaim Burkat (3.0, 625)",
+      "color": "B",
+      "opponentName": "yilai jiang"
+    },
+    "rey diperna": {
+      "round": 6,
+      "board": 1314,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rey Diperna (3.0, 312)",
+      "fullBlackName": "Jahnu Tandon Ligtenberg (3.0, 579)",
+      "color": "W",
+      "opponentName": "jahnu tandon ligtenberg"
+    },
+    "jahnu tandon ligtenberg": {
+      "round": 6,
+      "board": 1314,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rey Diperna (3.0, 312)",
+      "fullBlackName": "Jahnu Tandon Ligtenberg (3.0, 579)",
+      "color": "B",
+      "opponentName": "rey diperna"
+    },
+    "advaith thejas": {
+      "round": 6,
+      "board": 1315,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Advaith Thejas (3.0, 266)",
+      "fullBlackName": "Landon Zenn (3.0, 540)",
+      "color": "W",
+      "opponentName": "landon zenn"
+    },
+    "landon zenn": {
+      "round": 6,
+      "board": 1315,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Advaith Thejas (3.0, 266)",
+      "fullBlackName": "Landon Zenn (3.0, 540)",
+      "color": "B",
+      "opponentName": "advaith thejas"
+    },
+    "hunter xiangdong zhou": {
+      "round": 6,
+      "board": 1316,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hunter Xiangdong Zhou (3.0, 524)",
+      "fullBlackName": "Tiyam Ayden Lahiji (3.0, 138)",
+      "color": "W",
+      "opponentName": "tiyam ayden lahiji"
+    },
+    "tiyam ayden lahiji": {
+      "round": 6,
+      "board": 1316,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hunter Xiangdong Zhou (3.0, 524)",
+      "fullBlackName": "Tiyam Ayden Lahiji (3.0, 138)",
+      "color": "B",
+      "opponentName": "hunter xiangdong zhou"
+    },
+    "everett federman": {
+      "round": 6,
+      "board": 1317,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Everett Federman (3.0, 474)",
       "fullBlackName": "Anirvin Shrikkanth (3.0, Unr)",
       "color": "W",
       "opponentName": "anirvin shrikkanth"
     },
     "anirvin shrikkanth": {
-      "round": 5,
-      "board": 1310,
+      "round": 6,
+      "board": 1317,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Lisa Wu (3.0, 671)",
+      "fullWhiteName": "Everett Federman (3.0, 474)",
       "fullBlackName": "Anirvin Shrikkanth (3.0, Unr)",
       "color": "B",
-      "opponentName": "lisa wu"
-    },
-    "alan song": {
-      "round": 5,
-      "board": 1311,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Alan Song (3.0, 231)",
-      "fullBlackName": "Adrian Noland (3.0, 652)",
-      "color": "W",
-      "opponentName": "adrian noland"
-    },
-    "adrian noland": {
-      "round": 5,
-      "board": 1311,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Alan Song (3.0, 231)",
-      "fullBlackName": "Adrian Noland (3.0, 652)",
-      "color": "B",
-      "opponentName": "alan song"
-    },
-    "julian j wang": {
-      "round": 5,
-      "board": 1312,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Julian J Wang (2.5, 719)",
-      "fullBlackName": "Tucker Liebe (2.5, 330)",
-      "color": "W",
-      "opponentName": "tucker liebe"
-    },
-    "tucker liebe": {
-      "round": 5,
-      "board": 1312,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Julian J Wang (2.5, 719)",
-      "fullBlackName": "Tucker Liebe (2.5, 330)",
-      "color": "B",
-      "opponentName": "julian j wang"
-    },
-    "jamie turner": {
-      "round": 5,
-      "board": 1313,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jamie Turner (2.5, Unr)",
-      "fullBlackName": "Aijia Wang (2.5, 583)",
-      "color": "W",
-      "opponentName": "aijia wang"
-    },
-    "aijia wang": {
-      "round": 5,
-      "board": 1313,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jamie Turner (2.5, Unr)",
-      "fullBlackName": "Aijia Wang (2.5, 583)",
-      "color": "B",
-      "opponentName": "jamie turner"
-    },
-    "william lin": {
-      "round": 5,
-      "board": 1314,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "William Lin (2.0, 744)",
-      "fullBlackName": "Anay Patel (2.0, 271)",
-      "color": "W",
-      "opponentName": "anay patel"
-    },
-    "anay patel": {
-      "round": 5,
-      "board": 1314,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "William Lin (2.0, 744)",
-      "fullBlackName": "Anay Patel (2.0, 271)",
-      "color": "B",
-      "opponentName": "william lin"
-    },
-    "emma lucia alanis": {
-      "round": 5,
-      "board": 1315,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Emma Lucia Alanis (2.0, 279)",
-      "fullBlackName": "Sayuri Phillips (2.0, 684)",
-      "color": "W",
-      "opponentName": "sayuri phillips"
-    },
-    "sayuri phillips": {
-      "round": 5,
-      "board": 1315,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Emma Lucia Alanis (2.0, 279)",
-      "fullBlackName": "Sayuri Phillips (2.0, 684)",
-      "color": "B",
-      "opponentName": "emma lucia alanis"
-    },
-    "jensen smith": {
-      "round": 5,
-      "board": 1316,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jensen Smith (2.0, 501)",
-      "fullBlackName": "Advaith Thejas (2.0, 266)",
-      "color": "W",
-      "opponentName": "advaith thejas"
-    },
-    "advaith thejas": {
-      "round": 5,
-      "board": 1316,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jensen Smith (2.0, 501)",
-      "fullBlackName": "Advaith Thejas (2.0, 266)",
-      "color": "B",
-      "opponentName": "jensen smith"
-    },
-    "victoria katz-kaufman": {
-      "round": 5,
-      "board": 1317,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Victoria Katz-Kaufman (2.0, 146)",
-      "fullBlackName": "Everett Federman (2.0, 474)",
-      "color": "W",
       "opponentName": "everett federman"
     },
-    "everett federman": {
-      "round": 5,
-      "board": 1317,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Victoria Katz-Kaufman (2.0, 146)",
-      "fullBlackName": "Everett Federman (2.0, 474)",
-      "color": "B",
-      "opponentName": "victoria katz-kaufman"
-    },
-    "lani kulla": {
-      "round": 5,
+    "xieyichen qi": {
+      "round": 6,
       "board": 1318,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Lani Kulla (2.0, 242)",
-      "fullBlackName": "Liam Liu (2.0, 439)",
+      "fullWhiteName": "Xieyichen Qi (3.0, Unr)",
+      "fullBlackName": "Zachary Adler (3.0, 430)",
       "color": "W",
-      "opponentName": "liam liu"
-    },
-    "liam liu": {
-      "round": 5,
-      "board": 1318,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lani Kulla (2.0, 242)",
-      "fullBlackName": "Liam Liu (2.0, 439)",
-      "color": "B",
-      "opponentName": "lani kulla"
-    },
-    "zachary adler": {
-      "round": 5,
-      "board": 1319,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Zachary Adler (2.0, 430)",
-      "fullBlackName": "Adelyn Kong (2.0, 245)",
-      "color": "W",
-      "opponentName": "adelyn kong"
-    },
-    "adelyn kong": {
-      "round": 5,
-      "board": 1319,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Zachary Adler (2.0, 430)",
-      "fullBlackName": "Adelyn Kong (2.0, 245)",
-      "color": "B",
       "opponentName": "zachary adler"
     },
-    "oliver pham": {
-      "round": 5,
-      "board": 1320,
+    "zachary adler": {
+      "round": 6,
+      "board": 1318,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Oliver Pham (2.0, 399)",
-      "fullBlackName": "Aadya Sandeep Kumar (2.0, 117)",
-      "color": "W",
-      "opponentName": "aadya sandeep kumar"
-    },
-    "aadya sandeep kumar": {
-      "round": 5,
-      "board": 1320,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Oliver Pham (2.0, 399)",
-      "fullBlackName": "Aadya Sandeep Kumar (2.0, 117)",
+      "fullWhiteName": "Xieyichen Qi (3.0, Unr)",
+      "fullBlackName": "Zachary Adler (3.0, 430)",
       "color": "B",
-      "opponentName": "oliver pham"
+      "opponentName": "xieyichen qi"
     },
-    "owen gong": {
-      "round": 5,
-      "board": 1321,
+    "aijia wang": {
+      "round": 6,
+      "board": 1319,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Owen Gong (2.0, 362)",
-      "fullBlackName": "Nolan Sheng (2.0, 103)",
+      "fullWhiteName": "Aijia Wang (2.5, 583)",
+      "fullBlackName": "Nolan Sheng (3.0, 103)",
       "color": "W",
       "opponentName": "nolan sheng"
     },
     "nolan sheng": {
-      "round": 5,
+      "round": 6,
+      "board": 1319,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aijia Wang (2.5, 583)",
+      "fullBlackName": "Nolan Sheng (3.0, 103)",
+      "color": "B",
+      "opponentName": "aijia wang"
+    },
+    "tucker liebe": {
+      "round": 6,
+      "board": 1320,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Tucker Liebe (2.5, 330)",
+      "fullBlackName": "Maximilian Hagouel (2.5, 117)",
+      "color": "W",
+      "opponentName": "maximilian hagouel"
+    },
+    "maximilian hagouel": {
+      "round": 6,
+      "board": 1320,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Tucker Liebe (2.5, 330)",
+      "fullBlackName": "Maximilian Hagouel (2.5, 117)",
+      "color": "B",
+      "opponentName": "tucker liebe"
+    },
+    "david hill": {
+      "round": 6,
       "board": 1321,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Owen Gong (2.0, 362)",
-      "fullBlackName": "Nolan Sheng (2.0, 103)",
-      "color": "B",
-      "opponentName": "owen gong"
-    },
-    "max chen": {
-      "round": 5,
-      "board": 1322,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Max Chen (1.0, Unr)",
-      "fullBlackName": "Aiden Chan (1.0, 172)",
+      "fullWhiteName": "David Hill (2.5, Unr)",
+      "fullBlackName": "Himantika Bandaru (2.5, 264)",
       "color": "W",
-      "opponentName": "aiden chan"
+      "opponentName": "himantika bandaru"
     },
-    "aiden chan": {
-      "round": 5,
+    "himantika bandaru": {
+      "round": 6,
+      "board": 1321,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "David Hill (2.5, Unr)",
+      "fullBlackName": "Himantika Bandaru (2.5, 264)",
+      "color": "B",
+      "opponentName": "david hill"
+    },
+    "owen wright jones": {
+      "round": 6,
       "board": 1322,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Max Chen (1.0, Unr)",
-      "fullBlackName": "Aiden Chan (1.0, 172)",
-      "color": "B",
+      "fullWhiteName": "Owen Wright Jones (1.0, 354)",
+      "fullBlackName": "Max Chen (1.0, Unr)",
+      "color": "W",
       "opponentName": "max chen"
     },
-    "tiyam ayden lahiji": {
-      "round": 5,
+    "max chen": {
+      "round": 6,
+      "board": 1322,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Owen Wright Jones (1.0, 354)",
+      "fullBlackName": "Max Chen (1.0, Unr)",
+      "color": "B",
+      "opponentName": "owen wright jones"
+    },
+    "daniel james tan obrien": {
+      "round": 6,
       "board": 1323,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Tiyam Ayden Lahiji (2.0, 138)",
+      "fullWhiteName": "Daniel James Tan Obrien (2.5, 121)",
+      "fullBlackName": "Andre Aras Metghalchi (2.5, 122)",
+      "color": "W",
+      "opponentName": "andre aras metghalchi"
+    },
+    "andre aras metghalchi": {
+      "round": 6,
+      "board": 1323,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Daniel James Tan Obrien (2.5, 121)",
+      "fullBlackName": "Andre Aras Metghalchi (2.5, 122)",
+      "color": "B",
+      "opponentName": "daniel james tan obrien"
+    },
+    "aiden chan": {
+      "round": 6,
+      "board": 1324,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aiden Chan (2.0, 172)",
+      "fullBlackName": "Jensen Smith (2.0, 501)",
+      "color": "W",
+      "opponentName": "jensen smith"
+    },
+    "jensen smith": {
+      "round": 6,
+      "board": 1324,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aiden Chan (2.0, 172)",
+      "fullBlackName": "Jensen Smith (2.0, 501)",
+      "color": "B",
+      "opponentName": "aiden chan"
+    },
+    "liam liu": {
+      "round": 6,
+      "board": 1325,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam Liu (2.0, 439)",
+      "fullBlackName": "Niana Raghul Rajarethinam (2.0, 108)",
+      "color": "W",
+      "opponentName": "niana raghul rajarethinam"
+    },
+    "niana raghul rajarethinam": {
+      "round": 6,
+      "board": 1325,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam Liu (2.0, 439)",
+      "fullBlackName": "Niana Raghul Rajarethinam (2.0, 108)",
+      "color": "B",
+      "opponentName": "liam liu"
+    },
+    "nevin goel": {
+      "round": 6,
+      "board": 1326,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Nevin Goel (2.0, 129)",
+      "fullBlackName": "Owen Gong (2.0, 362)",
+      "color": "W",
+      "opponentName": "owen gong"
+    },
+    "owen gong": {
+      "round": 6,
+      "board": 1326,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Nevin Goel (2.0, 129)",
+      "fullBlackName": "Owen Gong (2.0, 362)",
+      "color": "B",
+      "opponentName": "nevin goel"
+    },
+    "aadya sandeep kumar": {
+      "round": 6,
+      "board": 1327,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aadya Sandeep Kumar (2.0, 117)",
       "fullBlackName": "Theo Krishna (2.0, 357)",
       "color": "W",
       "opponentName": "theo krishna"
     },
     "theo krishna": {
-      "round": 5,
-      "board": 1323,
+      "round": 6,
+      "board": 1327,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Tiyam Ayden Lahiji (2.0, 138)",
+      "fullWhiteName": "Aadya Sandeep Kumar (2.0, 117)",
       "fullBlackName": "Theo Krishna (2.0, 357)",
       "color": "B",
-      "opponentName": "tiyam ayden lahiji"
-    },
-    "niana raghul rajarethinam": {
-      "round": 5,
-      "board": 1324,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Niana Raghul Rajarethinam (2.0, 108)",
-      "fullBlackName": "Lia Zhao (2.0, 318)",
-      "color": "W",
-      "opponentName": "lia zhao"
-    },
-    "lia zhao": {
-      "round": 5,
-      "board": 1324,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Niana Raghul Rajarethinam (2.0, 108)",
-      "fullBlackName": "Lia Zhao (2.0, 318)",
-      "color": "B",
-      "opponentName": "niana raghul rajarethinam"
-    },
-    "amutha yaazhini muthoo": {
-      "round": 5,
-      "board": 1325,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Amutha Yaazhini Muthoo (2.0, Unr)",
-      "fullBlackName": "Rey Diperna (2.0, 312)",
-      "color": "W",
-      "opponentName": "rey diperna"
-    },
-    "rey diperna": {
-      "round": 5,
-      "board": 1325,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Amutha Yaazhini Muthoo (2.0, Unr)",
-      "fullBlackName": "Rey Diperna (2.0, 312)",
-      "color": "B",
-      "opponentName": "amutha yaazhini muthoo"
-    },
-    "daniel sarria": {
-      "round": 5,
-      "board": 1326,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Daniel Sarria (2.0, Unr)",
-      "fullBlackName": "Yilai Jiang (2.0, 309)",
-      "color": "W",
-      "opponentName": "yilai jiang"
-    },
-    "yilai jiang": {
-      "round": 5,
-      "board": 1326,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Daniel Sarria (2.0, Unr)",
-      "fullBlackName": "Yilai Jiang (2.0, 309)",
-      "color": "B",
-      "opponentName": "daniel sarria"
-    },
-    "andre aras metghalchi": {
-      "round": 5,
-      "board": 1327,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Andre Aras Metghalchi (1.5, 122)",
-      "fullBlackName": "Leon M Palsson (1.5, 329)",
-      "color": "W",
-      "opponentName": "leon m palsson"
-    },
-    "leon m palsson": {
-      "round": 5,
-      "board": 1327,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Andre Aras Metghalchi (1.5, 122)",
-      "fullBlackName": "Leon M Palsson (1.5, 329)",
-      "color": "B",
-      "opponentName": "andre aras metghalchi"
-    },
-    "himantika bandaru": {
-      "round": 5,
-      "board": 1328,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Himantika Bandaru (1.5, 264)",
-      "fullBlackName": "Noor Bhandari (1.5, 109)",
-      "color": "W",
-      "opponentName": "noor bhandari"
-    },
-    "noor bhandari": {
-      "round": 5,
-      "board": 1328,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Himantika Bandaru (1.5, 264)",
-      "fullBlackName": "Noor Bhandari (1.5, 109)",
-      "color": "B",
-      "opponentName": "himantika bandaru"
-    },
-    "hanan assogba": {
-      "round": 5,
-      "board": 1329,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Hanan Assogba (1.5, 246)",
-      "fullBlackName": "Daniel James Tan Obrien (1.5, 121)",
-      "color": "W",
-      "opponentName": "daniel james tan obrien"
-    },
-    "daniel james tan obrien": {
-      "round": 5,
-      "board": 1329,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Hanan Assogba (1.5, 246)",
-      "fullBlackName": "Daniel James Tan Obrien (1.5, 121)",
-      "color": "B",
-      "opponentName": "hanan assogba"
-    },
-    "david hill": {
-      "round": 5,
-      "board": 1330,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "David Hill (1.5, Unr)",
-      "fullBlackName": "Aashvi Rajesh (1.5, 215)",
-      "color": "W",
-      "opponentName": "aashvi rajesh"
-    },
-    "aashvi rajesh": {
-      "round": 5,
-      "board": 1330,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "David Hill (1.5, Unr)",
-      "fullBlackName": "Aashvi Rajesh (1.5, 215)",
-      "color": "B",
-      "opponentName": "david hill"
-    },
-    "maximilian hagouel": {
-      "round": 5,
-      "board": 1331,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Maximilian Hagouel (1.5, 117)",
-      "fullBlackName": "Owen Wright Jones (1.0, 354)",
-      "color": "W",
-      "opponentName": "owen wright jones"
-    },
-    "owen wright jones": {
-      "round": 5,
-      "board": 1331,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Maximilian Hagouel (1.5, 117)",
-      "fullBlackName": "Owen Wright Jones (1.0, 354)",
-      "color": "B",
-      "opponentName": "maximilian hagouel"
-    },
-    "johanna weinert": {
-      "round": 5,
-      "board": 1332,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Johanna Weinert (1.0, 121)",
-      "fullBlackName": "Teddy Au (1.0, 247)",
-      "color": "W",
-      "opponentName": "teddy au"
-    },
-    "teddy au": {
-      "round": 5,
-      "board": 1332,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Johanna Weinert (1.0, 121)",
-      "fullBlackName": "Teddy Au (1.0, 247)",
-      "color": "B",
-      "opponentName": "johanna weinert"
-    },
-    "suri patel": {
-      "round": 5,
-      "board": 1333,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Suri Patel (1.0, 207)",
-      "fullBlackName": "Govindh Manavasi (1.0, Unr)",
-      "color": "W",
-      "opponentName": "govindh manavasi"
+      "opponentName": "aadya sandeep kumar"
     },
     "govindh manavasi": {
-      "round": 5,
+      "round": 6,
+      "board": 1328,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Govindh Manavasi (2.0, Unr)",
+      "fullBlackName": "Emma Lucia Alanis (2.0, 279)",
+      "color": "W",
+      "opponentName": "emma lucia alanis"
+    },
+    "emma lucia alanis": {
+      "round": 6,
+      "board": 1328,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Govindh Manavasi (2.0, Unr)",
+      "fullBlackName": "Emma Lucia Alanis (2.0, 279)",
+      "color": "B",
+      "opponentName": "govindh manavasi"
+    },
+    "anay patel": {
+      "round": 6,
+      "board": 1329,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Anay Patel (2.0, 271)",
+      "fullBlackName": "Victoria Katz-Kaufman (2.0, 146)",
+      "color": "W",
+      "opponentName": "victoria katz-kaufman"
+    },
+    "victoria katz-kaufman": {
+      "round": 6,
+      "board": 1329,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Anay Patel (2.0, 271)",
+      "fullBlackName": "Victoria Katz-Kaufman (2.0, 146)",
+      "color": "B",
+      "opponentName": "anay patel"
+    },
+    "teddy au": {
+      "round": 6,
+      "board": 1330,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Teddy Au (2.0, 247)",
+      "fullBlackName": "Amutha Yaazhini Muthoo (2.0, Unr)",
+      "color": "W",
+      "opponentName": "amutha yaazhini muthoo"
+    },
+    "amutha yaazhini muthoo": {
+      "round": 6,
+      "board": 1330,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Teddy Au (2.0, 247)",
+      "fullBlackName": "Amutha Yaazhini Muthoo (2.0, Unr)",
+      "color": "B",
+      "opponentName": "teddy au"
+    },
+    "adelyn kong": {
+      "round": 6,
+      "board": 1331,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adelyn Kong (2.0, 245)",
+      "fullBlackName": "Daniel Sarria (2.0, Unr)",
+      "color": "W",
+      "opponentName": "daniel sarria"
+    },
+    "daniel sarria": {
+      "round": 6,
+      "board": 1331,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Adelyn Kong (2.0, 245)",
+      "fullBlackName": "Daniel Sarria (2.0, Unr)",
+      "color": "B",
+      "opponentName": "adelyn kong"
+    },
+    "leon m palsson": {
+      "round": 6,
+      "board": 1332,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Leon M Palsson (1.5, 329)",
+      "fullBlackName": "Ethan Momin (2.0, 106)",
+      "color": "W",
+      "opponentName": "ethan momin"
+    },
+    "ethan momin": {
+      "round": 6,
+      "board": 1332,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Leon M Palsson (1.5, 329)",
+      "fullBlackName": "Ethan Momin (2.0, 106)",
+      "color": "B",
+      "opponentName": "leon m palsson"
+    },
+    "aadya malpani": {
+      "round": 6,
       "board": 1333,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Suri Patel (1.0, 207)",
-      "fullBlackName": "Govindh Manavasi (1.0, Unr)",
-      "color": "B",
-      "opponentName": "suri patel"
-    },
-    "ethan momin": {
-      "round": 5,
-      "board": 1334,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Ethan Momin (1.0, 106)",
-      "fullBlackName": "Marcos Tabernero Chicas (1.0, 203)",
+      "fullWhiteName": "Aadya Malpani (1.5, 317)",
+      "fullBlackName": "Hanun Assogba (1.5, 126)",
       "color": "W",
-      "opponentName": "marcos tabernero chicas"
+      "opponentName": "hanun assogba"
     },
-    "marcos tabernero chicas": {
-      "round": 5,
-      "board": 1334,
+    "hanun assogba": {
+      "round": 6,
+      "board": 1333,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Ethan Momin (1.0, 106)",
-      "fullBlackName": "Marcos Tabernero Chicas (1.0, 203)",
-      "color": "B",
-      "opponentName": "ethan momin"
-    },
-    "mira yang": {
-      "round": 5,
-      "board": 1335,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mira Yang (1.0, Unr)",
-      "fullBlackName": "Nevin Goel (1.0, 129)",
-      "color": "W",
-      "opponentName": "nevin goel"
-    },
-    "nevin goel": {
-      "round": 5,
-      "board": 1335,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mira Yang (1.0, Unr)",
-      "fullBlackName": "Nevin Goel (1.0, 129)",
-      "color": "B",
-      "opponentName": "mira yang"
-    },
-    "aadya malpani": {
-      "round": 5,
-      "board": 1336,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aadya Malpani (0.5, 317)",
-      "fullBlackName": "Dalton Spitler (0.5, Unr)",
-      "color": "W",
-      "opponentName": "dalton spitler"
-    },
-    "dalton spitler": {
-      "round": 5,
-      "board": 1336,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aadya Malpani (0.5, 317)",
-      "fullBlackName": "Dalton Spitler (0.5, Unr)",
+      "fullWhiteName": "Aadya Malpani (1.5, 317)",
+      "fullBlackName": "Hanun Assogba (1.5, 126)",
       "color": "B",
       "opponentName": "aadya malpani"
     },
-    "hanun assogba": {
-      "round": 5,
+    "aashvi rajesh": {
+      "round": 6,
+      "board": 1334,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aashvi Rajesh (1.5, 215)",
+      "fullBlackName": "Hanan Assogba (1.5, 246)",
+      "color": "W",
+      "opponentName": "hanan assogba"
+    },
+    "hanan assogba": {
+      "round": 6,
+      "board": 1334,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aashvi Rajesh (1.5, 215)",
+      "fullBlackName": "Hanan Assogba (1.5, 246)",
+      "color": "B",
+      "opponentName": "aashvi rajesh"
+    },
+    "noor bhandari": {
+      "round": 6,
+      "board": 1335,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Noor Bhandari (1.5, 109)",
+      "fullBlackName": "Hendrix Miner (1.0, 219)",
+      "color": "W",
+      "opponentName": "hendrix miner"
+    },
+    "hendrix miner": {
+      "round": 6,
+      "board": 1335,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Noor Bhandari (1.5, 109)",
+      "fullBlackName": "Hendrix Miner (1.0, 219)",
+      "color": "B",
+      "opponentName": "noor bhandari"
+    },
+    "akash vemulapally": {
+      "round": 6,
+      "board": 1336,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Akash Vemulapally (1.0, 125)",
+      "fullBlackName": "Suri Patel (1.0, 207)",
+      "color": "W",
+      "opponentName": "suri patel"
+    },
+    "suri patel": {
+      "round": 6,
+      "board": 1336,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Akash Vemulapally (1.0, 125)",
+      "fullBlackName": "Suri Patel (1.0, 207)",
+      "color": "B",
+      "opponentName": "akash vemulapally"
+    },
+    "marcos tabernero chicas": {
+      "round": 6,
       "board": 1337,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Hanun Assogba (0.5, 126)",
+      "fullWhiteName": "Marcos Tabernero Chicas (1.0, 203)",
+      "fullBlackName": "Mira Yang (1.0, Unr)",
+      "color": "W",
+      "opponentName": "mira yang"
+    },
+    "mira yang": {
+      "round": 6,
+      "board": 1337,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Marcos Tabernero Chicas (1.0, 203)",
+      "fullBlackName": "Mira Yang (1.0, Unr)",
+      "color": "B",
+      "opponentName": "marcos tabernero chicas"
+    },
+    "dalton spitler": {
+      "round": 6,
+      "board": 1338,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Dalton Spitler (0.5, Unr)",
       "fullBlackName": "Carabelle Duke (0.5, Unr)",
       "color": "W",
       "opponentName": "carabelle duke"
     },
     "carabelle duke": {
-      "round": 5,
-      "board": 1337,
+      "round": 6,
+      "board": 1338,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Hanun Assogba (0.5, 126)",
+      "fullWhiteName": "Dalton Spitler (0.5, Unr)",
       "fullBlackName": "Carabelle Duke (0.5, Unr)",
       "color": "B",
-      "opponentName": "hanun assogba"
-    },
-    "hendrix miner": {
-      "round": 5,
-      "board": 1338,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Hendrix Miner (0.0, 219)",
-      "fullBlackName": "Penelope Neata (0.0, Unr)",
-      "color": "W",
-      "opponentName": "penelope neata"
-    },
-    "penelope neata": {
-      "round": 5,
-      "board": 1338,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Hendrix Miner (0.0, 219)",
-      "fullBlackName": "Penelope Neata (0.0, Unr)",
-      "color": "B",
-      "opponentName": "hendrix miner"
+      "opponentName": "dalton spitler"
     }
   }
 }
