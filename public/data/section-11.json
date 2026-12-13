@@ -6084,905 +6084,865 @@
   ],
   "sectionName": "11th Grade Championship",
   "pairings": {
-    "fm chakrabarti, brejesh": {
-      "round": 6,
+    "moorhouse, will": {
+      "round": 7,
       "board": 1079,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "FM Chakrabarti, Brejesh (5.0, 2387)",
-      "fullBlackName": "Bates, Evan (4.5, 2204)",
+      "fullWhiteName": "Moorhouse, Will (5.0, 2268)",
+      "fullBlackName": "FM Chakrabarti, Brejesh (6.0, 2387)",
       "color": "W",
-      "opponentName": "bates, evan"
-    },
-    "bates, evan": {
-      "round": 6,
-      "board": 1079,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "FM Chakrabarti, Brejesh (5.0, 2387)",
-      "fullBlackName": "Bates, Evan (4.5, 2204)",
-      "color": "B",
       "opponentName": "fm chakrabarti, brejesh"
     },
-    "ziegler, nate": {
-      "round": 6,
-      "board": 1080,
+    "fm chakrabarti, brejesh": {
+      "round": 7,
+      "board": 1079,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Ziegler, Nate (4.5, 2200)",
-      "fullBlackName": "Osman, Yaseen (4.5, 2076)",
-      "color": "W",
-      "opponentName": "osman, yaseen"
-    },
-    "osman, yaseen": {
-      "round": 6,
-      "board": 1080,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Ziegler, Nate (4.5, 2200)",
-      "fullBlackName": "Osman, Yaseen (4.5, 2076)",
+      "fullWhiteName": "Moorhouse, Will (5.0, 2268)",
+      "fullBlackName": "FM Chakrabarti, Brejesh (6.0, 2387)",
       "color": "B",
-      "opponentName": "ziegler, nate"
+      "opponentName": "moorhouse, will"
     },
     "raitzin, misha": {
-      "round": 6,
+      "round": 7,
+      "board": 1080,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Raitzin, Misha (5.0, 2085)",
+      "fullBlackName": "Ziegler, Nate (5.0, 2200)",
+      "color": "W",
+      "opponentName": "ziegler, nate"
+    },
+    "ziegler, nate": {
+      "round": 7,
+      "board": 1080,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Raitzin, Misha (5.0, 2085)",
+      "fullBlackName": "Ziegler, Nate (5.0, 2200)",
+      "color": "B",
+      "opponentName": "raitzin, misha"
+    },
+    "osman, yaseen": {
+      "round": 7,
       "board": 1081,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Raitzin, Misha (4.0, 2085)",
+      "fullWhiteName": "Osman, Yaseen (5.0, 2076)",
+      "fullBlackName": "Wang, Bohan (5.0, 2115)",
+      "color": "W",
+      "opponentName": "wang, bohan"
+    },
+    "wang, bohan": {
+      "round": 7,
+      "board": 1081,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Osman, Yaseen (5.0, 2076)",
+      "fullBlackName": "Wang, Bohan (5.0, 2115)",
+      "color": "B",
+      "opponentName": "osman, yaseen"
+    },
+    "bates, evan": {
+      "round": 7,
+      "board": 1082,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bates, Evan (4.5, 2204)",
+      "fullBlackName": "WCM Fausto, Aliana (4.5, 1894)",
+      "color": "W",
+      "opponentName": "wcm fausto, aliana"
+    },
+    "wcm fausto, aliana": {
+      "round": 7,
+      "board": 1082,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bates, Evan (4.5, 2204)",
+      "fullBlackName": "WCM Fausto, Aliana (4.5, 1894)",
+      "color": "B",
+      "opponentName": "bates, evan"
+    },
+    "marian, aaron": {
+      "round": 7,
+      "board": 1083,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Marian, Aaron (4.5, 2160)",
+      "fullBlackName": "Sun, Lisa (4.5, 1873)",
+      "color": "W",
+      "opponentName": "sun, lisa"
+    },
+    "sun, lisa": {
+      "round": 7,
+      "board": 1083,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Marian, Aaron (4.5, 2160)",
+      "fullBlackName": "Sun, Lisa (4.5, 1873)",
+      "color": "B",
+      "opponentName": "marian, aaron"
+    },
+    "quirk, hunter choi": {
+      "round": 7,
+      "board": 1084,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Quirk, Hunter Choi (4.5, 1957)",
+      "fullBlackName": "Grennan, Rhyan (4.5, 1939)",
+      "color": "W",
+      "opponentName": "grennan, rhyan"
+    },
+    "grennan, rhyan": {
+      "round": 7,
+      "board": 1084,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Quirk, Hunter Choi (4.5, 1957)",
+      "fullBlackName": "Grennan, Rhyan (4.5, 1939)",
+      "color": "B",
+      "opponentName": "quirk, hunter choi"
+    },
+    "ologunleko, david": {
+      "round": 7,
+      "board": 1085,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ologunleko, David (4.5, 1755)",
       "fullBlackName": "Suarez, Sebastian (4.0, 2316)",
       "color": "W",
       "opponentName": "suarez, sebastian"
     },
     "suarez, sebastian": {
-      "round": 6,
-      "board": 1081,
+      "round": 7,
+      "board": 1085,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Raitzin, Misha (4.0, 2085)",
+      "fullWhiteName": "Ologunleko, David (4.5, 1755)",
       "fullBlackName": "Suarez, Sebastian (4.0, 2316)",
       "color": "B",
-      "opponentName": "raitzin, misha"
-    },
-    "moorhouse, will": {
-      "round": 6,
-      "board": 1082,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Moorhouse, Will (4.0, 2268)",
-      "fullBlackName": "Kazan, Jude (4.0, 2039)",
-      "color": "W",
-      "opponentName": "kazan, jude"
-    },
-    "kazan, jude": {
-      "round": 6,
-      "board": 1082,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Moorhouse, Will (4.0, 2268)",
-      "fullBlackName": "Kazan, Jude (4.0, 2039)",
-      "color": "B",
-      "opponentName": "moorhouse, will"
-    },
-    "grennan, rhyan": {
-      "round": 6,
-      "board": 1083,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Grennan, Rhyan (4.0, 1939)",
-      "fullBlackName": "Marian, Aaron (4.0, 2160)",
-      "color": "W",
-      "opponentName": "marian, aaron"
-    },
-    "marian, aaron": {
-      "round": 6,
-      "board": 1083,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Grennan, Rhyan (4.0, 1939)",
-      "fullBlackName": "Marian, Aaron (4.0, 2160)",
-      "color": "B",
-      "opponentName": "grennan, rhyan"
-    },
-    "wang, bohan": {
-      "round": 6,
-      "board": 1084,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Wang, Bohan (4.0, 2115)",
-      "fullBlackName": "Boydell, Oliver (4.0, 2005)",
-      "color": "W",
-      "opponentName": "boydell, oliver"
-    },
-    "boydell, oliver": {
-      "round": 6,
-      "board": 1084,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Wang, Bohan (4.0, 2115)",
-      "fullBlackName": "Boydell, Oliver (4.0, 2005)",
-      "color": "B",
-      "opponentName": "wang, bohan"
-    },
-    "holder, thomas": {
-      "round": 6,
-      "board": 1085,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Holder, Thomas (3.5, 2025)",
-      "fullBlackName": "Landau, Caleb (4.0, 1929)",
-      "color": "W",
-      "opponentName": "landau, caleb"
-    },
-    "landau, caleb": {
-      "round": 6,
-      "board": 1085,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Holder, Thomas (3.5, 2025)",
-      "fullBlackName": "Landau, Caleb (4.0, 1929)",
-      "color": "B",
-      "opponentName": "holder, thomas"
-    },
-    "wcm fausto, aliana": {
-      "round": 6,
-      "board": 1086,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "WCM Fausto, Aliana (3.5, 1894)",
-      "fullBlackName": "Dove, James (3.5, 2094)",
-      "color": "W",
-      "opponentName": "dove, james"
-    },
-    "dove, james": {
-      "round": 6,
-      "board": 1086,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "WCM Fausto, Aliana (3.5, 1894)",
-      "fullBlackName": "Dove, James (3.5, 2094)",
-      "color": "B",
-      "opponentName": "wcm fausto, aliana"
-    },
-    "berdugo, marco j": {
-      "round": 6,
-      "board": 1087,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Berdugo, Marco J (3.5, 1702)",
-      "fullBlackName": "Quirk, Hunter Choi (3.5, 1957)",
-      "color": "W",
-      "opponentName": "quirk, hunter choi"
-    },
-    "quirk, hunter choi": {
-      "round": 6,
-      "board": 1087,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Berdugo, Marco J (3.5, 1702)",
-      "fullBlackName": "Quirk, Hunter Choi (3.5, 1957)",
-      "color": "B",
-      "opponentName": "berdugo, marco j"
-    },
-    "manivannan, prajit": {
-      "round": 6,
-      "board": 1088,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Manivannan, Prajit (3.5, 1896)",
-      "fullBlackName": "Sun, Lisa (3.5, 1873)",
-      "color": "W",
-      "opponentName": "sun, lisa"
-    },
-    "sun, lisa": {
-      "round": 6,
-      "board": 1088,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Manivannan, Prajit (3.5, 1896)",
-      "fullBlackName": "Sun, Lisa (3.5, 1873)",
-      "color": "B",
-      "opponentName": "manivannan, prajit"
-    },
-    "modaresi-beal, kai": {
-      "round": 6,
-      "board": 1089,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Modaresi-Beal, Kai (3.0, 2042)",
-      "fullBlackName": "Ologunleko, David (3.5, 1755)",
-      "color": "W",
       "opponentName": "ologunleko, david"
     },
-    "ologunleko, david": {
-      "round": 6,
-      "board": 1089,
+    "kazan, jude": {
+      "round": 7,
+      "board": 1086,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Modaresi-Beal, Kai (3.0, 2042)",
-      "fullBlackName": "Ologunleko, David (3.5, 1755)",
-      "color": "B",
-      "opponentName": "modaresi-beal, kai"
-    },
-    "cameron, kyle stephen": {
-      "round": 6,
-      "board": 1090,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cameron, Kyle Stephen (3.0, 1934)",
-      "fullBlackName": "Rau, Akaash (3.0, 1615)",
-      "color": "W",
-      "opponentName": "rau, akaash"
-    },
-    "rau, akaash": {
-      "round": 6,
-      "board": 1090,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cameron, Kyle Stephen (3.0, 1934)",
-      "fullBlackName": "Rau, Akaash (3.0, 1615)",
-      "color": "B",
-      "opponentName": "cameron, kyle stephen"
-    },
-    "jaccon, lucien": {
-      "round": 6,
-      "board": 1091,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jaccon, Lucien (3.0, 1668)",
-      "fullBlackName": "Silva, John (3.0, 1934)",
-      "color": "W",
-      "opponentName": "silva, john"
-    },
-    "silva, john": {
-      "round": 6,
-      "board": 1091,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jaccon, Lucien (3.0, 1668)",
-      "fullBlackName": "Silva, John (3.0, 1934)",
-      "color": "B",
-      "opponentName": "jaccon, lucien"
-    },
-    "kong, milo james": {
-      "round": 6,
-      "board": 1092,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kong, Milo James (3.0, 1927)",
-      "fullBlackName": "Kim, Baxter Paul (3.0, 1590)",
-      "color": "W",
-      "opponentName": "kim, baxter paul"
-    },
-    "kim, baxter paul": {
-      "round": 6,
-      "board": 1092,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kong, Milo James (3.0, 1927)",
-      "fullBlackName": "Kim, Baxter Paul (3.0, 1590)",
-      "color": "B",
-      "opponentName": "kong, milo james"
-    },
-    "patel, soham": {
-      "round": 6,
-      "board": 1093,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Patel, Soham (3.0, 1925)",
-      "fullBlackName": "Boonswang, Axton (3.0, 1577)",
-      "color": "W",
-      "opponentName": "boonswang, axton"
-    },
-    "boonswang, axton": {
-      "round": 6,
-      "board": 1093,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Patel, Soham (3.0, 1925)",
-      "fullBlackName": "Boonswang, Axton (3.0, 1577)",
-      "color": "B",
-      "opponentName": "patel, soham"
-    },
-    "benjamin, jack": {
-      "round": 6,
-      "board": 1094,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Benjamin, Jack (3.0, 1575)",
-      "fullBlackName": "Eshkol, Lilian (3.0, 1917)",
+      "fullWhiteName": "Kazan, Jude (4.0, 2039)",
+      "fullBlackName": "Eshkol, Lilian (4.0, 1917)",
       "color": "W",
       "opponentName": "eshkol, lilian"
     },
     "eshkol, lilian": {
-      "round": 6,
+      "round": 7,
+      "board": 1086,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Kazan, Jude (4.0, 2039)",
+      "fullBlackName": "Eshkol, Lilian (4.0, 1917)",
+      "color": "B",
+      "opponentName": "kazan, jude"
+    },
+    "barai, lyric": {
+      "round": 7,
+      "board": 1087,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Barai, Lyric (4.0, 1864)",
+      "fullBlackName": "Holder, Thomas (4.0, 2025)",
+      "color": "W",
+      "opponentName": "holder, thomas"
+    },
+    "holder, thomas": {
+      "round": 7,
+      "board": 1087,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Barai, Lyric (4.0, 1864)",
+      "fullBlackName": "Holder, Thomas (4.0, 2025)",
+      "color": "B",
+      "opponentName": "barai, lyric"
+    },
+    "boydell, oliver": {
+      "round": 7,
+      "board": 1088,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Boydell, Oliver (4.0, 2005)",
+      "fullBlackName": "Bredwood, Nathanael (4.0, 1719)",
+      "color": "W",
+      "opponentName": "bredwood, nathanael"
+    },
+    "bredwood, nathanael": {
+      "round": 7,
+      "board": 1088,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Boydell, Oliver (4.0, 2005)",
+      "fullBlackName": "Bredwood, Nathanael (4.0, 1719)",
+      "color": "B",
+      "opponentName": "boydell, oliver"
+    },
+    "krayn, aaron": {
+      "round": 7,
+      "board": 1089,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Krayn, Aaron (4.0, 1834)",
+      "fullBlackName": "Cameron, Kyle Stephen (4.0, 1934)",
+      "color": "W",
+      "opponentName": "cameron, kyle stephen"
+    },
+    "cameron, kyle stephen": {
+      "round": 7,
+      "board": 1089,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Krayn, Aaron (4.0, 1834)",
+      "fullBlackName": "Cameron, Kyle Stephen (4.0, 1934)",
+      "color": "B",
+      "opponentName": "krayn, aaron"
+    },
+    "silva, john": {
+      "round": 7,
+      "board": 1090,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Silva, John (4.0, 1934)",
+      "fullBlackName": "Ravelo, Andres Alejandro (4.0, 1708)",
+      "color": "W",
+      "opponentName": "ravelo, andres alejandro"
+    },
+    "ravelo, andres alejandro": {
+      "round": 7,
+      "board": 1090,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Silva, John (4.0, 1934)",
+      "fullBlackName": "Ravelo, Andres Alejandro (4.0, 1708)",
+      "color": "B",
+      "opponentName": "silva, john"
+    },
+    "boonswang, axton": {
+      "round": 7,
+      "board": 1091,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Boonswang, Axton (4.0, 1577)",
+      "fullBlackName": "Kong, Milo James (4.0, 1927)",
+      "color": "W",
+      "opponentName": "kong, milo james"
+    },
+    "kong, milo james": {
+      "round": 7,
+      "board": 1091,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Boonswang, Axton (4.0, 1577)",
+      "fullBlackName": "Kong, Milo James (4.0, 1927)",
+      "color": "B",
+      "opponentName": "boonswang, axton"
+    },
+    "hetamsaria, aayan kapil": {
+      "round": 7,
+      "board": 1092,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hetamsaria, Aayan Kapil (3.5, 1562)",
+      "fullBlackName": "Manivannan, Prajit (3.5, 1896)",
+      "color": "W",
+      "opponentName": "manivannan, prajit"
+    },
+    "manivannan, prajit": {
+      "round": 7,
+      "board": 1092,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hetamsaria, Aayan Kapil (3.5, 1562)",
+      "fullBlackName": "Manivannan, Prajit (3.5, 1896)",
+      "color": "B",
+      "opponentName": "hetamsaria, aayan kapil"
+    },
+    "beh, nicholas": {
+      "round": 7,
+      "board": 1093,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Beh, Nicholas (3.5, 1543)",
+      "fullBlackName": "Berdugo, Marco J (3.5, 1702)",
+      "color": "W",
+      "opponentName": "berdugo, marco j"
+    },
+    "berdugo, marco j": {
+      "round": 7,
+      "board": 1093,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Beh, Nicholas (3.5, 1543)",
+      "fullBlackName": "Berdugo, Marco J (3.5, 1702)",
+      "color": "B",
+      "opponentName": "beh, nicholas"
+    },
+    "griffin, allan": {
+      "round": 7,
       "board": 1094,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Benjamin, Jack (3.0, 1575)",
-      "fullBlackName": "Eshkol, Lilian (3.0, 1917)",
-      "color": "B",
-      "opponentName": "benjamin, jack"
+      "fullWhiteName": "Griffin, Allan (3.5, 1679)",
+      "fullBlackName": "Zhu, Anthony (3.5, 1608)",
+      "color": "W",
+      "opponentName": "zhu, anthony"
     },
-    "mcsween, steven wong": {
-      "round": 6,
+    "zhu, anthony": {
+      "round": 7,
+      "board": 1094,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Griffin, Allan (3.5, 1679)",
+      "fullBlackName": "Zhu, Anthony (3.5, 1608)",
+      "color": "B",
+      "opponentName": "griffin, allan"
+    },
+    "modaresi-beal, kai": {
+      "round": 7,
       "board": 1095,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "McSween, Steven Wong (3.0, 1572)",
-      "fullBlackName": "Barai, Lyric (3.0, 1864)",
+      "fullWhiteName": "Modaresi-Beal, Kai (3.0, 2042)",
+      "fullBlackName": "Granados, Antoine M (3.5, 1456)",
       "color": "W",
-      "opponentName": "barai, lyric"
+      "opponentName": "granados, antoine m"
     },
-    "barai, lyric": {
-      "round": 6,
+    "granados, antoine m": {
+      "round": 7,
       "board": 1095,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "McSween, Steven Wong (3.0, 1572)",
-      "fullBlackName": "Barai, Lyric (3.0, 1864)",
+      "fullWhiteName": "Modaresi-Beal, Kai (3.0, 2042)",
+      "fullBlackName": "Granados, Antoine M (3.5, 1456)",
       "color": "B",
-      "opponentName": "mcsween, steven wong"
+      "opponentName": "modaresi-beal, kai"
     },
-    "coslovsky, emilio stone": {
-      "round": 6,
+    "del busto, adam": {
+      "round": 7,
       "board": 1096,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Coslovsky, Emilio Stone (3.0, 1561)",
-      "fullBlackName": "Krayn, Aaron (3.0, 1834)",
+      "fullWhiteName": "Del Busto, Adam (3.0, 1383)",
+      "fullBlackName": "Patel, Soham (3.0, 1925)",
       "color": "W",
-      "opponentName": "krayn, aaron"
+      "opponentName": "patel, soham"
     },
-    "krayn, aaron": {
-      "round": 6,
+    "patel, soham": {
+      "round": 7,
       "board": 1096,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Coslovsky, Emilio Stone (3.0, 1561)",
-      "fullBlackName": "Krayn, Aaron (3.0, 1834)",
+      "fullWhiteName": "Del Busto, Adam (3.0, 1383)",
+      "fullBlackName": "Patel, Soham (3.0, 1925)",
       "color": "B",
-      "opponentName": "coslovsky, emilio stone"
+      "opponentName": "del busto, adam"
     },
-    "bredwood, nathanael": {
-      "round": 6,
+    "bello, evan": {
+      "round": 7,
       "board": 1097,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Bredwood, Nathanael (3.0, 1719)",
+      "fullWhiteName": "Bello, Evan (3.0, 1275)",
+      "fullBlackName": "Jaccon, Lucien (3.0, 1668)",
+      "color": "W",
+      "opponentName": "jaccon, lucien"
+    },
+    "jaccon, lucien": {
+      "round": 7,
+      "board": 1097,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bello, Evan (3.0, 1275)",
+      "fullBlackName": "Jaccon, Lucien (3.0, 1668)",
+      "color": "B",
+      "opponentName": "bello, evan"
+    },
+    "rau, akaash": {
+      "round": 7,
+      "board": 1098,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rau, Akaash (3.0, 1615)",
+      "fullBlackName": "Jiang, Catherine (3.0, 1253)",
+      "color": "W",
+      "opponentName": "jiang, catherine"
+    },
+    "jiang, catherine": {
+      "round": 7,
+      "board": 1098,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Rau, Akaash (3.0, 1615)",
+      "fullBlackName": "Jiang, Catherine (3.0, 1253)",
+      "color": "B",
+      "opponentName": "rau, akaash"
+    },
+    "kim, baxter paul": {
+      "round": 7,
+      "board": 1099,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Kim, Baxter Paul (3.0, 1590)",
+      "fullBlackName": "Morales, Kahla (3.0, 1190)",
+      "color": "W",
+      "opponentName": "morales, kahla"
+    },
+    "morales, kahla": {
+      "round": 7,
+      "board": 1099,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Kim, Baxter Paul (3.0, 1590)",
+      "fullBlackName": "Morales, Kahla (3.0, 1190)",
+      "color": "B",
+      "opponentName": "kim, baxter paul"
+    },
+    "bahl, pranika": {
+      "round": 7,
+      "board": 1100,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bahl, Pranika (3.0, 1260)",
+      "fullBlackName": "Benjamin, Jack (3.0, 1575)",
+      "color": "W",
+      "opponentName": "benjamin, jack"
+    },
+    "benjamin, jack": {
+      "round": 7,
+      "board": 1100,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bahl, Pranika (3.0, 1260)",
+      "fullBlackName": "Benjamin, Jack (3.0, 1575)",
+      "color": "B",
+      "opponentName": "bahl, pranika"
+    },
+    "liro, rowan": {
+      "round": 7,
+      "board": 1101,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liro, Rowan (3.0, 1240)",
+      "fullBlackName": "McSween, Steven Wong (3.0, 1572)",
+      "color": "W",
+      "opponentName": "mcsween, steven wong"
+    },
+    "mcsween, steven wong": {
+      "round": 7,
+      "board": 1101,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liro, Rowan (3.0, 1240)",
+      "fullBlackName": "McSween, Steven Wong (3.0, 1572)",
+      "color": "B",
+      "opponentName": "liro, rowan"
+    },
+    "carrasco, derek": {
+      "round": 7,
+      "board": 1102,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Carrasco, Derek (3.0, 1180)",
+      "fullBlackName": "Coslovsky, Emilio Stone (3.0, 1561)",
+      "color": "W",
+      "opponentName": "coslovsky, emilio stone"
+    },
+    "coslovsky, emilio stone": {
+      "round": 7,
+      "board": 1102,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Carrasco, Derek (3.0, 1180)",
+      "fullBlackName": "Coslovsky, Emilio Stone (3.0, 1561)",
+      "color": "B",
+      "opponentName": "carrasco, derek"
+    },
+    "puritz, raphael": {
+      "round": 7,
+      "board": 1103,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Puritz, Raphael (3.0, 997)",
+      "fullBlackName": "Mayank, Namish (3.0, 1548)",
+      "color": "W",
+      "opponentName": "mayank, namish"
+    },
+    "mayank, namish": {
+      "round": 7,
+      "board": 1103,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Puritz, Raphael (3.0, 997)",
+      "fullBlackName": "Mayank, Namish (3.0, 1548)",
+      "color": "B",
+      "opponentName": "puritz, raphael"
+    },
+    "hernandez, joseluis": {
+      "round": 7,
+      "board": 1104,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hernandez, JoseLuis (3.0, 733)",
       "fullBlackName": "Sarantis, Dimitri Lombardo (3.0, 1436)",
       "color": "W",
       "opponentName": "sarantis, dimitri lombardo"
     },
     "sarantis, dimitri lombardo": {
-      "round": 6,
-      "board": 1097,
+      "round": 7,
+      "board": 1104,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Bredwood, Nathanael (3.0, 1719)",
+      "fullWhiteName": "Hernandez, JoseLuis (3.0, 733)",
       "fullBlackName": "Sarantis, Dimitri Lombardo (3.0, 1436)",
       "color": "B",
-      "opponentName": "bredwood, nathanael"
+      "opponentName": "hernandez, joseluis"
     },
-    "mayank, namish": {
-      "round": 6,
-      "board": 1098,
+    "batlemento, marc": {
+      "round": 7,
+      "board": 1105,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Mayank, Namish (3.0, 1548)",
-      "fullBlackName": "Ravelo, Andres Alejandro (3.0, 1708)",
+      "fullWhiteName": "Batlemento, Marc (3.0, Unr)",
+      "fullBlackName": "Andrews, Omari (3.0, 1429)",
       "color": "W",
-      "opponentName": "ravelo, andres alejandro"
+      "opponentName": "andrews, omari"
     },
-    "ravelo, andres alejandro": {
-      "round": 6,
-      "board": 1098,
+    "andrews, omari": {
+      "round": 7,
+      "board": 1105,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Mayank, Namish (3.0, 1548)",
-      "fullBlackName": "Ravelo, Andres Alejandro (3.0, 1708)",
+      "fullWhiteName": "Batlemento, Marc (3.0, Unr)",
+      "fullBlackName": "Andrews, Omari (3.0, 1429)",
       "color": "B",
-      "opponentName": "mayank, namish"
+      "opponentName": "batlemento, marc"
     },
-    "vijaywargi, aditeya": {
-      "round": 6,
-      "board": 1099,
+    "chung, oliver hiro": {
+      "round": 7,
+      "board": 1106,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vijaywargi, Aditeya (2.5, 1534)",
-      "fullBlackName": "Griffin, Allan (2.5, 1679)",
+      "fullWhiteName": "Chung, Oliver Hiro (2.5, 1587)",
+      "fullBlackName": "Brown, Samuel (2.5, 1210)",
       "color": "W",
-      "opponentName": "griffin, allan"
+      "opponentName": "brown, samuel"
     },
-    "griffin, allan": {
-      "round": 6,
-      "board": 1099,
+    "brown, samuel": {
+      "round": 7,
+      "board": 1106,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vijaywargi, Aditeya (2.5, 1534)",
-      "fullBlackName": "Griffin, Allan (2.5, 1679)",
+      "fullWhiteName": "Chung, Oliver Hiro (2.5, 1587)",
+      "fullBlackName": "Brown, Samuel (2.5, 1210)",
       "color": "B",
+      "opponentName": "chung, oliver hiro"
+    },
+    "hidalgo, juan antonio": {
+      "round": 7,
+      "board": 1107,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hidalgo, Juan Antonio (2.5, 1233)",
+      "fullBlackName": "Vijaywargi, Aditeya (2.5, 1534)",
+      "color": "W",
       "opponentName": "vijaywargi, aditeya"
     },
-    "zhu, anthony": {
-      "round": 6,
-      "board": 1100,
+    "vijaywargi, aditeya": {
+      "round": 7,
+      "board": 1107,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zhu, Anthony (2.5, 1608)",
+      "fullWhiteName": "Hidalgo, Juan Antonio (2.5, 1233)",
+      "fullBlackName": "Vijaywargi, Aditeya (2.5, 1534)",
+      "color": "B",
+      "opponentName": "hidalgo, juan antonio"
+    },
+    "ielizarov, alexander": {
+      "round": 7,
+      "board": 1108,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ielizarov, Alexander (2.5, 1058)",
       "fullBlackName": "Rodriguez, Xavier (2.5, 1505)",
       "color": "W",
       "opponentName": "rodriguez, xavier"
     },
     "rodriguez, xavier": {
-      "round": 6,
-      "board": 1100,
+      "round": 7,
+      "board": 1108,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zhu, Anthony (2.5, 1608)",
+      "fullWhiteName": "Ielizarov, Alexander (2.5, 1058)",
       "fullBlackName": "Rodriguez, Xavier (2.5, 1505)",
       "color": "B",
-      "opponentName": "zhu, anthony"
-    },
-    "granados, antoine m": {
-      "round": 6,
-      "board": 1101,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Granados, Antoine M (2.5, 1456)",
-      "fullBlackName": "Chung, Oliver Hiro (2.5, 1587)",
-      "color": "W",
-      "opponentName": "chung, oliver hiro"
-    },
-    "chung, oliver hiro": {
-      "round": 6,
-      "board": 1101,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Granados, Antoine M (2.5, 1456)",
-      "fullBlackName": "Chung, Oliver Hiro (2.5, 1587)",
-      "color": "B",
-      "opponentName": "granados, antoine m"
-    },
-    "brown, samuel": {
-      "round": 6,
-      "board": 1102,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Brown, Samuel (2.5, 1210)",
-      "fullBlackName": "Hetamsaria, Aayan Kapil (2.5, 1562)",
-      "color": "W",
-      "opponentName": "hetamsaria, aayan kapil"
-    },
-    "hetamsaria, aayan kapil": {
-      "round": 6,
-      "board": 1102,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Brown, Samuel (2.5, 1210)",
-      "fullBlackName": "Hetamsaria, Aayan Kapil (2.5, 1562)",
-      "color": "B",
-      "opponentName": "brown, samuel"
-    },
-    "alvarez, xavier": {
-      "round": 6,
-      "board": 1103,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Alvarez, Xavier (2.5, 1007)",
-      "fullBlackName": "Beh, Nicholas (2.5, 1543)",
-      "color": "W",
-      "opponentName": "beh, nicholas"
-    },
-    "beh, nicholas": {
-      "round": 6,
-      "board": 1103,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Alvarez, Xavier (2.5, 1007)",
-      "fullBlackName": "Beh, Nicholas (2.5, 1543)",
-      "color": "B",
-      "opponentName": "alvarez, xavier"
-    },
-    "andrews, omari": {
-      "round": 6,
-      "board": 1104,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Andrews, Omari (2.0, 1429)",
-      "fullBlackName": "Tiansay, Colton (2.5, 956)",
-      "color": "W",
-      "opponentName": "tiansay, colton"
-    },
-    "tiansay, colton": {
-      "round": 6,
-      "board": 1104,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Andrews, Omari (2.0, 1429)",
-      "fullBlackName": "Tiansay, Colton (2.5, 956)",
-      "color": "B",
-      "opponentName": "andrews, omari"
-    },
-    "cohen, matias": {
-      "round": 6,
-      "board": 1105,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cohen, Matias (2.0, 1013)",
-      "fullBlackName": "Podhoretz, Isaac (2.0, 1462)",
-      "color": "W",
-      "opponentName": "podhoretz, isaac"
+      "opponentName": "ielizarov, alexander"
     },
     "podhoretz, isaac": {
-      "round": 6,
-      "board": 1105,
+      "round": 7,
+      "board": 1109,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Cohen, Matias (2.0, 1013)",
-      "fullBlackName": "Podhoretz, Isaac (2.0, 1462)",
+      "fullWhiteName": "Podhoretz, Isaac (2.5, 1462)",
+      "fullBlackName": "Alvarez, Xavier (2.5, 1007)",
+      "color": "W",
+      "opponentName": "alvarez, xavier"
+    },
+    "alvarez, xavier": {
+      "round": 7,
+      "board": 1109,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Podhoretz, Isaac (2.5, 1462)",
+      "fullBlackName": "Alvarez, Xavier (2.5, 1007)",
+      "color": "B",
+      "opponentName": "podhoretz, isaac"
+    },
+    "cohen, matias": {
+      "round": 7,
+      "board": 1110,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Cohen, Matias (2.5, 1013)",
+      "fullBlackName": "Gutierrez, Luis Emmanuel (2.5, 1459)",
+      "color": "W",
+      "opponentName": "gutierrez, luis emmanuel"
+    },
+    "gutierrez, luis emmanuel": {
+      "round": 7,
+      "board": 1110,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Cohen, Matias (2.5, 1013)",
+      "fullBlackName": "Gutierrez, Luis Emmanuel (2.5, 1459)",
       "color": "B",
       "opponentName": "cohen, matias"
     },
-    "gutierrez, luis emmanuel": {
-      "round": 6,
-      "board": 1106,
+    "tiansay, colton": {
+      "round": 7,
+      "board": 1111,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Gutierrez, Luis Emmanuel (2.0, 1459)",
-      "fullBlackName": "Ielizarov, Alexander (2.0, 1058)",
+      "fullWhiteName": "Tiansay, Colton (2.5, 956)",
+      "fullBlackName": "Lin, Junxi (2.0, 1404)",
       "color": "W",
-      "opponentName": "ielizarov, alexander"
-    },
-    "ielizarov, alexander": {
-      "round": 6,
-      "board": 1106,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Gutierrez, Luis Emmanuel (2.0, 1459)",
-      "fullBlackName": "Ielizarov, Alexander (2.0, 1058)",
-      "color": "B",
-      "opponentName": "gutierrez, luis emmanuel"
-    },
-    "lin, junxi": {
-      "round": 6,
-      "board": 1107,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lin, Junxi (2.0, 1404)",
-      "fullBlackName": "Puritz, Raphael (2.0, 997)",
-      "color": "W",
-      "opponentName": "puritz, raphael"
-    },
-    "puritz, raphael": {
-      "round": 6,
-      "board": 1107,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lin, Junxi (2.0, 1404)",
-      "fullBlackName": "Puritz, Raphael (2.0, 997)",
-      "color": "B",
       "opponentName": "lin, junxi"
     },
-    "bratslavsky, iosyf": {
-      "round": 6,
-      "board": 1108,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Bratslavsky, Iosyf (2.0, 954)",
-      "fullBlackName": "Del Busto, Adam (2.0, 1383)",
-      "color": "W",
-      "opponentName": "del busto, adam"
-    },
-    "del busto, adam": {
-      "round": 6,
-      "board": 1108,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Bratslavsky, Iosyf (2.0, 954)",
-      "fullBlackName": "Del Busto, Adam (2.0, 1383)",
-      "color": "B",
-      "opponentName": "bratslavsky, iosyf"
-    },
-    "tellez, guillermo": {
-      "round": 6,
-      "board": 1109,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Tellez, Guillermo (2.0, 896)",
-      "fullBlackName": "Bello, Evan (2.0, 1275)",
-      "color": "W",
-      "opponentName": "bello, evan"
-    },
-    "bello, evan": {
-      "round": 6,
-      "board": 1109,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Tellez, Guillermo (2.0, 896)",
-      "fullBlackName": "Bello, Evan (2.0, 1275)",
-      "color": "B",
-      "opponentName": "tellez, guillermo"
-    },
-    "smith, kiefer": {
-      "round": 6,
-      "board": 1110,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Smith, Kiefer (2.0, 894)",
-      "fullBlackName": "Bahl, Pranika (2.0, 1260)",
-      "color": "W",
-      "opponentName": "bahl, pranika"
-    },
-    "bahl, pranika": {
-      "round": 6,
-      "board": 1110,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Smith, Kiefer (2.0, 894)",
-      "fullBlackName": "Bahl, Pranika (2.0, 1260)",
-      "color": "B",
-      "opponentName": "smith, kiefer"
-    },
-    "jiang, catherine": {
-      "round": 6,
+    "lin, junxi": {
+      "round": 7,
       "board": 1111,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Jiang, Catherine (2.0, 1253)",
-      "fullBlackName": "Romero-Romero, Joshua (2.0, 787)",
-      "color": "W",
-      "opponentName": "romero-romero, joshua"
+      "fullWhiteName": "Tiansay, Colton (2.5, 956)",
+      "fullBlackName": "Lin, Junxi (2.0, 1404)",
+      "color": "B",
+      "opponentName": "tiansay, colton"
     },
     "romero-romero, joshua": {
-      "round": 6,
-      "board": 1111,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jiang, Catherine (2.0, 1253)",
-      "fullBlackName": "Romero-Romero, Joshua (2.0, 787)",
-      "color": "B",
-      "opponentName": "jiang, catherine"
-    },
-    "contreras, victor": {
-      "round": 6,
+      "round": 7,
       "board": 1112,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Contreras, Victor (2.0, 874)",
-      "fullBlackName": "Liro, Rowan (2.0, 1240)",
+      "fullWhiteName": "Romero-Romero, Joshua (2.0, 787)",
+      "fullBlackName": "Khanna, Tajes (2.0, 1139)",
       "color": "W",
-      "opponentName": "liro, rowan"
+      "opponentName": "khanna, tajes"
     },
-    "liro, rowan": {
-      "round": 6,
+    "khanna, tajes": {
+      "round": 7,
       "board": 1112,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Contreras, Victor (2.0, 874)",
-      "fullBlackName": "Liro, Rowan (2.0, 1240)",
+      "fullWhiteName": "Romero-Romero, Joshua (2.0, 787)",
+      "fullBlackName": "Khanna, Tajes (2.0, 1139)",
       "color": "B",
-      "opponentName": "contreras, victor"
-    },
-    "morales, kahla": {
-      "round": 6,
-      "board": 1113,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Morales, Kahla (2.0, 1190)",
-      "fullBlackName": "Revuluri, Karthik (2.0, 772)",
-      "color": "W",
-      "opponentName": "revuluri, karthik"
-    },
-    "revuluri, karthik": {
-      "round": 6,
-      "board": 1113,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Morales, Kahla (2.0, 1190)",
-      "fullBlackName": "Revuluri, Karthik (2.0, 772)",
-      "color": "B",
-      "opponentName": "morales, kahla"
+      "opponentName": "romero-romero, joshua"
     },
     "orendorff, stephen": {
-      "round": 6,
-      "board": 1114,
+      "round": 7,
+      "board": 1113,
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Orendorff, Stephen (2.0, 780)",
-      "fullBlackName": "Carrasco, Derek (2.0, 1180)",
+      "fullBlackName": "Bratslavsky, Iosyf (2.0, 954)",
       "color": "W",
-      "opponentName": "carrasco, derek"
+      "opponentName": "bratslavsky, iosyf"
     },
-    "carrasco, derek": {
-      "round": 6,
-      "board": 1114,
+    "bratslavsky, iosyf": {
+      "round": 7,
+      "board": 1113,
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Orendorff, Stephen (2.0, 780)",
-      "fullBlackName": "Carrasco, Derek (2.0, 1180)",
+      "fullBlackName": "Bratslavsky, Iosyf (2.0, 954)",
       "color": "B",
       "opponentName": "orendorff, stephen"
     },
-    "khanna, tajes": {
-      "round": 6,
+    "revuluri, karthik": {
+      "round": 7,
+      "board": 1114,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Revuluri, Karthik (2.0, 772)",
+      "fullBlackName": "Tellez, Guillermo (2.0, 896)",
+      "color": "W",
+      "opponentName": "tellez, guillermo"
+    },
+    "tellez, guillermo": {
+      "round": 7,
+      "board": 1114,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Revuluri, Karthik (2.0, 772)",
+      "fullBlackName": "Tellez, Guillermo (2.0, 896)",
+      "color": "B",
+      "opponentName": "revuluri, karthik"
+    },
+    "abad, alexander": {
+      "round": 7,
       "board": 1115,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Khanna, Tajes (2.0, 1139)",
-      "fullBlackName": "Batlemento, Marc (2.0, Unr)",
+      "fullWhiteName": "Abad, Alexander (2.0, 629)",
+      "fullBlackName": "Smith, Kiefer (2.0, 894)",
       "color": "W",
-      "opponentName": "batlemento, marc"
+      "opponentName": "smith, kiefer"
     },
-    "batlemento, marc": {
-      "round": 6,
+    "smith, kiefer": {
+      "round": 7,
       "board": 1115,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Khanna, Tajes (2.0, 1139)",
-      "fullBlackName": "Batlemento, Marc (2.0, Unr)",
+      "fullWhiteName": "Abad, Alexander (2.0, 629)",
+      "fullBlackName": "Smith, Kiefer (2.0, 894)",
       "color": "B",
-      "opponentName": "khanna, tajes"
+      "opponentName": "abad, alexander"
     },
-    "sabater, sebastian": {
-      "round": 6,
+    "arias pinto, anthony": {
+      "round": 7,
       "board": 1116,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sabater, Sebastian (1.5, 565)",
-      "fullBlackName": "Hernandez, JoseLuis (2.0, 733)",
+      "fullWhiteName": "Arias Pinto, Anthony (2.0, 579)",
+      "fullBlackName": "Contreras, Victor (2.0, 874)",
       "color": "W",
-      "opponentName": "hernandez, joseluis"
+      "opponentName": "contreras, victor"
     },
-    "hernandez, joseluis": {
-      "round": 6,
+    "contreras, victor": {
+      "round": 7,
       "board": 1116,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sabater, Sebastian (1.5, 565)",
-      "fullBlackName": "Hernandez, JoseLuis (2.0, 733)",
+      "fullWhiteName": "Arias Pinto, Anthony (2.0, 579)",
+      "fullBlackName": "Contreras, Victor (2.0, 874)",
       "color": "B",
-      "opponentName": "sabater, sebastian"
-    },
-    "pallala, hema": {
-      "round": 6,
-      "board": 1117,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Pallala, Hema (1.5, Unr)",
-      "fullBlackName": "Hidalgo, Juan Antonio (1.5, 1233)",
-      "color": "W",
-      "opponentName": "hidalgo, juan antonio"
-    },
-    "hidalgo, juan antonio": {
-      "round": 6,
-      "board": 1117,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Pallala, Hema (1.5, Unr)",
-      "fullBlackName": "Hidalgo, Juan Antonio (1.5, 1233)",
-      "color": "B",
-      "opponentName": "pallala, hema"
+      "opponentName": "arias pinto, anthony"
     },
     "armenteros, enmanuel": {
-      "round": 6,
-      "board": 1118,
+      "round": 7,
+      "board": 1117,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Armenteros, Enmanuel (1.0, 852)",
-      "fullBlackName": "Moreno, Karoll (1.0, 111)",
+      "fullWhiteName": "Armenteros, Enmanuel (2.0, 852)",
+      "fullBlackName": "Castellano, Angel (2.0, Unr)",
       "color": "W",
-      "opponentName": "moreno, karoll"
+      "opponentName": "castellano, angel"
     },
-    "moreno, karoll": {
-      "round": 6,
-      "board": 1118,
+    "castellano, angel": {
+      "round": 7,
+      "board": 1117,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Armenteros, Enmanuel (1.0, 852)",
-      "fullBlackName": "Moreno, Karoll (1.0, 111)",
+      "fullWhiteName": "Armenteros, Enmanuel (2.0, 852)",
+      "fullBlackName": "Castellano, Angel (2.0, Unr)",
       "color": "B",
       "opponentName": "armenteros, enmanuel"
     },
-    "castellano, angel": {
-      "round": 6,
+    "sabater, sebastian": {
+      "round": 7,
+      "board": 1118,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sabater, Sebastian (1.5, 565)",
+      "fullBlackName": "Flores, Dana (1.5, Unr)",
+      "color": "W",
+      "opponentName": "flores, dana"
+    },
+    "flores, dana": {
+      "round": 7,
+      "board": 1118,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sabater, Sebastian (1.5, 565)",
+      "fullBlackName": "Flores, Dana (1.5, Unr)",
+      "color": "B",
+      "opponentName": "sabater, sebastian"
+    },
+    "montiel, maria": {
+      "round": 7,
       "board": 1119,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Castellano, Angel (1.0, Unr)",
+      "fullWhiteName": "Montiel, Maria (1.5, 247)",
+      "fullBlackName": "Pallala, Hema (1.5, Unr)",
+      "color": "W",
+      "opponentName": "pallala, hema"
+    },
+    "pallala, hema": {
+      "round": 7,
+      "board": 1119,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Montiel, Maria (1.5, 247)",
+      "fullBlackName": "Pallala, Hema (1.5, Unr)",
+      "color": "B",
+      "opponentName": "montiel, maria"
+    },
+    "zabala, sophia": {
+      "round": 7,
+      "board": 1120,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Zabala, Sophia (1.0, Unr)",
       "fullBlackName": "Ascension, Derek (1.0, 688)",
       "color": "W",
       "opponentName": "ascension, derek"
     },
     "ascension, derek": {
-      "round": 6,
-      "board": 1119,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Castellano, Angel (1.0, Unr)",
-      "fullBlackName": "Ascension, Derek (1.0, 688)",
-      "color": "B",
-      "opponentName": "castellano, angel"
-    },
-    "abad, alexander": {
-      "round": 6,
+      "round": 7,
       "board": 1120,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Abad, Alexander (1.0, 629)",
+      "fullWhiteName": "Zabala, Sophia (1.0, Unr)",
+      "fullBlackName": "Ascension, Derek (1.0, 688)",
+      "color": "B",
+      "opponentName": "zabala, sophia"
+    },
+    "moreno, karoll": {
+      "round": 7,
+      "board": 1121,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Moreno, Karoll (1.0, 111)",
       "fullBlackName": "Vernet, Areyanna (1.0, Unr)",
       "color": "W",
       "opponentName": "vernet, areyanna"
     },
     "vernet, areyanna": {
-      "round": 6,
-      "board": 1120,
+      "round": 7,
+      "board": 1121,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Abad, Alexander (1.0, 629)",
+      "fullWhiteName": "Moreno, Karoll (1.0, 111)",
       "fullBlackName": "Vernet, Areyanna (1.0, Unr)",
       "color": "B",
-      "opponentName": "abad, alexander"
-    },
-    "arias pinto, anthony": {
-      "round": 6,
-      "board": 1121,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Arias Pinto, Anthony (1.0, 579)",
-      "fullBlackName": "Castro-Tzunux, Juan (1.0, Unr)",
-      "color": "W",
-      "opponentName": "castro-tzunux, juan"
-    },
-    "castro-tzunux, juan": {
-      "round": 6,
-      "board": 1121,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Arias Pinto, Anthony (1.0, 579)",
-      "fullBlackName": "Castro-Tzunux, Juan (1.0, Unr)",
-      "color": "B",
-      "opponentName": "arias pinto, anthony"
-    },
-    "flores, dana": {
-      "round": 6,
-      "board": 1122,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Flores, Dana (1.0, Unr)",
-      "fullBlackName": "Montiel, Maria (1.0, 247)",
-      "color": "W",
-      "opponentName": "montiel, maria"
-    },
-    "montiel, maria": {
-      "round": 6,
-      "board": 1122,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Flores, Dana (1.0, Unr)",
-      "fullBlackName": "Montiel, Maria (1.0, 247)",
-      "color": "B",
-      "opponentName": "flores, dana"
-    },
-    "zabala, sophia": {
-      "round": 6,
-      "board": 1123,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Zabala, Sophia (0.0, Unr)",
-      "fullBlackName": "Salgado, Allison (0.0, Unr)",
-      "color": "W",
-      "opponentName": "salgado, allison"
-    },
-    "salgado, allison": {
-      "round": 6,
-      "board": 1123,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Zabala, Sophia (0.0, Unr)",
-      "fullBlackName": "Salgado, Allison (0.0, Unr)",
-      "color": "B",
-      "opponentName": "zabala, sophia"
+      "opponentName": "moreno, karoll"
     }
   }
 }
