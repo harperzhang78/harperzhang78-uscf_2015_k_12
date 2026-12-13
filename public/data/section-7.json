@@ -13882,1005 +13882,1005 @@
   ],
   "sectionName": "7th Grade Championship",
   "pairings": {
-    "wfm sophie li": {
-      "round": 5,
+    "armaan chandragupta jain": {
+      "round": 6,
       "board": 526,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "WFM Sophie Li (4.0, 2170)",
-      "fullBlackName": "Alexander Jasinski (4.0, 2303)",
+      "fullWhiteName": "Armaan Chandragupta Jain (5.0, 2176)",
+      "fullBlackName": "Rishith Bhoopathi (5.0, 2195)",
       "color": "W",
-      "opponentName": "alexander jasinski"
-    },
-    "alexander jasinski": {
-      "round": 5,
-      "board": 526,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "WFM Sophie Li (4.0, 2170)",
-      "fullBlackName": "Alexander Jasinski (4.0, 2303)",
-      "color": "B",
-      "opponentName": "wfm sophie li"
-    },
-    "cm lev shangin": {
-      "round": 5,
-      "board": 527,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "CM Lev Shangin (4.0, 2293)",
-      "fullBlackName": "CM Rafael Palathingal (4.0, 2143)",
-      "color": "W",
-      "opponentName": "cm rafael palathingal"
-    },
-    "cm rafael palathingal": {
-      "round": 5,
-      "board": 527,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "CM Lev Shangin (4.0, 2293)",
-      "fullBlackName": "CM Rafael Palathingal (4.0, 2143)",
-      "color": "B",
-      "opponentName": "cm lev shangin"
-    },
-    "lucas yang": {
-      "round": 5,
-      "board": 528,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lucas Yang (4.0, 2065)",
-      "fullBlackName": "Ariv Debmisra (4.0, 2210)",
-      "color": "W",
-      "opponentName": "ariv debmisra"
-    },
-    "ariv debmisra": {
-      "round": 5,
-      "board": 528,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lucas Yang (4.0, 2065)",
-      "fullBlackName": "Ariv Debmisra (4.0, 2210)",
-      "color": "B",
-      "opponentName": "lucas yang"
-    },
-    "rishith bhoopathi": {
-      "round": 5,
-      "board": 529,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rishith Bhoopathi (4.0, 2195)",
-      "fullBlackName": "Zack Aronov (4.0, 1798)",
-      "color": "W",
-      "opponentName": "zack aronov"
-    },
-    "zack aronov": {
-      "round": 5,
-      "board": 529,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rishith Bhoopathi (4.0, 2195)",
-      "fullBlackName": "Zack Aronov (4.0, 1798)",
-      "color": "B",
       "opponentName": "rishith bhoopathi"
     },
-    "holden wen": {
-      "round": 5,
-      "board": 530,
+    "rishith bhoopathi": {
+      "round": 6,
+      "board": 526,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Holden Wen (4.0, 1616)",
-      "fullBlackName": "Armaan Chandragupta Jain (4.0, 2176)",
-      "color": "W",
+      "fullWhiteName": "Armaan Chandragupta Jain (5.0, 2176)",
+      "fullBlackName": "Rishith Bhoopathi (5.0, 2195)",
+      "color": "B",
       "opponentName": "armaan chandragupta jain"
     },
-    "armaan chandragupta jain": {
-      "round": 5,
+    "alexander jasinski": {
+      "round": 6,
+      "board": 527,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alexander Jasinski (4.5, 2303)",
+      "fullBlackName": "Lucas Yang (5.0, 2065)",
+      "color": "W",
+      "opponentName": "lucas yang"
+    },
+    "lucas yang": {
+      "round": 6,
+      "board": 527,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alexander Jasinski (4.5, 2303)",
+      "fullBlackName": "Lucas Yang (5.0, 2065)",
+      "color": "B",
+      "opponentName": "alexander jasinski"
+    },
+    "hudson wong": {
+      "round": 6,
+      "board": 528,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hudson Wong (4.5, 2037)",
+      "fullBlackName": "CM Lev Shangin (4.5, 2293)",
+      "color": "W",
+      "opponentName": "cm lev shangin"
+    },
+    "cm lev shangin": {
+      "round": 6,
+      "board": 528,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Hudson Wong (4.5, 2037)",
+      "fullBlackName": "CM Lev Shangin (4.5, 2293)",
+      "color": "B",
+      "opponentName": "hudson wong"
+    },
+    "cm rafael palathingal": {
+      "round": 6,
+      "board": 529,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "CM Rafael Palathingal (4.5, 2143)",
+      "fullBlackName": "WFM Sophie Li (4.5, 2170)",
+      "color": "W",
+      "opponentName": "wfm sophie li"
+    },
+    "wfm sophie li": {
+      "round": 6,
+      "board": 529,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "CM Rafael Palathingal (4.5, 2143)",
+      "fullBlackName": "WFM Sophie Li (4.5, 2170)",
+      "color": "B",
+      "opponentName": "cm rafael palathingal"
+    },
+    "ariv debmisra": {
+      "round": 6,
       "board": 530,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Holden Wen (4.0, 1616)",
-      "fullBlackName": "Armaan Chandragupta Jain (4.0, 2176)",
-      "color": "B",
-      "opponentName": "holden wen"
-    },
-    "mark gao": {
-      "round": 5,
-      "board": 531,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mark Gao (3.5, 1854)",
-      "fullBlackName": "Hudson Wong (3.5, 2037)",
+      "fullWhiteName": "Ariv Debmisra (4.0, 2210)",
+      "fullBlackName": "Aran Sankay (4.5, 1693)",
       "color": "W",
-      "opponentName": "hudson wong"
-    },
-    "hudson wong": {
-      "round": 5,
-      "board": 531,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mark Gao (3.5, 1854)",
-      "fullBlackName": "Hudson Wong (3.5, 2037)",
-      "color": "B",
-      "opponentName": "mark gao"
-    },
-    "dervin kouyate": {
-      "round": 5,
-      "board": 532,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Dervin Kouyate (3.5, 1907)",
-      "fullBlackName": "Kyle Cheng (3.5, 1820)",
-      "color": "W",
-      "opponentName": "kyle cheng"
-    },
-    "kyle cheng": {
-      "round": 5,
-      "board": 532,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Dervin Kouyate (3.5, 1907)",
-      "fullBlackName": "Kyle Cheng (3.5, 1820)",
-      "color": "B",
-      "opponentName": "dervin kouyate"
-    },
-    "logan freiman": {
-      "round": 5,
-      "board": 533,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Logan Freiman (3.5, 1876)",
-      "fullBlackName": "WCM Kara Chan (3.5, 1713)",
-      "color": "W",
-      "opponentName": "wcm kara chan"
-    },
-    "wcm kara chan": {
-      "round": 5,
-      "board": 533,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Logan Freiman (3.5, 1876)",
-      "fullBlackName": "WCM Kara Chan (3.5, 1713)",
-      "color": "B",
-      "opponentName": "logan freiman"
-    },
-    "aran sankay": {
-      "round": 5,
-      "board": 534,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aran Sankay (3.5, 1693)",
-      "fullBlackName": "Theodore Shin (3.0, 2129)",
-      "color": "W",
-      "opponentName": "theodore shin"
-    },
-    "theodore shin": {
-      "round": 5,
-      "board": 534,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Aran Sankay (3.5, 1693)",
-      "fullBlackName": "Theodore Shin (3.0, 2129)",
-      "color": "B",
       "opponentName": "aran sankay"
     },
-    "jacob s wang": {
-      "round": 5,
-      "board": 535,
+    "aran sankay": {
+      "round": 6,
+      "board": 530,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Jacob S Wang (3.0, 2047)",
-      "fullBlackName": "Jeffrey Q Chui (3.0, 1823)",
-      "color": "W",
-      "opponentName": "jeffrey q chui"
-    },
-    "jeffrey q chui": {
-      "round": 5,
-      "board": 535,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jacob S Wang (3.0, 2047)",
-      "fullBlackName": "Jeffrey Q Chui (3.0, 1823)",
+      "fullWhiteName": "Ariv Debmisra (4.0, 2210)",
+      "fullBlackName": "Aran Sankay (4.5, 1693)",
       "color": "B",
-      "opponentName": "jacob s wang"
-    },
-    "tae kyum kim": {
-      "round": 5,
-      "board": 536,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Tae Kyum Kim (3.0, 1806)",
-      "fullBlackName": "Daniel Anatoliy Svoyskiy (3.0, 2004)",
-      "color": "W",
-      "opponentName": "daniel anatoliy svoyskiy"
+      "opponentName": "ariv debmisra"
     },
     "daniel anatoliy svoyskiy": {
-      "round": 5,
+      "round": 6,
+      "board": 531,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Daniel Anatoliy Svoyskiy (4.0, 2004)",
+      "fullBlackName": "Saket Nagavarapu (4.0, 1855)",
+      "color": "W",
+      "opponentName": "saket nagavarapu"
+    },
+    "saket nagavarapu": {
+      "round": 6,
+      "board": 531,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Daniel Anatoliy Svoyskiy (4.0, 2004)",
+      "fullBlackName": "Saket Nagavarapu (4.0, 1855)",
+      "color": "B",
+      "opponentName": "daniel anatoliy svoyskiy"
+    },
+    "aryan vuyyuru": {
+      "round": 6,
+      "board": 532,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aryan Vuyyuru (4.0, 1866)",
+      "fullBlackName": "Kawin Sayi Suresh (4.0, 1998)",
+      "color": "W",
+      "opponentName": "kawin sayi suresh"
+    },
+    "kawin sayi suresh": {
+      "round": 6,
+      "board": 532,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aryan Vuyyuru (4.0, 1866)",
+      "fullBlackName": "Kawin Sayi Suresh (4.0, 1998)",
+      "color": "B",
+      "opponentName": "aryan vuyyuru"
+    },
+    "bryant anson chen": {
+      "round": 6,
+      "board": 533,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bryant Anson Chen (4.0, 1843)",
+      "fullBlackName": "Leo Paas (4.0, 1984)",
+      "color": "W",
+      "opponentName": "leo paas"
+    },
+    "leo paas": {
+      "round": 6,
+      "board": 533,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Bryant Anson Chen (4.0, 1843)",
+      "fullBlackName": "Leo Paas (4.0, 1984)",
+      "color": "B",
+      "opponentName": "bryant anson chen"
+    },
+    "ayden spellman": {
+      "round": 6,
+      "board": 534,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ayden Spellman (4.0, 1967)",
+      "fullBlackName": "Noah Hsu (4.0, 1853)",
+      "color": "W",
+      "opponentName": "noah hsu"
+    },
+    "noah hsu": {
+      "round": 6,
+      "board": 534,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Ayden Spellman (4.0, 1967)",
+      "fullBlackName": "Noah Hsu (4.0, 1853)",
+      "color": "B",
+      "opponentName": "ayden spellman"
+    },
+    "yipei wan": {
+      "round": 6,
+      "board": 535,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yipei Wan (4.0, 1922)",
+      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
+      "color": "W",
+      "opponentName": "kabir partha mutha"
+    },
+    "kabir partha mutha": {
+      "round": 6,
+      "board": 535,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Yipei Wan (4.0, 1922)",
+      "fullBlackName": "Kabir Partha Mutha (4.0, 1845)",
+      "color": "B",
+      "opponentName": "yipei wan"
+    },
+    "matthew zhang": {
+      "round": 6,
       "board": 536,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Tae Kyum Kim (3.0, 1806)",
-      "fullBlackName": "Daniel Anatoliy Svoyskiy (3.0, 2004)",
-      "color": "B",
-      "opponentName": "tae kyum kim"
-    },
-    "kawin sayi suresh": {
-      "round": 5,
-      "board": 537,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kawin Sayi Suresh (3.0, 1998)",
-      "fullBlackName": "Saatvik Agarwal (3.0, 1789)",
+      "fullWhiteName": "Matthew Zhang (4.0, 1921)",
+      "fullBlackName": "Adele Nurmanbetov (4.0, 1843)",
       "color": "W",
-      "opponentName": "saatvik agarwal"
+      "opponentName": "adele nurmanbetov"
     },
-    "saatvik agarwal": {
-      "round": 5,
-      "board": 537,
+    "adele nurmanbetov": {
+      "round": 6,
+      "board": 536,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Kawin Sayi Suresh (3.0, 1998)",
-      "fullBlackName": "Saatvik Agarwal (3.0, 1789)",
+      "fullWhiteName": "Matthew Zhang (4.0, 1921)",
+      "fullBlackName": "Adele Nurmanbetov (4.0, 1843)",
       "color": "B",
-      "opponentName": "kawin sayi suresh"
-    },
-    "mateo cordova": {
-      "round": 5,
-      "board": 538,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mateo Cordova (3.0, 1799)",
-      "fullBlackName": "Grant A Weyman (3.0, 1993)",
-      "color": "W",
-      "opponentName": "grant a weyman"
-    },
-    "grant a weyman": {
-      "round": 5,
-      "board": 538,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Mateo Cordova (3.0, 1799)",
-      "fullBlackName": "Grant A Weyman (3.0, 1993)",
-      "color": "B",
-      "opponentName": "mateo cordova"
-    },
-    "leo paas": {
-      "round": 5,
-      "board": 539,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Leo Paas (3.0, 1984)",
-      "fullBlackName": "Nicolas Francisco Davila Hernandez (3.0, 1795)",
-      "color": "W",
-      "opponentName": "nicolas francisco davila hernandez"
-    },
-    "nicolas francisco davila hernandez": {
-      "round": 5,
-      "board": 539,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Leo Paas (3.0, 1984)",
-      "fullBlackName": "Nicolas Francisco Davila Hernandez (3.0, 1795)",
-      "color": "B",
-      "opponentName": "leo paas"
-    },
-    "asher collins": {
-      "round": 5,
-      "board": 540,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Asher Collins (3.0, 1790)",
-      "fullBlackName": "Ayden Spellman (3.0, 1967)",
-      "color": "W",
-      "opponentName": "ayden spellman"
-    },
-    "ayden spellman": {
-      "round": 5,
-      "board": 540,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Asher Collins (3.0, 1790)",
-      "fullBlackName": "Ayden Spellman (3.0, 1967)",
-      "color": "B",
-      "opponentName": "asher collins"
-    },
-    "joseph toth": {
-      "round": 5,
-      "board": 541,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joseph Toth (3.0, 1946)",
-      "fullBlackName": "Mani Karthikeya Thota (3.0, 1752)",
-      "color": "W",
-      "opponentName": "mani karthikeya thota"
-    },
-    "mani karthikeya thota": {
-      "round": 5,
-      "board": 541,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Joseph Toth (3.0, 1946)",
-      "fullBlackName": "Mani Karthikeya Thota (3.0, 1752)",
-      "color": "B",
-      "opponentName": "joseph toth"
-    },
-    "philip xia": {
-      "round": 5,
-      "board": 542,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Philip Xia (3.0, 1786)",
-      "fullBlackName": "Yipei Wan (3.0, 1922)",
-      "color": "W",
-      "opponentName": "yipei wan"
-    },
-    "yipei wan": {
-      "round": 5,
-      "board": 542,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Philip Xia (3.0, 1786)",
-      "fullBlackName": "Yipei Wan (3.0, 1922)",
-      "color": "B",
-      "opponentName": "philip xia"
-    },
-    "subbu sivaraju": {
-      "round": 5,
-      "board": 543,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Subbu Sivaraju (3.0, 1727)",
-      "fullBlackName": "Matthew Zhang (3.0, 1921)",
-      "color": "W",
       "opponentName": "matthew zhang"
     },
-    "matthew zhang": {
-      "round": 5,
-      "board": 543,
+    "kyle cheng": {
+      "round": 6,
+      "board": 537,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Subbu Sivaraju (3.0, 1727)",
-      "fullBlackName": "Matthew Zhang (3.0, 1921)",
-      "color": "B",
-      "opponentName": "subbu sivaraju"
-    },
-    "eli stern": {
-      "round": 5,
-      "board": 544,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Eli Stern (3.0, 1916)",
-      "fullBlackName": "Julian Warren (3.0, 1690)",
+      "fullWhiteName": "Kyle Cheng (4.0, 1820)",
+      "fullBlackName": "Eli Stern (4.0, 1916)",
       "color": "W",
-      "opponentName": "julian warren"
-    },
-    "julian warren": {
-      "round": 5,
-      "board": 544,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Eli Stern (3.0, 1916)",
-      "fullBlackName": "Julian Warren (3.0, 1690)",
-      "color": "B",
       "opponentName": "eli stern"
     },
-    "hudson kemnitzer": {
-      "round": 5,
-      "board": 545,
+    "eli stern": {
+      "round": 6,
+      "board": 537,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Hudson Kemnitzer (3.0, 1724)",
-      "fullBlackName": "Shiv Dubey (3.0, 1910)",
-      "color": "W",
-      "opponentName": "shiv dubey"
-    },
-    "shiv dubey": {
-      "round": 5,
-      "board": 545,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Hudson Kemnitzer (3.0, 1724)",
-      "fullBlackName": "Shiv Dubey (3.0, 1910)",
+      "fullWhiteName": "Kyle Cheng (4.0, 1820)",
+      "fullBlackName": "Eli Stern (4.0, 1916)",
       "color": "B",
-      "opponentName": "hudson kemnitzer"
+      "opponentName": "kyle cheng"
     },
-    "vihaan kesavan": {
-      "round": 5,
-      "board": 546,
+    "levi horace kitchiner valentine": {
+      "round": 6,
+      "board": 538,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vihaan Kesavan (3.0, 1698)",
-      "fullBlackName": "Pranav Kandi (3.0, 1899)",
+      "fullWhiteName": "Levi Horace Kitchiner Valentine (4.0, 1838)",
+      "fullBlackName": "Dervin Kouyate (4.0, 1907)",
+      "color": "W",
+      "opponentName": "dervin kouyate"
+    },
+    "dervin kouyate": {
+      "round": 6,
+      "board": 538,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Levi Horace Kitchiner Valentine (4.0, 1838)",
+      "fullBlackName": "Dervin Kouyate (4.0, 1907)",
+      "color": "B",
+      "opponentName": "levi horace kitchiner valentine"
+    },
+    "wcm kara chan": {
+      "round": 6,
+      "board": 539,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "WCM Kara Chan (4.0, 1713)",
+      "fullBlackName": "Pranav Kandi (4.0, 1899)",
       "color": "W",
       "opponentName": "pranav kandi"
     },
     "pranav kandi": {
-      "round": 5,
-      "board": 546,
+      "round": 6,
+      "board": 539,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Vihaan Kesavan (3.0, 1698)",
-      "fullBlackName": "Pranav Kandi (3.0, 1899)",
+      "fullWhiteName": "WCM Kara Chan (4.0, 1713)",
+      "fullBlackName": "Pranav Kandi (4.0, 1899)",
       "color": "B",
-      "opponentName": "vihaan kesavan"
+      "opponentName": "wcm kara chan"
     },
-    "wcm aileen lou": {
-      "round": 5,
-      "board": 547,
+    "zack aronov": {
+      "round": 6,
+      "board": 540,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "WCM Aileen Lou (3.0, 1898)",
-      "fullBlackName": "Damien Nguyen (3.0, 1688)",
+      "fullWhiteName": "Zack Aronov (4.0, 1798)",
+      "fullBlackName": "Logan Freiman (4.0, 1876)",
       "color": "W",
-      "opponentName": "damien nguyen"
+      "opponentName": "logan freiman"
     },
-    "damien nguyen": {
-      "round": 5,
-      "board": 547,
+    "logan freiman": {
+      "round": 6,
+      "board": 540,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "WCM Aileen Lou (3.0, 1898)",
-      "fullBlackName": "Damien Nguyen (3.0, 1688)",
+      "fullWhiteName": "Zack Aronov (4.0, 1798)",
+      "fullBlackName": "Logan Freiman (4.0, 1876)",
       "color": "B",
-      "opponentName": "wcm aileen lou"
+      "opponentName": "zack aronov"
     },
-    "pranav khandelwal": {
-      "round": 5,
-      "board": 548,
+    "grant a weyman": {
+      "round": 6,
+      "board": 541,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Pranav Khandelwal (3.0, 1684)",
-      "fullBlackName": "Aryan Vuyyuru (3.0, 1866)",
+      "fullWhiteName": "Grant A Weyman (3.5, 1993)",
+      "fullBlackName": "Holden Wen (4.0, 1616)",
       "color": "W",
-      "opponentName": "aryan vuyyuru"
+      "opponentName": "holden wen"
     },
-    "aryan vuyyuru": {
-      "round": 5,
-      "board": 548,
+    "holden wen": {
+      "round": 6,
+      "board": 541,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Pranav Khandelwal (3.0, 1684)",
-      "fullBlackName": "Aryan Vuyyuru (3.0, 1866)",
+      "fullWhiteName": "Grant A Weyman (3.5, 1993)",
+      "fullBlackName": "Holden Wen (4.0, 1616)",
       "color": "B",
-      "opponentName": "pranav khandelwal"
+      "opponentName": "grant a weyman"
     },
-    "saket nagavarapu": {
-      "round": 5,
-      "board": 549,
+    "hudson kemnitzer": {
+      "round": 6,
+      "board": 542,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Saket Nagavarapu (3.0, 1855)",
-      "fullBlackName": "Tapasya Karry (3.0, 1642)",
+      "fullWhiteName": "Hudson Kemnitzer (3.5, 1724)",
+      "fullBlackName": "Jacob S Wang (3.5, 2047)",
       "color": "W",
-      "opponentName": "tapasya karry"
+      "opponentName": "jacob s wang"
     },
-    "tapasya karry": {
-      "round": 5,
-      "board": 549,
+    "jacob s wang": {
+      "round": 6,
+      "board": 542,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Saket Nagavarapu (3.0, 1855)",
-      "fullBlackName": "Tapasya Karry (3.0, 1642)",
+      "fullWhiteName": "Hudson Kemnitzer (3.5, 1724)",
+      "fullBlackName": "Jacob S Wang (3.5, 2047)",
       "color": "B",
-      "opponentName": "saket nagavarapu"
+      "opponentName": "hudson kemnitzer"
     },
-    "noah hsu": {
-      "round": 5,
-      "board": 550,
+    "rishik bhattacharyya": {
+      "round": 6,
+      "board": 543,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Noah Hsu (3.0, 1853)",
-      "fullBlackName": "Dimitri Alexander Smalley (3.0, 1577)",
+      "fullWhiteName": "Rishik Bhattacharyya (3.5, 1700)",
+      "fullBlackName": "Joseph Toth (3.5, 1946)",
       "color": "W",
-      "opponentName": "dimitri alexander smalley"
+      "opponentName": "joseph toth"
     },
-    "dimitri alexander smalley": {
-      "round": 5,
-      "board": 550,
+    "joseph toth": {
+      "round": 6,
+      "board": 543,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Noah Hsu (3.0, 1853)",
-      "fullBlackName": "Dimitri Alexander Smalley (3.0, 1577)",
+      "fullWhiteName": "Rishik Bhattacharyya (3.5, 1700)",
+      "fullBlackName": "Joseph Toth (3.5, 1946)",
       "color": "B",
-      "opponentName": "noah hsu"
+      "opponentName": "rishik bhattacharyya"
     },
-    "rogelio ordaz": {
-      "round": 5,
-      "board": 551,
+    "timothy tran": {
+      "round": 6,
+      "board": 544,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rogelio Ordaz (3.0, 1580)",
-      "fullBlackName": "Liam H Kim (3.0, 1846)",
-      "color": "W",
-      "opponentName": "liam h kim"
-    },
-    "liam h kim": {
-      "round": 5,
-      "board": 551,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Rogelio Ordaz (3.0, 1580)",
-      "fullBlackName": "Liam H Kim (3.0, 1846)",
-      "color": "B",
-      "opponentName": "rogelio ordaz"
-    },
-    "kabir partha mutha": {
-      "round": 5,
-      "board": 552,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kabir Partha Mutha (3.0, 1845)",
-      "fullBlackName": "Edison Ho (3.0, 1557)",
-      "color": "W",
-      "opponentName": "edison ho"
-    },
-    "edison ho": {
-      "round": 5,
-      "board": 552,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kabir Partha Mutha (3.0, 1845)",
-      "fullBlackName": "Edison Ho (3.0, 1557)",
-      "color": "B",
-      "opponentName": "kabir partha mutha"
-    },
-    "adele nurmanbetov": {
-      "round": 5,
-      "board": 553,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Adele Nurmanbetov (3.0, 1843)",
-      "fullBlackName": "Viaan Mohan (3.0, 1415)",
-      "color": "W",
-      "opponentName": "viaan mohan"
-    },
-    "viaan mohan": {
-      "round": 5,
-      "board": 553,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Adele Nurmanbetov (3.0, 1843)",
-      "fullBlackName": "Viaan Mohan (3.0, 1415)",
-      "color": "B",
-      "opponentName": "adele nurmanbetov"
-    },
-    "raenan ho": {
-      "round": 5,
-      "board": 554,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Raenan Ho (3.0, 1575)",
-      "fullBlackName": "Bryant Anson Chen (3.0, 1843)",
-      "color": "W",
-      "opponentName": "bryant anson chen"
-    },
-    "bryant anson chen": {
-      "round": 5,
-      "board": 554,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Raenan Ho (3.0, 1575)",
-      "fullBlackName": "Bryant Anson Chen (3.0, 1843)",
-      "color": "B",
-      "opponentName": "raenan ho"
-    },
-    "bruce gilbert": {
-      "round": 5,
-      "board": 555,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Bruce Gilbert (3.0, 1565)",
-      "fullBlackName": "Levi Horace Kitchiner Valentine (3.0, 1838)",
-      "color": "W",
-      "opponentName": "levi horace kitchiner valentine"
-    },
-    "levi horace kitchiner valentine": {
-      "round": 5,
-      "board": 555,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Bruce Gilbert (3.0, 1565)",
-      "fullBlackName": "Levi Horace Kitchiner Valentine (3.0, 1838)",
-      "color": "B",
-      "opponentName": "bruce gilbert"
-    },
-    "cian munjal": {
-      "round": 5,
-      "board": 556,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Cian Munjal (3.0, 1417)",
-      "fullBlackName": "Samuel Le (2.5, 1921)",
+      "fullWhiteName": "Timothy Tran (3.5, 1697)",
+      "fullBlackName": "Samuel Le (3.5, 1921)",
       "color": "W",
       "opponentName": "samuel le"
     },
     "samuel le": {
-      "round": 5,
-      "board": 556,
+      "round": 6,
+      "board": 544,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Cian Munjal (3.0, 1417)",
-      "fullBlackName": "Samuel Le (2.5, 1921)",
+      "fullWhiteName": "Timothy Tran (3.5, 1697)",
+      "fullBlackName": "Samuel Le (3.5, 1921)",
       "color": "B",
-      "opponentName": "cian munjal"
+      "opponentName": "timothy tran"
     },
-    "zoe paleja": {
-      "round": 5,
-      "board": 557,
+    "shiv dubey": {
+      "round": 6,
+      "board": 545,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zoe Paleja (2.5, 1489)",
-      "fullBlackName": "Io Nakamura-Dangerfield (2.5, 1895)",
+      "fullWhiteName": "Shiv Dubey (3.5, 1910)",
+      "fullBlackName": "Damien Nguyen (3.5, 1688)",
       "color": "W",
-      "opponentName": "io nakamura-dangerfield"
+      "opponentName": "damien nguyen"
+    },
+    "damien nguyen": {
+      "round": 6,
+      "board": 545,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Shiv Dubey (3.5, 1910)",
+      "fullBlackName": "Damien Nguyen (3.5, 1688)",
+      "color": "B",
+      "opponentName": "shiv dubey"
+    },
+    "advaith rangaramanujam muthu": {
+      "round": 6,
+      "board": 546,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Advaith Rangaramanujam Muthu (3.5, 1643)",
+      "fullBlackName": "WCM Aileen Lou (3.5, 1898)",
+      "color": "W",
+      "opponentName": "wcm aileen lou"
+    },
+    "wcm aileen lou": {
+      "round": 6,
+      "board": 546,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Advaith Rangaramanujam Muthu (3.5, 1643)",
+      "fullBlackName": "WCM Aileen Lou (3.5, 1898)",
+      "color": "B",
+      "opponentName": "advaith rangaramanujam muthu"
     },
     "io nakamura-dangerfield": {
-      "round": 5,
-      "board": 557,
+      "round": 6,
+      "board": 547,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Zoe Paleja (2.5, 1489)",
-      "fullBlackName": "Io Nakamura-Dangerfield (2.5, 1895)",
-      "color": "B",
-      "opponentName": "zoe paleja"
-    },
-    "theodore han": {
-      "round": 5,
-      "board": 558,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Theodore Han (2.5, 1797)",
-      "fullBlackName": "Mateo Maurentt (2.5, 1500)",
+      "fullWhiteName": "Io Nakamura-Dangerfield (3.5, 1895)",
+      "fullBlackName": "Timothy S Wang (3.5, 1585)",
       "color": "W",
-      "opponentName": "mateo maurentt"
+      "opponentName": "timothy s wang"
+    },
+    "timothy s wang": {
+      "round": 6,
+      "board": 547,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Io Nakamura-Dangerfield (3.5, 1895)",
+      "fullBlackName": "Timothy S Wang (3.5, 1585)",
+      "color": "B",
+      "opponentName": "io nakamura-dangerfield"
+    },
+    "reyaansh madala": {
+      "round": 6,
+      "board": 548,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Reyaansh Madala (3.5, 1507)",
+      "fullBlackName": "Mark Gao (3.5, 1854)",
+      "color": "W",
+      "opponentName": "mark gao"
+    },
+    "mark gao": {
+      "round": 6,
+      "board": 548,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Reyaansh Madala (3.5, 1507)",
+      "fullBlackName": "Mark Gao (3.5, 1854)",
+      "color": "B",
+      "opponentName": "reyaansh madala"
+    },
+    "liam h kim": {
+      "round": 6,
+      "board": 549,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam H Kim (3.5, 1846)",
+      "fullBlackName": "Michael Szwarc (3.5, 1537)",
+      "color": "W",
+      "opponentName": "michael szwarc"
+    },
+    "michael szwarc": {
+      "round": 6,
+      "board": 549,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Liam H Kim (3.5, 1846)",
+      "fullBlackName": "Michael Szwarc (3.5, 1537)",
+      "color": "B",
+      "opponentName": "liam h kim"
+    },
+    "jeffrey q chui": {
+      "round": 6,
+      "board": 550,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jeffrey Q Chui (3.5, 1823)",
+      "fullBlackName": "Rogelio Ordaz (3.5, 1580)",
+      "color": "W",
+      "opponentName": "rogelio ordaz"
+    },
+    "rogelio ordaz": {
+      "round": 6,
+      "board": 550,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Jeffrey Q Chui (3.5, 1823)",
+      "fullBlackName": "Rogelio Ordaz (3.5, 1580)",
+      "color": "B",
+      "opponentName": "jeffrey q chui"
     },
     "mateo maurentt": {
-      "round": 5,
-      "board": 558,
+      "round": 6,
+      "board": 551,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Theodore Han (2.5, 1797)",
-      "fullBlackName": "Mateo Maurentt (2.5, 1500)",
-      "color": "B",
-      "opponentName": "theodore han"
-    },
-    "tristen falu": {
-      "round": 5,
-      "board": 559,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Tristen Falu (2.5, 1455)",
-      "fullBlackName": "Robin Hao (2.5, 1769)",
+      "fullWhiteName": "Mateo Maurentt (3.5, 1500)",
+      "fullBlackName": "Mateo Cordova (3.5, 1799)",
       "color": "W",
-      "opponentName": "robin hao"
+      "opponentName": "mateo cordova"
+    },
+    "mateo cordova": {
+      "round": 6,
+      "board": 551,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Mateo Maurentt (3.5, 1500)",
+      "fullBlackName": "Mateo Cordova (3.5, 1799)",
+      "color": "B",
+      "opponentName": "mateo maurentt"
     },
     "robin hao": {
-      "round": 5,
-      "board": 559,
+      "round": 6,
+      "board": 552,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Tristen Falu (2.5, 1455)",
-      "fullBlackName": "Robin Hao (2.5, 1769)",
-      "color": "B",
-      "opponentName": "tristen falu"
-    },
-    "khalil elgabry wilson": {
-      "round": 5,
-      "board": 560,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Khalil Elgabry Wilson (2.5, 1715)",
-      "fullBlackName": "Lily Mao Xing (2.5, 1451)",
+      "fullWhiteName": "Robin Hao (3.5, 1769)",
+      "fullBlackName": "Lily Mao Xing (3.5, 1451)",
       "color": "W",
       "opponentName": "lily mao xing"
     },
     "lily mao xing": {
-      "round": 5,
-      "board": 560,
+      "round": 6,
+      "board": 552,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Khalil Elgabry Wilson (2.5, 1715)",
-      "fullBlackName": "Lily Mao Xing (2.5, 1451)",
+      "fullWhiteName": "Robin Hao (3.5, 1769)",
+      "fullBlackName": "Lily Mao Xing (3.5, 1451)",
       "color": "B",
-      "opponentName": "khalil elgabry wilson"
+      "opponentName": "robin hao"
     },
-    "sayan sivaganesh nagavalli": {
-      "round": 5,
-      "board": 561,
+    "mani karthikeya thota": {
+      "round": 6,
+      "board": 553,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sayan Sivaganesh Nagavalli (2.5, 1410)",
-      "fullBlackName": "Rishik Bhattacharyya (2.5, 1700)",
+      "fullWhiteName": "Mani Karthikeya Thota (3.5, 1752)",
+      "fullBlackName": "Jayden Roh (3.5, 1364)",
       "color": "W",
-      "opponentName": "rishik bhattacharyya"
-    },
-    "rishik bhattacharyya": {
-      "round": 5,
-      "board": 561,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Sayan Sivaganesh Nagavalli (2.5, 1410)",
-      "fullBlackName": "Rishik Bhattacharyya (2.5, 1700)",
-      "color": "B",
-      "opponentName": "sayan sivaganesh nagavalli"
-    },
-    "kostiantyn retiunin": {
-      "round": 5,
-      "board": 562,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kostiantyn Retiunin (2.5, 1395)",
-      "fullBlackName": "Timothy Tran (2.5, 1697)",
-      "color": "W",
-      "opponentName": "timothy tran"
-    },
-    "timothy tran": {
-      "round": 5,
-      "board": 562,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Kostiantyn Retiunin (2.5, 1395)",
-      "fullBlackName": "Timothy Tran (2.5, 1697)",
-      "color": "B",
-      "opponentName": "kostiantyn retiunin"
-    },
-    "lev p. fronckowiak": {
-      "round": 5,
-      "board": 563,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lev P. Fronckowiak (2.5, 1369)",
-      "fullBlackName": "Advaith Rangaramanujam Muthu (2.5, 1643)",
-      "color": "W",
-      "opponentName": "advaith rangaramanujam muthu"
-    },
-    "advaith rangaramanujam muthu": {
-      "round": 5,
-      "board": 563,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Lev P. Fronckowiak (2.5, 1369)",
-      "fullBlackName": "Advaith Rangaramanujam Muthu (2.5, 1643)",
-      "color": "B",
-      "opponentName": "lev p. fronckowiak"
-    },
-    "jacob yang": {
-      "round": 5,
-      "board": 564,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jacob Yang (2.5, 1639)",
-      "fullBlackName": "Sanjith Selvakumar (2.5, 1369)",
-      "color": "W",
-      "opponentName": "sanjith selvakumar"
-    },
-    "sanjith selvakumar": {
-      "round": 5,
-      "board": 564,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jacob Yang (2.5, 1639)",
-      "fullBlackName": "Sanjith Selvakumar (2.5, 1369)",
-      "color": "B",
-      "opponentName": "jacob yang"
-    },
-    "jayden roh": {
-      "round": 5,
-      "board": 565,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jayden Roh (2.5, 1364)",
-      "fullBlackName": "Vinay Karthik (2.5, 1632)",
-      "color": "W",
-      "opponentName": "vinay karthik"
-    },
-    "vinay karthik": {
-      "round": 5,
-      "board": 565,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Jayden Roh (2.5, 1364)",
-      "fullBlackName": "Vinay Karthik (2.5, 1632)",
-      "color": "B",
       "opponentName": "jayden roh"
     },
-    "timothy s wang": {
-      "round": 5,
-      "board": 566,
+    "jayden roh": {
+      "round": 6,
+      "board": 553,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Timothy S Wang (2.5, 1585)",
-      "fullBlackName": "Gaurang Yadav Vanamula (2.5, 1318)",
-      "color": "W",
-      "opponentName": "gaurang yadav vanamula"
-    },
-    "gaurang yadav vanamula": {
-      "round": 5,
-      "board": 566,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Timothy S Wang (2.5, 1585)",
-      "fullBlackName": "Gaurang Yadav Vanamula (2.5, 1318)",
+      "fullWhiteName": "Mani Karthikeya Thota (3.5, 1752)",
+      "fullBlackName": "Jayden Roh (3.5, 1364)",
       "color": "B",
-      "opponentName": "timothy s wang"
+      "opponentName": "mani karthikeya thota"
     },
     "sasha anjali chugh": {
-      "round": 5,
-      "board": 567,
+      "round": 6,
+      "board": 554,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sasha Anjali Chugh (2.5, 1299)",
-      "fullBlackName": "Max Debenedittis (2.5, 1572)",
+      "fullWhiteName": "Sasha Anjali Chugh (3.5, 1299)",
+      "fullBlackName": "Sawyer L Sarwar (3.0, 2006)",
       "color": "W",
-      "opponentName": "max debenedittis"
+      "opponentName": "sawyer l sarwar"
     },
-    "max debenedittis": {
-      "round": 5,
-      "board": 567,
+    "sawyer l sarwar": {
+      "round": 6,
+      "board": 554,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sasha Anjali Chugh (2.5, 1299)",
-      "fullBlackName": "Max Debenedittis (2.5, 1572)",
+      "fullWhiteName": "Sasha Anjali Chugh (3.5, 1299)",
+      "fullBlackName": "Sawyer L Sarwar (3.0, 2006)",
       "color": "B",
       "opponentName": "sasha anjali chugh"
     },
-    "michael szwarc": {
-      "round": 5,
-      "board": 568,
+    "theodore shin": {
+      "round": 6,
+      "board": 555,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Michael Szwarc (2.5, 1537)",
-      "fullBlackName": "Michael Terentiev (2.5, 1053)",
+      "fullWhiteName": "Theodore Shin (3.0, 2129)",
+      "fullBlackName": "Yaseen Helmy (3.0, 1506)",
       "color": "W",
-      "opponentName": "michael terentiev"
+      "opponentName": "yaseen helmy"
     },
-    "michael terentiev": {
-      "round": 5,
-      "board": 568,
+    "yaseen helmy": {
+      "round": 6,
+      "board": 555,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Michael Szwarc (2.5, 1537)",
-      "fullBlackName": "Michael Terentiev (2.5, 1053)",
+      "fullWhiteName": "Theodore Shin (3.0, 2129)",
+      "fullBlackName": "Yaseen Helmy (3.0, 1506)",
       "color": "B",
-      "opponentName": "michael szwarc"
+      "opponentName": "theodore shin"
     },
-    "ivar ivars jr.": {
-      "round": 5,
-      "board": 569,
+    "kabir shankar bhatia": {
+      "round": 6,
+      "board": 556,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Ivar Ivars Jr. (2.5, 1111)",
-      "fullBlackName": "Reyaansh Madala (2.5, 1507)",
+      "fullWhiteName": "Kabir Shankar Bhatia (3.0, 1505)",
+      "fullBlackName": "Tae Kyum Kim (3.0, 1806)",
       "color": "W",
-      "opponentName": "reyaansh madala"
+      "opponentName": "tae kyum kim"
     },
-    "reyaansh madala": {
-      "round": 5,
-      "board": 569,
+    "tae kyum kim": {
+      "round": 6,
+      "board": 556,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Ivar Ivars Jr. (2.5, 1111)",
-      "fullBlackName": "Reyaansh Madala (2.5, 1507)",
+      "fullWhiteName": "Kabir Shankar Bhatia (3.0, 1505)",
+      "fullBlackName": "Tae Kyum Kim (3.0, 1806)",
       "color": "B",
-      "opponentName": "ivar ivars jr."
+      "opponentName": "kabir shankar bhatia"
     },
-    "sawyer l sarwar": {
-      "round": 5,
-      "board": 570,
+    "advika raina": {
+      "round": 6,
+      "board": 557,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sawyer L Sarwar (2.0, 2006)",
-      "fullBlackName": "Jason Silverman (2.0, 1318)",
+      "fullWhiteName": "Advika Raina (3.0, 1496)",
+      "fullBlackName": "Isabelle Chelladorai (3.0, 1802)",
       "color": "W",
-      "opponentName": "jason silverman"
+      "opponentName": "isabelle chelladorai"
     },
-    "jason silverman": {
-      "round": 5,
-      "board": 570,
+    "isabelle chelladorai": {
+      "round": 6,
+      "board": 557,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Sawyer L Sarwar (2.0, 2006)",
-      "fullBlackName": "Jason Silverman (2.0, 1318)",
+      "fullWhiteName": "Advika Raina (3.0, 1496)",
+      "fullBlackName": "Isabelle Chelladorai (3.0, 1802)",
       "color": "B",
-      "opponentName": "sawyer l sarwar"
+      "opponentName": "advika raina"
     },
-    "terrance zeng": {
-      "round": 5,
-      "board": 571,
+    "nicolas francisco davila hernandez": {
+      "round": 6,
+      "board": 558,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Terrance Zeng (2.0, 1754)",
-      "fullBlackName": "Landon Watkins (2.0, 1287)",
+      "fullWhiteName": "Nicolas Francisco Davila Hernandez (3.0, 1795)",
+      "fullBlackName": "Sebastian Thomas Konzelmann (3.0, 1494)",
       "color": "W",
-      "opponentName": "landon watkins"
+      "opponentName": "sebastian thomas konzelmann"
     },
-    "landon watkins": {
-      "round": 5,
-      "board": 571,
+    "sebastian thomas konzelmann": {
+      "round": 6,
+      "board": 558,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Terrance Zeng (2.0, 1754)",
-      "fullBlackName": "Landon Watkins (2.0, 1287)",
+      "fullWhiteName": "Nicolas Francisco Davila Hernandez (3.0, 1795)",
+      "fullBlackName": "Sebastian Thomas Konzelmann (3.0, 1494)",
       "color": "B",
+      "opponentName": "nicolas francisco davila hernandez"
+    },
+    "reid parker": {
+      "round": 6,
+      "board": 559,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Reid Parker (3.0, 1491)",
+      "fullBlackName": "Asher Collins (3.0, 1790)",
+      "color": "W",
+      "opponentName": "asher collins"
+    },
+    "asher collins": {
+      "round": 6,
+      "board": 559,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Reid Parker (3.0, 1491)",
+      "fullBlackName": "Asher Collins (3.0, 1790)",
+      "color": "B",
+      "opponentName": "reid parker"
+    },
+    "saatvik agarwal": {
+      "round": 6,
+      "board": 560,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Saatvik Agarwal (3.0, 1789)",
+      "fullBlackName": "Anirudh Manikandaraam (3.0, 1453)",
+      "color": "W",
+      "opponentName": "anirudh manikandaraam"
+    },
+    "anirudh manikandaraam": {
+      "round": 6,
+      "board": 560,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Saatvik Agarwal (3.0, 1789)",
+      "fullBlackName": "Anirudh Manikandaraam (3.0, 1453)",
+      "color": "B",
+      "opponentName": "saatvik agarwal"
+    },
+    "alexander chong": {
+      "round": 6,
+      "board": 561,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alexander Chong (3.0, 1460)",
+      "fullBlackName": "Philip Xia (3.0, 1786)",
+      "color": "W",
+      "opponentName": "philip xia"
+    },
+    "philip xia": {
+      "round": 6,
+      "board": 561,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Alexander Chong (3.0, 1460)",
+      "fullBlackName": "Philip Xia (3.0, 1786)",
+      "color": "B",
+      "opponentName": "alexander chong"
+    },
+    "neev kodnani": {
+      "round": 6,
+      "board": 562,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Neev Kodnani (3.0, 1454)",
+      "fullBlackName": "Terrance Zeng (3.0, 1754)",
+      "color": "W",
       "opponentName": "terrance zeng"
     },
-    "theo yook": {
-      "round": 5,
-      "board": 572,
+    "terrance zeng": {
+      "round": 6,
+      "board": 562,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Theo Yook (2.0, 1291)",
-      "fullBlackName": "Malloy B Hays (2.0, 1714)",
+      "fullWhiteName": "Neev Kodnani (3.0, 1454)",
+      "fullBlackName": "Terrance Zeng (3.0, 1754)",
+      "color": "B",
+      "opponentName": "neev kodnani"
+    },
+    "aarush jupudi": {
+      "round": 6,
+      "board": 563,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aarush Jupudi (3.0, 1441)",
+      "fullBlackName": "Subbu Sivaraju (3.0, 1727)",
       "color": "W",
-      "opponentName": "malloy b hays"
+      "opponentName": "subbu sivaraju"
+    },
+    "subbu sivaraju": {
+      "round": 6,
+      "board": 563,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Aarush Jupudi (3.0, 1441)",
+      "fullBlackName": "Subbu Sivaraju (3.0, 1727)",
+      "color": "B",
+      "opponentName": "aarush jupudi"
     },
     "malloy b hays": {
-      "round": 5,
+      "round": 6,
+      "board": 564,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Malloy B Hays (3.0, 1714)",
+      "fullBlackName": "Prahalad Raghavendran (3.0, 1443)",
+      "color": "W",
+      "opponentName": "prahalad raghavendran"
+    },
+    "prahalad raghavendran": {
+      "round": 6,
+      "board": 564,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Malloy B Hays (3.0, 1714)",
+      "fullBlackName": "Prahalad Raghavendran (3.0, 1443)",
+      "color": "B",
+      "opponentName": "malloy b hays"
+    },
+    "oliver fox mueller": {
+      "round": 6,
+      "board": 565,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Oliver Fox Mueller (3.0, 1429)",
+      "fullBlackName": "Vihaan Kesavan (3.0, 1698)",
+      "color": "W",
+      "opponentName": "vihaan kesavan"
+    },
+    "vihaan kesavan": {
+      "round": 6,
+      "board": 565,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Oliver Fox Mueller (3.0, 1429)",
+      "fullBlackName": "Vihaan Kesavan (3.0, 1698)",
+      "color": "B",
+      "opponentName": "oliver fox mueller"
+    },
+    "julian warren": {
+      "round": 6,
+      "board": 566,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Julian Warren (3.0, 1690)",
+      "fullBlackName": "Shreya Om Vemulapalli (3.0, 1433)",
+      "color": "W",
+      "opponentName": "shreya om vemulapalli"
+    },
+    "shreya om vemulapalli": {
+      "round": 6,
+      "board": 566,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Julian Warren (3.0, 1690)",
+      "fullBlackName": "Shreya Om Vemulapalli (3.0, 1433)",
+      "color": "B",
+      "opponentName": "julian warren"
+    },
+    "pranav khandelwal": {
+      "round": 6,
+      "board": 567,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Pranav Khandelwal (3.0, 1684)",
+      "fullBlackName": "Cian Munjal (3.0, 1417)",
+      "color": "W",
+      "opponentName": "cian munjal"
+    },
+    "cian munjal": {
+      "round": 6,
+      "board": 567,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Pranav Khandelwal (3.0, 1684)",
+      "fullBlackName": "Cian Munjal (3.0, 1417)",
+      "color": "B",
+      "opponentName": "pranav khandelwal"
+    },
+    "tapasya karry": {
+      "round": 6,
+      "board": 568,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Tapasya Karry (3.0, 1642)",
+      "fullBlackName": "Jason Camas (3.0, 1352)",
+      "color": "W",
+      "opponentName": "jason camas"
+    },
+    "jason camas": {
+      "round": 6,
+      "board": 568,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Tapasya Karry (3.0, 1642)",
+      "fullBlackName": "Jason Camas (3.0, 1352)",
+      "color": "B",
+      "opponentName": "tapasya karry"
+    },
+    "viaan mohan": {
+      "round": 6,
+      "board": 569,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Viaan Mohan (3.0, 1415)",
+      "fullBlackName": "Jacob Yang (3.0, 1639)",
+      "color": "W",
+      "opponentName": "jacob yang"
+    },
+    "jacob yang": {
+      "round": 6,
+      "board": 569,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Viaan Mohan (3.0, 1415)",
+      "fullBlackName": "Jacob Yang (3.0, 1639)",
+      "color": "B",
+      "opponentName": "viaan mohan"
+    },
+    "teddy giuliano": {
+      "round": 6,
+      "board": 570,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Teddy Giuliano (3.0, 1402)",
+      "fullBlackName": "Atreya Marballi (3.0, 1631)",
+      "color": "W",
+      "opponentName": "atreya marballi"
+    },
+    "atreya marballi": {
+      "round": 6,
+      "board": 570,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Teddy Giuliano (3.0, 1402)",
+      "fullBlackName": "Atreya Marballi (3.0, 1631)",
+      "color": "B",
+      "opponentName": "teddy giuliano"
+    },
+    "sanjith selvakumar": {
+      "round": 6,
+      "board": 571,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sanjith Selvakumar (3.0, 1369)",
+      "fullBlackName": "Moksh Maru (3.0, 1600)",
+      "color": "W",
+      "opponentName": "moksh maru"
+    },
+    "moksh maru": {
+      "round": 6,
+      "board": 571,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Sanjith Selvakumar (3.0, 1369)",
+      "fullBlackName": "Moksh Maru (3.0, 1600)",
+      "color": "B",
+      "opponentName": "sanjith selvakumar"
+    },
+    "dimitri alexander smalley": {
+      "round": 6,
       "board": 572,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Theo Yook (2.0, 1291)",
-      "fullBlackName": "Malloy B Hays (2.0, 1714)",
-      "color": "B",
-      "opponentName": "theo yook"
+      "fullWhiteName": "Dimitri Alexander Smalley (3.0, 1577)",
+      "fullBlackName": "Pratheesh Mullaguru (3.0, 1320)",
+      "color": "W",
+      "opponentName": "pratheesh mullaguru"
     },
-    "rithvik chauhan": {
-      "round": 5,
+    "pratheesh mullaguru": {
+      "round": 6,
+      "board": 572,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Dimitri Alexander Smalley (3.0, 1577)",
+      "fullBlackName": "Pratheesh Mullaguru (3.0, 1320)",
+      "color": "B",
+      "opponentName": "dimitri alexander smalley"
+    },
+    "narayan gopal": {
+      "round": 6,
       "board": 573,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rithvik Chauhan (2.0, 1690)",
-      "fullBlackName": "David Elay Sari (2.0, 1261)",
+      "fullWhiteName": "Narayan Gopal (3.0, 1368)",
+      "fullBlackName": "Raenan Ho (3.0, 1575)",
       "color": "W",
-      "opponentName": "david elay sari"
+      "opponentName": "raenan ho"
     },
-    "david elay sari": {
-      "round": 5,
+    "raenan ho": {
+      "round": 6,
       "board": 573,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Rithvik Chauhan (2.0, 1690)",
-      "fullBlackName": "David Elay Sari (2.0, 1261)",
+      "fullWhiteName": "Narayan Gopal (3.0, 1368)",
+      "fullBlackName": "Raenan Ho (3.0, 1575)",
       "color": "B",
-      "opponentName": "rithvik chauhan"
+      "opponentName": "narayan gopal"
     },
-    "atreya marballi": {
-      "round": 5,
+    "luca debenedittis": {
+      "round": 6,
       "board": 574,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Atreya Marballi (2.0, 1631)",
-      "fullBlackName": "Sanjoli Ghosh (2.0, 1202)",
+      "fullWhiteName": "Luca Debenedittis (3.0, 1358)",
+      "fullBlackName": "Bruce Gilbert (3.0, 1565)",
       "color": "W",
-      "opponentName": "sanjoli ghosh"
+      "opponentName": "bruce gilbert"
     },
-    "sanjoli ghosh": {
-      "round": 5,
+    "bruce gilbert": {
+      "round": 6,
       "board": 574,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Atreya Marballi (2.0, 1631)",
-      "fullBlackName": "Sanjoli Ghosh (2.0, 1202)",
+      "fullWhiteName": "Luca Debenedittis (3.0, 1358)",
+      "fullBlackName": "Bruce Gilbert (3.0, 1565)",
       "color": "B",
-      "opponentName": "atreya marballi"
+      "opponentName": "luca debenedittis"
     },
-    "moksh maru": {
-      "round": 5,
+    "edison ho": {
+      "round": 6,
       "board": 575,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Moksh Maru (2.0, 1600)",
-      "fullBlackName": "Mithran Prasanna Balachander (2.0, 1249)",
+      "fullWhiteName": "Edison Ho (3.0, 1557)",
+      "fullBlackName": "Davin Elay Sari (3.0, 1255)",
       "color": "W",
-      "opponentName": "mithran prasanna balachander"
+      "opponentName": "davin elay sari"
     },
-    "mithran prasanna balachander": {
-      "round": 5,
+    "davin elay sari": {
+      "round": 6,
       "board": 575,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Moksh Maru (2.0, 1600)",
-      "fullBlackName": "Mithran Prasanna Balachander (2.0, 1249)",
+      "fullWhiteName": "Edison Ho (3.0, 1557)",
+      "fullBlackName": "Davin Elay Sari (3.0, 1255)",
       "color": "B",
-      "opponentName": "moksh maru"
+      "opponentName": "edison ho"
     }
   }
 }
