@@ -5839,32 +5839,32 @@
       "color": "B",
       "opponentName": "adam gordon"
     },
-    "christopher j williams": {
-      "round": 6,
-      "board": 857,
-      "opponentRating": 0,
-      "result": "Pending",
-      "fullWhiteName": "Christopher J Williams (4.0, 2057)",
-      "fullBlackName": "Arhan Javeri (4.0, 2157)",
-      "color": "W",
-      "opponentName": "arhan javeri"
-    },
     "arhan javeri": {
       "round": 6,
       "board": 857,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Christopher J Williams (4.0, 2057)",
-      "fullBlackName": "Arhan Javeri (4.0, 2157)",
-      "color": "B",
-      "opponentName": "christopher j williams"
+      "fullWhiteName": "Arhan Javeri (4.0, 2157)",
+      "fullBlackName": "David Zhang (4.0, 1962)",
+      "color": "W",
+      "opponentName": "david zhang"
     },
-    "alvin lou": {
+    "david zhang": {
+      "round": 6,
+      "board": 857,
+      "opponentRating": 0,
+      "result": "Pending",
+      "fullWhiteName": "Arhan Javeri (4.0, 2157)",
+      "fullBlackName": "David Zhang (4.0, 1962)",
+      "color": "B",
+      "opponentName": "arhan javeri"
+    },
+    "christopher j williams": {
       "round": 6,
       "board": 858,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Alvin Lou (4.0, 1928)",
+      "fullWhiteName": "Christopher J Williams (4.0, 2057)",
       "fullBlackName": "Ryan Zhu (4.0, 2104)",
       "color": "W",
       "opponentName": "ryan zhu"
@@ -5874,10 +5874,10 @@
       "board": 858,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Alvin Lou (4.0, 1928)",
+      "fullWhiteName": "Christopher J Williams (4.0, 2057)",
       "fullBlackName": "Ryan Zhu (4.0, 2104)",
       "color": "B",
-      "opponentName": "alvin lou"
+      "opponentName": "christopher j williams"
     },
     "nathan peyton": {
       "round": 6,
@@ -5885,26 +5885,26 @@
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Nathan Peyton (4.0, 2102)",
-      "fullBlackName": "David Zhang (4.0, 1962)",
+      "fullBlackName": "Alexander Hrithik Soll (4.0, 1901)",
       "color": "W",
-      "opponentName": "david zhang"
+      "opponentName": "alexander hrithik soll"
     },
-    "david zhang": {
+    "alexander hrithik soll": {
       "round": 6,
       "board": 859,
       "opponentRating": 0,
       "result": "Pending",
       "fullWhiteName": "Nathan Peyton (4.0, 2102)",
-      "fullBlackName": "David Zhang (4.0, 1962)",
+      "fullBlackName": "Alexander Hrithik Soll (4.0, 1901)",
       "color": "B",
       "opponentName": "nathan peyton"
     },
-    "alexander hrithik soll": {
+    "alvin lou": {
       "round": 6,
       "board": 860,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Alexander Hrithik Soll (4.0, 1901)",
+      "fullWhiteName": "Alvin Lou (4.0, 1928)",
       "fullBlackName": "Aaryan Mummidi (4.0, 2101)",
       "color": "W",
       "opponentName": "aaryan mummidi"
@@ -5914,10 +5914,10 @@
       "board": 860,
       "opponentRating": 0,
       "result": "Pending",
-      "fullWhiteName": "Alexander Hrithik Soll (4.0, 1901)",
+      "fullWhiteName": "Alvin Lou (4.0, 1928)",
       "fullBlackName": "Aaryan Mummidi (4.0, 2101)",
       "color": "B",
-      "opponentName": "alexander hrithik soll"
+      "opponentName": "alvin lou"
     },
     "lucas moina": {
       "round": 6,
